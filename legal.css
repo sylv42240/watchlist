@@ -34,3 +34,14 @@ em { font-style: normal; }
 
 footer { border-top: 1px solid var(--line); padding: 28px 0 40px; color: var(--dim); font-size: 15px; text-align: center; }
 footer a { color: var(--muted); text-decoration: none; }
+
+ol.steps { margin-top: 14px; list-style: none; counter-reset: step; }
+ol.steps li { counter-increment: step; position: relative; padding-left: 38px; margin-top: 10px; }
+ol.steps li::before {
+  content: counter(step); position: absolute; left: 0; top: 0; width: 26px; height: 26px; border-radius: 50%;
+  display: grid; place-items: center;
+  background: rgba(251,179,59,0.14); color: var(--accent); font-weight: 600; font-size: 14px;
+}
+.doc section > p { margin-top: 12px; }
+.doc section + section { margin-top: 56px; padding-top: 40px; border-top: 1px solid var(--line); }
+.doc section[id] { scroll-margin-top: 72px; }
