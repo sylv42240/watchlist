@@ -6,18 +6,34 @@
 <title>Confidentialité · Watch List</title>
 <meta name="description" content="Politique de confidentialité de l'application Watch List.">
 <meta name="theme-color" content="#1c1d22">
-<link rel="icon" href="icon.png">
-<link rel="alternate" hreflang="en" href="https://watchlist.seracapital.fr/privacy.html">
+<link rel="icon" href="/icon.png">
+<link rel="canonical" href="https://watchlist.seracapital.fr/fr/privacy/">
+<link rel="alternate" hreflang="fr" href="https://watchlist.seracapital.fr/fr/privacy/">
+<link rel="alternate" hreflang="en" href="https://watchlist.seracapital.fr/en/privacy/">
+<link rel="alternate" hreflang="es" href="https://watchlist.seracapital.fr/es/privacy/">
+<link rel="alternate" hreflang="de" href="https://watchlist.seracapital.fr/de/privacy/">
+<link rel="alternate" hreflang="it" href="https://watchlist.seracapital.fr/it/privacy/">
+<link rel="alternate" hreflang="pt" href="https://watchlist.seracapital.fr/pt/privacy/">
+<link rel="alternate" hreflang="x-default" href="https://watchlist.seracapital.fr/en/privacy/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="legal.css">
-</head>
+<link rel="stylesheet" href="/legal.css">
+<script>
+  (() => {
+    const langs = ["fr", "en", "es", "de", "it", "pt"];
+    const anchors = {"nouveautes": "whats-new", "fonctionnalites": "features", "parcours": "journeys"};
+    const lang = "fr";
+    const hash = location.hash.slice(1);
+    const anchor = anchors[hash] || hash;
+    location.replace("/" + lang + "/privacy/" + (anchor ? "#" + anchor : ""));
+  })();
+</script></head>
 <body>
 <nav>
   <div class="wrap">
-    <a class="brand" href="./"><b>WATCH</b> LIST</a>
-    <a href="privacy.html" lang="en">English</a>
+    <a class="brand" href="/fr/"><b>WATCH</b> LIST</a>
+    <details class="lang"><summary aria-label="Langue">FR</summary><div><a href="/fr/privacy/" hreflang="fr" lang="fr" data-lang="fr" aria-current="page">Français</a><a href="/en/privacy/" hreflang="en" lang="en" data-lang="en">English</a><a href="/es/privacy/" hreflang="es" lang="es" data-lang="es">Español</a><a href="/de/privacy/" hreflang="de" lang="de" data-lang="de">Deutsch</a><a href="/it/privacy/" hreflang="it" lang="it" data-lang="it">Italiano</a><a href="/pt/privacy/" hreflang="pt" lang="pt" data-lang="pt">Português</a></div></details>
   </div>
 </nav>
 
@@ -69,7 +85,7 @@
   <p>Vous pouvez accéder à vos données, les corriger, les exporter et les supprimer :</p>
   <ul>
     <li><strong>Exporter</strong> : <em>Paramètres &gt; Mes données &gt; Exporter ma Watch List</em>.</li>
-    <li><strong>Supprimer votre compte et vos sauvegardes</strong> : <em>Profil &gt; Mon compte &gt; Supprimer mon compte</em>. La suppression est définitive.</li>
+    <li><strong>Supprimer votre compte et vos sauvegardes</strong> : <em>Profil &gt; Mon compte &gt; Supprimer mon compte</em>, ou sans l'application en suivant <a href="/fr/delete-account/">cette page</a>. La suppression est définitive.</li>
     <li><strong>Retirer votre accord aux statistiques</strong> : <em>Paramètres &gt; Confidentialité</em>.</li>
     <li><strong>Supprimer les données de l'appareil</strong> : désinstallez l'application.</li>
   </ul>
@@ -84,8 +100,17 @@
 
 <footer>
   <div class="wrap">
-    <a href="./">Watch List</a> · <a href="mailto:watchlist.query@gmail.com">watchlist.query@gmail.com</a>
+    <a href="/fr/">Watch List</a> · <a href="/fr/delete-account/">Supprimer son compte</a> · <a href="mailto:watchlist.query@gmail.com">watchlist.query@gmail.com</a>
   </div>
 </footer>
+<script>
+  document.querySelectorAll("[data-lang]").forEach((a) => a.addEventListener("click", () => {
+    try { localStorage.setItem("lang", a.dataset.lang); } catch {}
+  }));
+  // Closes the menu on a click outside it.
+  document.addEventListener("click", (e) => document.querySelectorAll(".lang[open]").forEach((menu) => {
+    if (!menu.contains(e.target)) menu.open = false;
+  }));
+</script>
 </body>
 </html>

@@ -1,557 +1,482 @@
 <!doctype html>
-<html lang="fr">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Watch List</title>
-<meta name="description" content="Suivez tous les films et séries que vous regardez. Notez-les, classez votre Top 5, débloquez succès, avatars et parcours. Gratuit sur iOS et Android.">
+<meta name="description" content="Track every movie and TV show you watch. Rate them, rank your Top 5, unlock achievements, avatars and journeys. Free on iOS and Android.">
 <meta name="theme-color" content="#1c1d22">
 <meta name="apple-itunes-app" content="app-id=1641134141">
-<link rel="icon" href="icon.png">
-<link rel="apple-touch-icon" href="icon.png">
+<link rel="icon" href="/icon.png">
+<link rel="apple-touch-icon" href="/icon.png">
+<link rel="canonical" href="https://watchlist.seracapital.fr/en/">
+<link rel="alternate" hreflang="fr" href="https://watchlist.seracapital.fr/fr/">
+<link rel="alternate" hreflang="en" href="https://watchlist.seracapital.fr/en/">
+<link rel="alternate" hreflang="es" href="https://watchlist.seracapital.fr/es/">
+<link rel="alternate" hreflang="de" href="https://watchlist.seracapital.fr/de/">
+<link rel="alternate" hreflang="it" href="https://watchlist.seracapital.fr/it/">
+<link rel="alternate" hreflang="pt" href="https://watchlist.seracapital.fr/pt/">
+<link rel="alternate" hreflang="x-default" href="https://watchlist.seracapital.fr/en/">
 <meta property="og:title" content="Watch List">
-<meta property="og:description" content="Tous vos films et séries, une seule liste. Gratuit sur iOS et Android.">
+<meta property="og:description" content="All your movies and TV shows, one list. Free on iOS and Android.">
 <meta property="og:image" content="https://watchlist.seracapital.fr/banner.png">
-<meta property="og:url" content="https://watchlist.seracapital.fr/">
+<meta property="og:url" content="https://watchlist.seracapital.fr/en/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@Watch_List_App">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;800&display=swap" rel="stylesheet">
-<style>
-  :root {
-    --bg: #1c1d22; --card: rgba(255,255,255,0.045); --line: rgba(255,255,255,0.09);
-    --text: #f4f4f6; --muted: #a3a4ad; --dim: #6f7079; --accent: #fbb33b;
-  }
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  html { scroll-behavior: smooth; scroll-padding-top: 72px; }
-  body {
-    font-family: Outfit, system-ui, sans-serif; color: var(--text); line-height: 1.5;
-    background:
-      radial-gradient(700px 480px at 50% 0, rgba(251,179,59,0.16), transparent 70%),
-      linear-gradient(160deg, #2b2c34, var(--bg) 40%, #17181c);
-    background-color: var(--bg);
-  }
-  a { color: inherit; }
-  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 16px; }
-
-  nav { position: sticky; top: 0; z-index: 10; backdrop-filter: blur(14px); background: rgba(28,29,34,0.72); border-bottom: 1px solid var(--line); }
-  nav .wrap { display: flex; align-items: center; gap: 22px; height: 60px; }
-  .brand { font-weight: 800; letter-spacing: 1px; text-decoration: none; margin-right: auto; white-space: nowrap; }
-  .brand b, h1 span, h2 span { color: var(--accent); }
-  nav a:not(.brand) { color: var(--muted); text-decoration: none; font-weight: 500; }
-  nav a:not(.brand):hover { color: var(--text); }
-
-  .hero { text-align: center; padding: 64px 16px 40px; }
-  .hero img { width: 150px; height: auto; max-width: 40vw; filter: drop-shadow(0 0 40px rgba(251,179,59,0.35)); }
-  h1 { margin-top: 22px; font-size: clamp(34px, 7vw, 58px); font-weight: 800; line-height: 1.05; letter-spacing: -1px; }
-  .lead { margin: 16px auto 0; max-width: 560px; font-size: 20px; color: var(--muted); }
-  .stores { margin-top: 32px; display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
-  .btn {
-    min-width: 190px; padding: 14px 24px; border-radius: 999px; font-size: 18px; font-weight: 600; text-decoration: none;
-    color: #1c1d22; background: linear-gradient(145deg, #ffc65e, #f5a01e); box-shadow: 0 8px 22px rgba(251,179,59,0.3); transition: transform .15s;
-  }
-  .btn:hover { transform: translateY(-2px); }
-  .facts {
-    margin: 44px auto 0; max-width: 760px; display: grid; grid-template-columns: repeat(4, 1fr);
-    background: var(--card); border: 1px solid var(--line); border-radius: 20px;
-  }
-  .facts div { padding: 20px 12px; display: grid; justify-items: center; gap: 2px; }
-  .facts div + div { border-left: 1px solid var(--line); }
-  .facts svg { width: 20px; height: 20px; color: var(--accent); margin-bottom: 6px; }
-  /* Their room before Lucide draws them (no shift under an anchor). */
-  .facts i[data-lucide] { display: inline-block; width: 20px; height: 20px; margin-bottom: 6px; }
-  .facts b { font-size: 26px; font-weight: 800; line-height: 1.1; }
-  .facts span { font-size: 14px; color: var(--muted); }
-
-  section { padding: 56px 0; }
-  h2 { font-size: clamp(28px, 5vw, 38px); font-weight: 800; letter-spacing: -0.5px; text-align: center; }
-  .sub { text-align: center; color: var(--muted); margin: 8px auto 32px; max-width: 560px; }
-
-  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
-  .card { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 22px; }
-  .card .ico { width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; color: var(--accent); background: rgba(251,179,59,0.14); }
-  .ico svg { width: 22px; height: 22px; }
-  .card h3 { margin-top: 14px; font-size: 19px; font-weight: 600; }
-  .card p { margin-top: 6px; color: var(--muted); }
-
-  .chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
-  .chips span { padding: 8px 16px; border-radius: 999px; background: var(--card); border: 1px solid var(--line); color: var(--muted); }
-
-  .changes { max-width: 760px; }
-  .release { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 22px 24px; margin-bottom: 14px; }
-  .release .head, .release summary { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
-  .release summary { cursor: pointer; list-style: none; }
-  .release summary::-webkit-details-marker { display: none; }
-  .release summary::after { content: "+"; margin-left: auto; color: var(--dim); font-size: 22px; line-height: 1; }
-  .release[open] summary::after { content: "–"; }
-  .release h3 { font-size: 22px; font-weight: 800; }
-  .release time { color: var(--dim); }
-  .tag { font-size: 13px; font-weight: 600; padding: 2px 10px; border-radius: 999px; color: #1c1d22; background: var(--accent); }
-  .release ul { margin-top: 12px; padding-left: 20px; color: var(--muted); }
-  .release li { margin-top: 4px; }
-  .release li::marker { color: var(--accent); }
-  .history { margin-top: 36px; }
-  .history h3 { text-align: center; font-size: 20px; margin-bottom: 18px; }
-  .year { display: grid; grid-template-columns: 64px 1fr; gap: 16px; padding: 14px 0; border-top: 1px solid var(--line); }
-  .year b { color: var(--accent); font-size: 18px; }
-  .year p { color: var(--muted); }
-
-  .faq { max-width: 760px; }
-  .faq details { border-bottom: 1px solid var(--line); padding: 16px 0; }
-  .faq summary { cursor: pointer; font-weight: 600; font-size: 18px; }
-  .faq p { margin-top: 8px; color: var(--muted); }
-
-  footer { border-top: 1px solid var(--line); padding: 32px 0 48px; color: var(--dim); font-size: 15px; text-align: center; }
-  footer .links { display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; margin-bottom: 14px; }
-  footer a { color: var(--muted); text-decoration: none; }
-  footer a:hover { color: var(--text); }
-
-  @media (max-width: 600px) {
-    nav a.opt { display: none; }
-    .hero { padding-top: 40px; }
-    .facts { grid-template-columns: 1fr 1fr; }
-    .facts div:nth-child(3) { border-left: 0; }
-    .facts div:nth-child(n+3) { border-top: 1px solid var(--line); }
-    .facts b { font-size: 22px; }
-    .release { padding: 18px; }
-  }
-</style>
-</head>
+<link rel="stylesheet" href="/home.css">
+<script>
+  (() => {
+    const langs = ["fr", "en", "es", "de", "it", "pt"];
+    const anchors = {"nouveautes": "whats-new", "fonctionnalites": "features", "parcours": "journeys"};
+    const lang = (() => {
+      let saved = null;
+      try { saved = localStorage.getItem("lang"); } catch {}
+      if (langs.includes(saved)) return saved;
+      const wanted = (navigator.languages || [navigator.language]).map((l) => (l || "").slice(0, 2).toLowerCase());
+      return wanted.find((l) => langs.includes(l)) || "en";
+    })();
+    const hash = location.hash.slice(1);
+    const anchor = anchors[hash] || hash;
+    location.replace("/" + lang + "/" + (anchor ? "#" + anchor : ""));
+  })();
+</script></head>
 <body>
 <nav>
   <div class="wrap">
-    <a class="brand" href="#"><b>WATCH</b> LIST</a>
-    <a class="opt" href="#fonctionnalites">Fonctionnalités</a>
-    <a href="#nouveautes">Nouveautés</a>
+    <a class="brand" href="/en/"><b>WATCH</b> LIST</a>
+    <a class="opt" href="#features">Features</a>
+    <a href="#whats-new">What's new</a>
     <a class="opt" href="#faq">FAQ</a>
+    <details class="lang"><summary aria-label="Language">EN</summary><div><a href="/fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a><a href="/en/" hreflang="en" lang="en" data-lang="en" aria-current="page">English</a><a href="/es/" hreflang="es" lang="es" data-lang="es">Español</a><a href="/de/" hreflang="de" lang="de" data-lang="de">Deutsch</a><a href="/it/" hreflang="it" lang="it" data-lang="it">Italiano</a><a href="/pt/" hreflang="pt" lang="pt" data-lang="pt">Português</a></div></details>
   </div>
 </nav>
 
 <header class="hero">
-  <img src="logo.png" alt="Logo Watch List" width="725" height="425">
-  <h1>Tous vos films et séries,<br><span>une seule liste.</span></h1>
-  <p class="lead">Suivez ce que vous regardez, notez-le, gardez vos jours de suite et débloquez succès, avatars et parcours.</p>
+  <img src="/logo.png" alt="Watch List logo" width="725" height="425">
+  <h1>All your movies and TV shows,<br><span>one list.</span></h1>
+  <p class="lead">Track what you watch, rate it, keep your daily streak and unlock achievements, avatars and journeys.</p>
   <div class="stores">
     <a class="btn" href="https://apps.apple.com/app/id1641134141">App Store</a>
     <a class="btn" href="https://play.google.com/store/apps/details?id=com.sylv42240.watch_list">Google Play</a>
   </div>
   <div class="facts">
-    <div><i data-lucide="users"></i><b>500k+</b><span>utilisateurs</span></div>
-    <div><i data-lucide="star"></i><b>2 000+</b><span>avis sur les stores</span></div>
-    <div><i data-lucide="film"></i><b>1M+</b><span>films et séries</span></div>
-    <div><i data-lucide="heart"></i><b>Gratuit</b><span>et sans pub</span></div>
+    <div><i data-lucide="users"></i><b>500k+</b><span>users</span></div>
+    <div><i data-lucide="star"></i><b>2,000+</b><span>store reviews</span></div>
+    <div><i data-lucide="film"></i><b>1M+</b><span>movies and TV shows</span></div>
+    <div><i data-lucide="heart"></i><b>Free</b><span>and ad-free</span></div>
   </div>
 </header>
 
 <main>
-<section id="fonctionnalites">
+<section id="features">
   <div class="wrap">
-    <h2>Tout pour suivre <span>ce que vous regardez</span></h2>
-    <p class="sub">Films, séries, saisons, épisodes : tout au même endroit, sur téléphone comme sur tablette.</p>
+    <h2>Everything to track <span>what you watch</span></h2>
+    <p class="sub">Movies, TV shows, seasons, episodes: all in one place, on phone and tablet.</p>
     <div class="grid">
-      <div class="card"><div class="ico"><i data-lucide="sliders-horizontal"></i></div><h3>Films, séries ou les deux</h3><p>Vous ne suivez que des films, ou que des séries ? Choisissez-le dans les paramètres : l'app masque tout le reste.</p></div>
-      <div class="card"><div class="ico"><i data-lucide="import"></i></div><h3>Import depuis une autre app</h3><p>Vous venez de TV Time, Letterboxd ou IMDb ? Récupérez votre historique en un fichier : films, séries, épisodes vus et notes.</p></div>
-      <div class="card"><div class="ico"><i data-lucide="clapperboard"></i></div><h3>Votre Watch List</h3><p>À regarder, en cours, terminé, avec le nombre de titres dans chaque onglet. Cochez un épisode, une saison ou un film en un geste et reprenez là où vous en étiez.</p></div>
-      <div class="card"><div class="ico"><i data-lucide="star"></i></div><h3>Notes, réactions et Top 5</h3><p>Notez en étoiles ou en chiffres, ou pas du tout, et réagissez en emoji à un film, un épisode ou une saison. Classez vos 5 préférés et partagez-les.</p></div>
-      <div class="card"><div class="ico"><i data-lucide="search"></i></div><h3>Découvrir</h3><p>Les titres populaires en grand, recherche avec filtres par genre et par année, tendances, top 10, recommandations tirées de vos goûts, et la fiche complète avant même d'ajouter un titre.</p></div>
-      <div class="card"><div class="ico"><i data-lucide="tv"></i></div><h3>Où regarder</h3><p>Directement sur la fiche : les plateformes qui proposent chaque titre dans votre pays, gratuitement, en abonnement, en location ou à l'achat, et ses bandes-annonces dans votre langue.</p></div>
-      <div class="card"><div class="ico"><i data-lucide="bell"></i></div><h3>Rappels et sorties</h3><p>Une notification le jour de sortie d'un film, d'une saison ou du nouvel épisode de vos séries (à 18 h, heure réglable), des rappels à l'heure de votre choix, et un rappel pour reprendre la série que vous avez laissée.</p></div>
-      <div class="card"><div class="ico"><i data-lucide="flame"></i></div><h3>Jours de suite</h3><p>Regardez chaque jour pour faire grandir votre série et débloquer les flammes de 3, 7 et 30 jours.</p></div>
-      <div class="card"><div class="ico"><i data-lucide="trophy"></i></div><h3>Succès et avatars</h3><p>Des succès en bronze, argent et or, votre prochain objectif toujours en vue, et 76 avatars en verre gravé à débloquer pour personnaliser votre profil.</p></div>
-      <div class="card"><div class="ico"><i data-lucide="chart-column"></i></div><h3>Statistiques et récap</h3><p>Heures de visionnage, genres préférés, activité, et un récap annuel en stories à partager.</p></div>
-      <div class="card"><div class="ico"><i data-lucide="list"></i></div><h3>Listes perso</h3><p>Créez vos propres listes avec une icône et partagez-les par QR code ou par fichier.</p></div>
-      <div class="card"><div class="ico"><i data-lucide="dices"></i></div><h3>Pas d'inspiration ?</h3><p>La roulette choisit pour vous un titre de votre liste quand vous n'arrivez pas à vous décider.</p></div>
-      <div class="card"><div class="ico"><i data-lucide="cloud"></i></div><h3>Sauvegarde et synchro</h3><p>Vos listes sauvegardées dans le cloud et synchronisées entre vos appareils, ou exportées dans un fichier.</p></div>
-      <div class="card"><div class="ico"><i data-lucide="eye-off"></i></div><h3>Anti-spoilers</h3><p>Masquez les titres et résumés des épisodes que vous n'avez pas encore vus.</p></div>
+      <div class="card"><div class="ico"><i data-lucide="sliders-horizontal"></i></div><h3>Movies, TV shows or both</h3><p>Only watch movies, or only TV shows? Pick it in the settings: the app hides everything else.</p></div>
+      <div class="card"><div class="ico"><i data-lucide="import"></i></div><h3>Import from another app</h3><p>Coming from TV Time, Letterboxd or IMDb? Bring your history in one file: movies, TV shows, watched episodes and ratings.</p></div>
+      <div class="card"><div class="ico"><i data-lucide="clapperboard"></i></div><h3>Your Watch List</h3><p>To watch, in progress, finished, with the number of titles in each tab. Check off an episode, a season or a movie in one gesture and pick up where you left off.</p></div>
+      <div class="card"><div class="ico"><i data-lucide="star"></i></div><h3>Ratings, reactions and Top 5</h3><p>Rate with stars or numbers, or not at all, and react with an emoji to a movie, an episode or a season. Rank your 5 favorites and share them.</p></div>
+      <div class="card"><div class="ico"><i data-lucide="search"></i></div><h3>Discover</h3><p>Popular titles front and center, search with genre and year filters, trends, top 10, recommendations based on your taste, and the full page before you even add a title.</p></div>
+      <div class="card"><div class="ico"><i data-lucide="tv"></i></div><h3>Where to watch</h3><p>Right on the title's page: the platforms offering each title in your country, free, by subscription, to rent or to buy, and its trailers in your language.</p></div>
+      <div class="card"><div class="ico"><i data-lucide="bell"></i></div><h3>Reminders and releases</h3><p>A notification on the release day of a movie, a season or the new episode of your TV shows (at 6 PM, time adjustable), reminders at the time you choose, and a reminder to resume the show you left.</p></div>
+      <div class="card"><div class="ico"><i data-lucide="flame"></i></div><h3>Daily streak</h3><p>Watch every day to grow your streak and unlock the 3, 7 and 30-day flames.</p></div>
+      <div class="card"><div class="ico"><i data-lucide="trophy"></i></div><h3>Achievements and avatars</h3><p>Bronze, silver and gold achievements, your next goal always in sight, and 76 engraved glass avatars to unlock to personalize your profile.</p></div>
+      <div class="card"><div class="ico"><i data-lucide="chart-column"></i></div><h3>Statistics and recap</h3><p>Hours watched, favorite genres, activity, and a yearly recap in stories to share.</p></div>
+      <div class="card"><div class="ico"><i data-lucide="list"></i></div><h3>Personal lists</h3><p>Create your own lists with an icon and share them by QR code or file.</p></div>
+      <div class="card"><div class="ico"><i data-lucide="dices"></i></div><h3>Can't decide?</h3><p>The roulette picks a title from your list for you when you can't make up your mind.</p></div>
+      <div class="card"><div class="ico"><i data-lucide="cloud"></i></div><h3>Backup and sync</h3><p>Your lists backed up in the cloud and synced across your devices, or exported to a file.</p></div>
+      <div class="card"><div class="ico"><i data-lucide="eye-off"></i></div><h3>No spoilers</h3><p>Hide the titles and summaries of the episodes you haven't watched yet.</p></div>
     </div>
   </div>
 </section>
 
-<section id="parcours">
+<section id="journeys">
   <div class="wrap">
-    <h2>Les <span>parcours</span></h2>
-    <p class="sub">Des sélections de films commentés, classés par niveau. Suivez-en un, avancez sur sa carte, et chaque parcours terminé débloque un avatar.</p>
+    <h2>The <span>journeys</span></h2>
+    <p class="sub">Curated selections of movies with commentary, sorted by level. Follow one, move forward on its map, and each finished journey unlocks an avatar.</p>
     <div class="chips">
-      <span>Les Chefs-d'œuvre de Pixar</span><span>La Magie de Ghibli</span><span>Le Cinéma de Nolan</span>
-      <span>L'Obsession Kubrick</span><span>L'Univers de Tarantino</span><span>Le Cinéma de Villeneuve</span>
-      <span>Le Monde de Wes Anderson</span><span>Le Mystère David Lynch</span><span>L'Univers des Frères Coen</span>
-      <span>La Nouvelle Vague</span><span>Le Nouvel Hollywood</span><span>Le Cinéma Coréen</span>
-      <span>Cinéma Contemplatif Asiatique</span><span>Science-Fiction Philosophique</span><span>Dystopies Modernes</span>
-      <span>L'Horreur Moderne</span><span>Thrillers Psychologiques</span><span>L'Art du Braquage</span>
-      <span>L'Appel de l'Aventure</span><span>Comédies Romantiques</span><span>Tom Hanks : L'Homme Héroïque</span>
-      <span>Star Wars dans l'Ordre</span><span>Scorsese : Mafia et Remords</span><span>Palmes d'Or du XXIe Siècle</span>
-      <span>Harry Potter dans l'Ordre</span><span>Les Trois Amigos</span><span>Le Suspense Hitchcock</span>
+      <span>Pixar's Emotional Masterpieces</span><span>Ghibli Magic</span><span>Nolan's Cinema</span>
+      <span>Kubrick's Obsession</span><span>Tarantino's Universe</span><span>Villeneuve's Cinema</span>
+      <span>Wes Anderson's World</span><span>The David Lynch Mystery</span><span>The Coen Brothers Universe</span>
+      <span>The French New Wave</span><span>New Hollywood</span><span>Korean Cinema</span>
+      <span>East Asian Contemplative Cinema</span><span>Philosophical Science Fiction</span><span>Modern Dystopias</span>
+      <span>Modern Horror</span><span>Psychological Thrillers</span><span>Art of the Heist</span>
+      <span>The Call of Adventure</span><span>Romantic Comedies</span><span>Tom Hanks: The Ordinary Hero</span>
+      <span>Star Wars in Story Order</span><span>Scorsese: Mob and Guilt</span><span>21st-Century Palmes d'Or</span>
+      <span>Harry Potter in Order</span><span>The Three Amigos</span><span>Hitchcock's Suspense</span>
     </div>
   </div>
 </section>
 
-<section id="nouveautes">
+<section id="whats-new">
   <div class="wrap changes">
-    <h2>Les <span>nouveautés</span></h2>
-    <p class="sub">Ce qui a changé dans chaque version de l'app.</p>
+    <h2>What's <span>new</span></h2>
+    <p class="sub">What changed in each version of the app.</p>
 
-    <!-- New version: copy this block on top, move the "Dernière version" tag to it, and turn the previous one into a <details class="release"> with a <summary>. Keep the version alone in each <h3>: on a phone, the versions its store does not have yet are hidden (versions.json, see the script at the end). -->
     <article class="release">
-      <div class="head"><h3>4.2.6</h3><time datetime="2026-12-16">16 décembre 2026</time><span class="tag">Dernière version</span></div>
+      <div class="head"><h3>4.2.6</h3><time datetime="2026-12-16">December 16, 2026</time><span class="tag">Latest version</span></div>
       <ul>
-        <li>Bandes-annonces sur la fiche des films et séries</li>
-        <li>Synchronisation automatique plus fiable entre appareils</li>
-        <li>Section « À venir » plus compacte sur l'accueil</li>
-        <li>Espacements harmonisés sur les onglets</li>
-        <li>Petites corrections et améliorations</li>
+        <li>Trailers on movie and TV show pages</li>
+        <li>More reliable automatic sync between devices</li>
+        <li>More compact "Coming up" section on the home screen</li>
+        <li>Even spacing across the tabs</li>
+        <li>Minor fixes and improvements</li>
       </ul>
     </article>
 
     <details class="release">
-      <summary><h3>4.2.5</h3><time datetime="2026-12-11">11 décembre 2026</time></summary>
+      <summary><h3>4.2.5</h3><time datetime="2026-12-11">December 11, 2026</time></summary>
       <ul>
-        <li>Nouvelle page des succès : vitrine, paliers et prochain objectif</li>
-        <li>Avatars redessinés en verre gravé</li>
-        <li>Listes perso plus lisibles</li>
-        <li>Petites corrections et améliorations</li>
+        <li>New achievements page: showcase, tiers and next goal</li>
+        <li>Avatars redesigned in engraved glass</li>
+        <li>Clearer personal lists</li>
+        <li>Minor fixes and improvements</li>
       </ul>
     </details>
 
     <details class="release">
-      <summary><h3>4.2.4</h3><time datetime="2026-12-07">7 décembre 2026</time></summary>
+      <summary><h3>4.2.4</h3><time datetime="2026-12-07">December 7, 2026</time></summary>
       <ul>
-        <li>Réinitialiser toutes ses données depuis les réglages</li>
-        <li>Import depuis TV Time et IMDb corrigé</li>
-        <li>Récap de l'année plus soigné sur tous les écrans</li>
-        <li>Toucher un rappel ouvre directement le film ou la série</li>
-        <li>Petites corrections et améliorations</li>
+        <li>Reset all your data from the settings</li>
+        <li>Import from TV Time and IMDb fixed</li>
+        <li>Yearly Recap polished on every screen</li>
+        <li>Tapping a reminder opens the movie or show directly</li>
+        <li>Minor fixes and improvements</li>
       </ul>
     </details>
 
     <details class="release">
-      <summary><h3>4.2.3</h3><time datetime="2026-12-03">3 décembre 2026</time></summary>
+      <summary><h3>4.2.3</h3><time datetime="2026-12-03">December 3, 2026</time></summary>
       <ul>
-        <li>Réagissez avec un emoji aux films, épisodes et saisons</li>
-        <li>Vos réactions favorites dans les statistiques</li>
-        <li>3 nouveaux parcours : Harry Potter, les Trois Amigos et Hitchcock</li>
-        <li>Étape « En cours » pour les films, désactivable</li>
-        <li>Petites corrections et améliorations</li>
+        <li>React with an emoji to movies, episodes and seasons</li>
+        <li>Your favorite reactions in the statistics</li>
+        <li>3 new journeys: Harry Potter, the Three Amigos and Hitchcock</li>
+        <li>"In progress" step for movies, can be turned off</li>
+        <li>Minor fixes and improvements</li>
       </ul>
     </details>
 
     <details class="release">
-      <summary><h3>4.2.2</h3><time datetime="2026-11-30">30 novembre 2026</time></summary>
+      <summary><h3>4.2.2</h3><time datetime="2026-11-30">November 30, 2026</time></summary>
       <ul>
-        <li>Recherche corrigée en passant des films aux séries</li>
-        <li>Un message clair et « Réessayer » au lieu d'un chargement sans fin</li>
-        <li>Meilleure prise en charge des lecteurs d'écran</li>
-        <li>Liste vide par les filtres : un message l'indique</li>
-        <li>Petites corrections et améliorations</li>
+        <li>Search fixed when switching from movies to TV shows</li>
+        <li>A clear message and “Retry” instead of endless loading</li>
+        <li>Better screen reader support</li>
+        <li>List emptied by filters: a message says so</li>
+        <li>Minor fixes and improvements</li>
       </ul>
     </details>
 
     <details class="release">
-      <summary><h3>4.2.1</h3><time datetime="2026-11-26">26 novembre 2026</time></summary>
+      <summary><h3>4.2.1</h3><time datetime="2026-11-26">November 26, 2026</time></summary>
       <ul>
-        <li>Récap de l'année entièrement repensé, façon avant-première</li>
-        <li>Tendances : filtre tout, films ou séries</li>
-        <li>Une interface plus épurée, sans effets lumineux</li>
-        <li>Le rappel de série en pause ouvre directement la série</li>
-        <li>Petites corrections et améliorations</li>
+        <li>Your yearly Recap fully redesigned, premiere-style</li>
+        <li>Trends: filter all, movies or TV series</li>
+        <li>A cleaner interface, without glow effects</li>
+        <li>The paused series reminder opens the series directly</li>
+        <li>Minor fixes and improvements</li>
       </ul>
     </details>
 
     <details class="release">
-      <summary><h3>4.2.0</h3><time datetime="2026-11-25">25 novembre 2026</time></summary>
+      <summary><h3>4.2.0</h3><time datetime="2026-11-25">November 25, 2026</time></summary>
       <ul>
-        <li>Tablettes et pliables : fiches plus riches et mieux rangées</li>
-        <li>Prise en charge de l'iPhone Duo</li>
-        <li>Genres : nombre de titres et recherche en un geste</li>
-        <li>Page Mon compte repensée</li>
-        <li>Petites corrections et améliorations</li>
+        <li>Tablets and foldables: richer, better organized pages</li>
+        <li>iPhone Duo support</li>
+        <li>Genres: number of titles and search in one tap</li>
+        <li>Redesigned My account page</li>
+        <li>Minor fixes and improvements</li>
       </ul>
     </details>
 
     <details class="release">
-      <summary><h3>4.1.9</h3><time datetime="2026-11-23">23 novembre 2026</time></summary>
+      <summary><h3>4.1.9</h3><time datetime="2026-11-23">November 23, 2026</time></summary>
       <ul>
-        <li>Nouvelle carte d'accueil pour reprendre votre série</li>
-        <li>Listes de films et séries repensées</li>
-        <li>Alertes des nouveaux épisodes à 18 h, heure réglable</li>
-        <li>Paramètres et FAQ plus clairs</li>
-        <li>Petites corrections et améliorations</li>
+        <li>New home card to resume your TV show</li>
+        <li>Redesigned movie and TV show lists</li>
+        <li>New episode alerts at 6 PM, time adjustable</li>
+        <li>Clearer settings and FAQs</li>
+        <li>Minor fixes and improvements</li>
       </ul>
     </details>
 
     <details class="release">
-      <summary><h3>4.1.8</h3><time datetime="2026-11-16">16 novembre 2026</time></summary>
+      <summary><h3>4.1.8</h3><time datetime="2026-11-16">November 16, 2026</time></summary>
       <ul>
-        <li>Notification le jour où sort un nouvel épisode de vos séries</li>
-        <li>Nouvelle ligne « À venir » sur l'accueil : prochains épisodes et sorties</li>
-        <li>Progression de la saison épisode par épisode sur l'accueil</li>
-        <li>Rappels des premiers jours et récap de l'année le 1er janvier</li>
-        <li>Petites corrections et améliorations</li>
+        <li>Notification on the day a new episode of your TV shows comes out</li>
+        <li>New "Coming up" row on the home screen: next episodes and releases</li>
+        <li>Season progress episode by episode on the home screen</li>
+        <li>Reminders for your first days and yearly recap on January 1</li>
+        <li>Minor fixes and improvements</li>
       </ul>
     </details>
 
     <details class="release">
-      <summary><h3>4.1.7</h3><time datetime="2026-11-09">9 novembre 2026</time></summary>
+      <summary><h3>4.1.7</h3><time datetime="2026-11-09">November 9, 2026</time></summary>
       <ul>
-        <li>Nouvel accueil et nouvelle page Découvrir</li>
-        <li>Ajout d'un film ou d'une série plus clair, avec la fiche complète</li>
-        <li>Nouveaux boutons, plus nets dans toute l'app</li>
-        <li>Des séries qui manquaient sont de retour dans la recherche</li>
-        <li>Petites corrections et améliorations</li>
+        <li>New home screen and new Discover page</li>
+        <li>Clearer way to add a movie or TV show, with the full page</li>
+        <li>New, sharper buttons throughout the app</li>
+        <li>Missing TV shows are back in search</li>
+        <li>Minor fixes and improvements</li>
       </ul>
     </details>
 
     <details class="release">
-      <summary><h3>4.1.6</h3><time datetime="2026-11-04">4 novembre 2026</time></summary>
+      <summary><h3>4.1.6</h3><time datetime="2026-11-04">November 4, 2026</time></summary>
       <ul>
-        <li>Nouvel accueil : la grande affiche du titre à reprendre</li>
-        <li>Nouvelle barre de navigation flottante sur iPhone</li>
-        <li>Parcours et statistiques de l'année redessinés</li>
-        <li>Messages plus clairs en cas d'erreur ou de liste vide</li>
-        <li>Petites corrections et améliorations</li>
+        <li>New home screen: a big poster of the title to resume</li>
+        <li>New floating navigation bar on iPhone</li>
+        <li>Redesigned journeys and yearly statistics</li>
+        <li>Clearer messages for errors and empty lists</li>
+        <li>Minor fixes and improvements</li>
       </ul>
     </details>
 
     <details class="release">
-      <summary><h3>4.1.5</h3><time datetime="2026-11-01">1er novembre 2026</time></summary>
+      <summary><h3>4.1.5</h3><time datetime="2026-11-01">November 1, 2026</time></summary>
       <ul>
-        <li>Vue compacte des séries : l'affiche de la série au lieu de celle de la saison</li>
-        <li>Le bouton « Voir » des notifications fonctionne même après avoir changé d'écran</li>
-        <li>Petites corrections et améliorations</li>
+        <li>Compact TV show view: the show's poster instead of the season's</li>
+        <li>The "View" button in notifications works even after changing screens</li>
+        <li>Minor fixes and improvements</li>
       </ul>
     </details>
 
     <details class="release">
-      <summary><h3>4.1.4</h3><time datetime="2026-10-26">26 octobre 2026</time></summary>
+      <summary><h3>4.1.4</h3><time datetime="2026-10-26">October 26, 2026</time></summary>
       <ul>
-        <li>Noter un film depuis sa fiche fonctionne de nouveau</li>
-        <li>Nouvelle vue compacte pour les séries</li>
-        <li>Titres sous les affiches dans la vue alternative des films</li>
-        <li>Fiches plus rapides à ouvrir</li>
-        <li>Petites corrections et améliorations</li>
+        <li>Rating a movie from its page works again</li>
+        <li>New compact view for TV shows</li>
+        <li>Titles under the posters in the alternative movie view</li>
+        <li>Pages open faster</li>
+        <li>Minor fixes and improvements</li>
       </ul>
     </details>
 
     <details class="release">
-      <summary><h3>4.1.3</h3><time datetime="2026-10-23">23 octobre 2026</time></summary>
+      <summary><h3>4.1.3</h3><time datetime="2026-10-23">October 23, 2026</time></summary>
       <ul>
-        <li>Un rappel pour reprendre la série en cours</li>
-        <li>Nouvel écran Mon compte, plus simple</li>
-        <li>Nouvelle carte de série de visionnage</li>
-        <li>Fiches détail et fenêtres redessinées</li>
-        <li>Petites corrections et améliorations</li>
+        <li>A reminder to resume the TV show you're watching</li>
+        <li>New, simpler My account screen</li>
+        <li>New watch streak card</li>
+        <li>Redesigned detail pages and dialogs</li>
+        <li>Minor fixes and improvements</li>
       </ul>
     </details>
 
     <details class="release">
-      <summary><h3>4.1.2</h3><time datetime="2026-10-21">21 octobre 2026</time></summary>
+      <summary><h3>4.1.2</h3><time datetime="2026-10-21">October 21, 2026</time></summary>
       <ul>
-        <li>Suivez un parcours et sa progression sur une nouvelle carte</li>
-        <li>3 nouveaux parcours : Star Wars, Scorsese et les Palmes d'Or</li>
-        <li>Où regarder, directement sur la fiche</li>
-        <li>Nouvel historique de visionnage</li>
-        <li>Petites corrections et améliorations</li>
+        <li>Follow a journey and its progress on a new card</li>
+        <li>3 new journeys: Star Wars, Scorsese and the Palmes d'Or</li>
+        <li>Where to watch, right on the title's page</li>
+        <li>New watch history</li>
+        <li>Minor fixes and improvements</li>
       </ul>
     </details>
 
     <details class="release">
-      <summary><h3>4.1.1</h3><time datetime="2026-10-19">19 octobre 2026</time></summary>
+      <summary><h3>4.1.1</h3><time datetime="2026-10-19">October 19, 2026</time></summary>
       <ul>
-        <li>Réorganisez vos listes : appui long puis glissez</li>
-        <li>Retirez la note d'un film ou d'une saison déjà noté</li>
-        <li>Recherche plus claire : filtres d'année et de genres regroupés derrière un seul bouton</li>
-        <li>Titres et résumés en anglais quand votre langue est peu traduite</li>
-        <li>Petites corrections et améliorations</li>
+        <li>Reorder your lists: long press, then drag</li>
+        <li>Remove the rating of a movie or season you already rated</li>
+        <li>Clearer search: year and genre filters grouped behind one button</li>
+        <li>Titles and summaries in English when your language has few translations</li>
+        <li>Minor fixes and improvements</li>
       </ul>
     </details>
 
     <details class="release">
-      <summary><h3>4.1.0</h3><time datetime="2026-10-18">18 octobre 2026</time></summary>
+      <summary><h3>4.1.0</h3><time datetime="2026-10-18">October 18, 2026</time></summary>
       <ul>
-        <li>Films, séries ou les deux : choisissez ce que vous suivez, l'app masque le reste</li>
-        <li>Nouveaux filtres de durée et de note, avec un graphique de vos propres titres</li>
-        <li>Paramètres réorganisés, chaque option expliquée</li>
-        <li>Sauvegarde automatique activée par défaut sur les nouvelles installations</li>
-        <li>Nouveau bouton d'ajout, images plus belles pendant le chargement et animations entre les onglets</li>
-        <li>Petites corrections et améliorations</li>
+        <li>Movies, TV shows or both: choose what you track, the app hides the rest</li>
+        <li>New length and rating filters, with a chart of your own titles</li>
+        <li>Reorganized settings, every option explained</li>
+        <li>Automatic backup on by default for new installs</li>
+        <li>New add button, nicer images while loading and animations between tabs</li>
+        <li>Minor fixes and improvements</li>
       </ul>
     </details>
 
     <details class="release">
-      <summary><h3>4.0.9</h3><time datetime="2026-10-16">16 octobre 2026</time></summary>
+      <summary><h3>4.0.9</h3><time datetime="2026-10-16">October 16, 2026</time></summary>
       <ul>
-        <li>Importez votre historique TV Time, Letterboxd ou IMDb : films, séries, épisodes vus, notes et liste à voir</li>
-        <li>Dès l'accueil, récupérez votre historique au lieu de choisir vos premiers titres</li>
-        <li>Les titres en coréen, japonais, russe… non traduits s'affichent désormais en anglais</li>
-        <li>Petites corrections et améliorations</li>
+        <li>Import your TV Time, Letterboxd or IMDb history: movies, TV shows, watched episodes, ratings and watchlist</li>
+        <li>Right from the welcome screen, bring your history instead of picking your first titles</li>
+        <li>Untranslated Korean, Japanese, Russian… titles now show in English</li>
+        <li>Minor fixes and improvements</li>
       </ul>
     </details>
 
     <details class="release">
-      <summary><h3>4.0.8</h3><time datetime="2026-10-15">15 octobre 2026</time></summary>
+      <summary><h3>4.0.8</h3><time datetime="2026-10-15">October 15, 2026</time></summary>
       <ul>
-        <li>Récap annuel entièrement repensé, en stories animées</li>
-        <li>Date de visionnage oubliée ? Marquez-la comme inconnue : le titre reste vu, sans fausser vos stats</li>
-        <li>Logo de fête dans la barre pour Halloween, Noël et la Saint-Valentin</li>
-        <li>Thème clair plus chaleureux et nouveaux onglets en pilule</li>
-        <li>FAQ repensée avec une recherche par mots et de nouvelles questions</li>
-        <li>Vos listes sont mieux protégées lors de la synchronisation entre appareils</li>
-        <li>Réorganisation du Top 5 et des listes perso corrigée</li>
-        <li>Les rappels suivent leurs titres après une synchronisation et ne peuvent plus être programmés dans le passé</li>
-        <li>Le bouton « Ajouter » ne cache plus le dernier élément de vos listes</li>
-        <li>Petites corrections et améliorations</li>
+        <li>Yearly recap fully redesigned, in animated stories</li>
+        <li>Forgot the watch date? Mark it as unknown: the title stays watched without skewing your stats</li>
+        <li>Festive logo in the bar for Halloween, Christmas and Valentine's Day</li>
+        <li>Warmer light theme and new pill-shaped tabs</li>
+        <li>Redesigned FAQs with keyword search and new questions</li>
+        <li>Your lists are better protected when syncing between devices</li>
+        <li>Fixed reordering of the Top 5 and personal lists</li>
+        <li>Reminders follow their titles after a sync and can no longer be set in the past</li>
+        <li>The "Add" button no longer hides the last item of your lists</li>
+        <li>Minor fixes and improvements</li>
       </ul>
     </details>
 
     <details class="release">
-      <summary><h3>4.0.7</h3><time datetime="2026-10-12">12 octobre 2026</time></summary>
+      <summary><h3>4.0.7</h3><time datetime="2026-10-12">October 12, 2026</time></summary>
       <ul>
-        <li>Marquer une saison comme vue propose aussi de marquer les saisons précédentes</li>
-        <li>Films : plus d'étape « en cours », un seul geste pour marquer un film comme vu</li>
-        <li>Nouvelle barre de recherche sur l'accueil, pour les films comme pour les séries</li>
-        <li>La roulette « Pas d'inspiration ? » arrive sur l'accueil</li>
-        <li>Rappels proposés à 20 h par défaut, heure modifiable dans les paramètres</li>
-        <li>Nouveau bouton d'ajout, qui se replie quand on fait défiler</li>
-        <li>Fiches réorganisées : épisodes et casting avant les notes personnelles</li>
-        <li>Un film ou une saison déjà vu s'ouvre directement depuis la recherche</li>
-        <li>Petites corrections et améliorations</li>
+        <li>Marking a season as watched also offers to mark the previous seasons</li>
+        <li>Movies: no more "in progress" step, one gesture to mark a movie as watched</li>
+        <li>New search bar on the home screen, for movies and TV shows alike</li>
+        <li>The "Can't decide?" roulette comes to the home screen</li>
+        <li>Reminders suggested at 8 PM by default, time adjustable in the settings</li>
+        <li>New add button that collapses when you scroll</li>
+        <li>Reorganized pages: episodes and cast before personal notes</li>
+        <li>A movie or season already watched opens directly from search</li>
+        <li>Minor fixes and improvements</li>
       </ul>
     </details>
 
     <details class="release">
-      <summary><h3>4.0.6</h3><time datetime="2026-10-08">8 octobre 2026</time></summary>
+      <summary><h3>4.0.6</h3><time datetime="2026-10-08">October 8, 2026</time></summary>
       <ul>
-        <li>Nouveau design pour tablettes et téléphones pliables : menu latéral, liste et fiche côte à côte</li>
-        <li>Série de jours de visionnage : suivez vos jours de suite, avec un rappel le soir en option</li>
-        <li>Nouveaux avatars flamme à débloquer avec vos séries de 3, 7 et 30 jours</li>
-        <li>Nouvelle page de connexion</li>
-        <li>Un seul lien pour partager l'app, qui ouvre le bon store</li>
-        <li>Petites corrections et améliorations</li>
+        <li>New design for tablets and foldable phones: side menu, list and page side by side</li>
+        <li>Daily watch streak: track your days in a row, with an optional evening reminder</li>
+        <li>New flame avatars to unlock with your 3, 7 and 30-day streaks</li>
+        <li>New sign-in page</li>
+        <li>A single link to share the app, which opens the right store</li>
+        <li>Minor fixes and improvements</li>
       </ul>
     </details>
 
     <details class="release">
-      <summary><h3>4.0.5</h3><time datetime="2026-10-05">5 octobre 2026</time></summary>
+      <summary><h3>4.0.5</h3><time datetime="2026-10-05">October 5, 2026</time></summary>
       <ul>
-        <li>Nouveau profil : avatar, ancienneté, succès, parcours, compte et paramètres au même endroit</li>
-        <li>69 avatars à débloquer avec les succès et les parcours terminés</li>
-        <li>Nom de profil modifiable</li>
-        <li>Notes facultatives : terminez un film ou une saison sans le noter</li>
-        <li>Badge « Dans votre Watch List » dans la recherche, les tendances et les filmographies</li>
-        <li>Recherches récentes sur les écrans de recherche</li>
-        <li>Paramètres réorganisés par sections, avec de nouvelles options : anti-spoilers, écran d'ouverture, style de notation, vibrations et cache</li>
-        <li>Top 5 repensé, avec des suggestions tirées de vos titres les mieux notés</li>
-        <li>FAQ mise à jour</li>
-        <li>Petites corrections et améliorations</li>
+        <li>New profile: avatar, member since, achievements, journeys, account and settings in one place</li>
+        <li>69 avatars to unlock with achievements and finished journeys</li>
+        <li>Editable profile name</li>
+        <li>Optional ratings: finish a movie or season without rating it</li>
+        <li>"In your Watch List" badge in search, trends and filmographies</li>
+        <li>Recent searches on the search screens</li>
+        <li>Settings organized in sections, with new options: no spoilers, start screen, rating style, vibrations and cache</li>
+        <li>Redesigned Top 5, with suggestions from your best-rated titles</li>
+        <li>Updated FAQs</li>
+        <li>Minor fixes and improvements</li>
       </ul>
     </details>
 
     <details class="release">
-      <summary><h3>4.0.4</h3><time datetime="2026-10-04">4 octobre 2026</time></summary>
+      <summary><h3>4.0.4</h3><time datetime="2026-10-04">October 4, 2026</time></summary>
       <ul>
-        <li>Correction du blocage de l'application après le geste retour sur Android</li>
+        <li>Fixed the app freezing after the back gesture on Android</li>
       </ul>
     </details>
 
     <details class="release">
-      <summary><h3>4.0.3</h3><time datetime="2026-10-03">3 octobre 2026</time></summary>
+      <summary><h3>4.0.3</h3><time datetime="2026-10-03">October 3, 2026</time></summary>
       <ul>
-        <li>Nouvelles langues : portugais (Brésil), italien et allemand</li>
-        <li>Titres et résumés dans la langue choisie, mise à jour dès qu'on la change</li>
-        <li>Nouveau geste retour sur Android</li>
-        <li>Nouvelles animations : barres de progression, notes, barre du bas</li>
-        <li>Petites corrections et améliorations</li>
+        <li>New languages: Portuguese (Brazil), Italian and German</li>
+        <li>Titles and summaries in the chosen language, updated as soon as you change it</li>
+        <li>New back gesture on Android</li>
+        <li>New animations: progress bars, ratings, bottom bar</li>
+        <li>Minor fixes and improvements</li>
       </ul>
     </details>
 
     <details class="release">
-      <summary><h3>4.0.2</h3><time datetime="2026-09-30">30 septembre 2026</time></summary>
+      <summary><h3>4.0.2</h3><time datetime="2026-09-30">September 30, 2026</time></summary>
       <ul>
-        <li>Thème Système, Clair ou Sombre, avec un sélecteur unique à drapeaux pour la langue, la région et le thème</li>
-        <li>Région au choix pour la disponibilité en streaming, avec indication quand les offres viennent d'un autre pays</li>
-        <li>Recherche : filtres par année et par genre (plusieurs genres possibles), défilement infini</li>
-        <li>Nouveau sélecteur d'année par décennie</li>
-        <li>Plus de recommandations à la découverte de l'app</li>
-        <li>L'accueil s'affiche dès qu'un titre est dans la liste, noté ou non</li>
-        <li>Bandeau hors-ligne, bouton « Réessayer » en cas d'erreur réseau et tirer pour rafraîchir</li>
-        <li>Nombre de filtres actifs affiché sur les listes Films et Séries</li>
-        <li>Nouvel en-tête des listes perso : mur d'affiches et éventail de posters</li>
-        <li>Illustrations animées pour tous les écrans vides et les images manquantes</li>
-        <li>Page « À propos de moi » refaite et application plus légère</li>
-        <li>Texte qui suit la taille de police du téléphone</li>
-        <li>Petites corrections et améliorations</li>
+        <li>System, Light or Dark theme, with a single flag picker for language, region and theme</li>
+        <li>Choose your region for streaming availability, with a note when offers come from another country</li>
+        <li>Search: year and genre filters (several genres possible), infinite scrolling</li>
+        <li>New year picker by decade</li>
+        <li>More recommendations when you first discover the app</li>
+        <li>The home screen shows as soon as a title is in your list, rated or not</li>
+        <li>Offline banner, "Retry" button on network errors and pull to refresh</li>
+        <li>Number of active filters shown on the Movies and TV shows lists</li>
+        <li>New header for personal lists: poster wall and poster fan</li>
+        <li>Animated illustrations for all empty screens and missing images</li>
+        <li>Redesigned "About me" page and a lighter app</li>
+        <li>Text follows the phone's font size</li>
+        <li>Minor fixes and improvements</li>
       </ul>
     </details>
 
     <details class="release">
-      <summary><h3>4.0.1</h3><time datetime="2026-09-28">28 septembre 2026</time></summary>
+      <summary><h3>4.0.1</h3><time datetime="2026-09-28">September 28, 2026</time></summary>
       <ul>
-        <li>Nouvelle découverte de l'app : mur d'affiches, choix des premiers titres à regarder, rappel de sortie</li>
-        <li>Écran Découvrir repensé : recherche en premier, top 10 films et séries, parcours, tendances et sorties</li>
-        <li>Accueil repensé : un seul fil films et séries (reprendre, à regarder ensuite, recommandations, Top 5)</li>
-        <li>Nouvelle page Statistiques</li>
-        <li>Astuces à la première utilisation</li>
-        <li>Nouveau fond lumineux sur Découvrir et les fiches films et séries</li>
-        <li>Titres et résumés dans la langue du téléphone quand l'app n'est pas traduite</li>
-        <li>Liens vers les stores ajoutés aux partages (Top 5, listes, récap annuel)</li>
-        <li>Statistiques d'usage soumises à votre accord, désactivées par défaut</li>
-        <li>Petites corrections et améliorations</li>
+        <li>New first-time experience: poster wall, pick your first titles to watch, release reminder</li>
+        <li>Redesigned Discover screen: search first, top 10 movies and TV shows, journeys, trends and releases</li>
+        <li>Redesigned home screen: a single movie and TV show feed (resume, watch next, recommendations, Top 5)</li>
+        <li>New Statistics page</li>
+        <li>Tips on first use</li>
+        <li>New glowing background on Discover and on movie and TV show pages</li>
+        <li>Titles and summaries in the phone's language when the app isn't translated</li>
+        <li>Store links added to shares (Top 5, lists, yearly recap)</li>
+        <li>Usage statistics only with your consent, off by default</li>
+        <li>Minor fixes and improvements</li>
       </ul>
     </details>
 
     <details class="release">
-      <summary><h3>4.0.0</h3><time datetime="2026-09-26">26 septembre 2026</time></summary>
+      <summary><h3>4.0.0</h3><time datetime="2026-09-26">September 26, 2026</time></summary>
       <ul>
-        <li>Nouveau design complet de l'app : profondeur, animations, thème clair plus lisible</li>
-        <li>Listes, grilles et fiches films et séries repensées</li>
-        <li>Sauvegarde automatique dans le cloud, synchronisée entre appareils</li>
-        <li>Export et import d'une sauvegarde complète dans un fichier</li>
-        <li>5 nouveaux parcours : Horreur moderne, Wes Anderson, Tarantino, Villeneuve, Kubrick</li>
-        <li>Démarrage plus rapide et application plus légère</li>
-        <li>Petites corrections et améliorations</li>
+        <li>Complete redesign of the app: depth, animations, more readable light theme</li>
+        <li>Redesigned lists, grids and movie and TV show pages</li>
+        <li>Automatic cloud backup, synced between devices</li>
+        <li>Export and import a full backup to a file</li>
+        <li>5 new journeys: Modern Horror, Wes Anderson, Tarantino, Villeneuve, Kubrick</li>
+        <li>Faster startup and a lighter app</li>
+        <li>Minor fixes and improvements</li>
       </ul>
     </details>
 
     <div class="history">
-      <h3>Avant la 4.0</h3>
-      <div class="year"><b>2026</b><p>Historique de visionnage, sorties à venir, alertes de sortie, épisodes cochés un par un, version tablette, tendances séries.</p></div>
-      <div class="year"><b>2025</b><p>Nouvelle interface, parcours guidés, récap annuel, sagas, roulette, listes partagées par QR code, épingles.</p></div>
-      <div class="year"><b>2024</b><p>Listes perso partageables, fiches acteurs et réalisateurs, statistiques, nouveau logo.</p></div>
-      <div class="year"><b>2023</b><p>Succès, plateformes de streaming, tendances et recommandations, export de la liste, connexion Apple.</p></div>
-      <div class="year"><b>2022</b><p>Lancement de Watch List : suivi des films et séries, rappels, Top 5, sauvegarde avec un compte.</p></div>
+      <h3>Before 4.0</h3>
+      <div class="year"><b>2026</b><p>Watch history, upcoming releases, release alerts, episodes checked one by one, tablet version, TV show trends.</p></div>
+      <div class="year"><b>2025</b><p>New interface, guided journeys, yearly recap, collections, roulette, lists shared by QR code, pins.</p></div>
+      <div class="year"><b>2024</b><p>Shareable personal lists, actor and director pages, statistics, new logo.</p></div>
+      <div class="year"><b>2023</b><p>Achievements, streaming platforms, trends and recommendations, list export, Sign in with Apple.</p></div>
+      <div class="year"><b>2022</b><p>Watch List launch: movie and TV show tracking, reminders, Top 5, backup with an account.</p></div>
     </div>
   </div>
 </section>
 
 <section id="faq">
   <div class="wrap faq">
-    <h2>Questions <span>fréquentes</span></h2>
-    <p class="sub">Les réponses complètes sont aussi dans l'app, dans la FAQ.</p>
-    <details><summary>L'application est-elle gratuite ?</summary><p>Oui, Watch List est gratuite et sans pub, sur iPhone, iPad et Android.</p></details>
-    <details><summary>Comment retrouver mes données sur un autre appareil ?</summary><p>Connectez-vous depuis Profil &gt; Mon compte : vos listes sont sauvegardées automatiquement dans le cloud et synchronisées entre vos appareils. Vous pouvez aussi exporter une sauvegarde dans un fichier depuis Paramètres &gt; Mes données.</p></details>
-    <details><summary>Je ne regarde que des films (ou que des séries), puis-je masquer le reste ?</summary><p>Oui. Dans Paramètres &gt; Films et séries, choisissez « Films uniquement » ou « Séries uniquement » : l'onglet, les sections de l'accueil, les listes et les parcours de l'autre type disparaissent. Vos statistiques et vos imports gardent tous vos titres, et vous pouvez revenir à « Films et séries » à tout moment.</p></details>
-    <details><summary>Puis-je importer mon historique TV Time, Letterboxd ou IMDb ?</summary><p>Oui. Dans Paramètres &gt; Mes données &gt; Importer depuis une autre app, choisissez le fichier d'export (.zip, .csv ou .json) : films, séries, épisodes vus, notes et liste à voir sont récupérés. Les titres déjà dans votre Watch List sont complétés, jamais dupliqués.</p></details>
-    <details><summary>Puis-je regarder les films dans l'app ?</summary><p>Non. Watch List vous indique où chaque titre est disponible (Netflix, Prime Video…) mais ne diffuse pas de contenu.</p></details>
-    <details><summary>Puis-je l'utiliser sans internet ?</summary><p>Vous pouvez consulter vos listes hors ligne. La recherche et les tendances demandent une connexion.</p></details>
-    <details><summary>Que sont les parcours ?</summary><p>Des sélections thématiques de films commentés (Pixar, Ghibli, Nolan, Star Wars, Nouvelle Vague…), classés par niveau. Suivez-en un : il s'affiche en haut des parcours et sur l'accueil, avec le prochain film à voir. Votre progression avance à chaque film vu, et terminer un parcours débloque un avatar.</p></details>
-    <details><summary>Comment fonctionne la série de jours ?</summary><p>Chaque jour où vous terminez un film ou une saison, ou cochez un épisode, compte. 3, 7 et 30 jours de suite débloquent des succès. Un rappel à 20 h, si vous n'avez rien regardé dans la journée, peut être activé dans Paramètres &gt; Notifications.</p></details>
-    <details><summary>Comment être prévenu d'un nouvel épisode ?</summary><p>Activez « Nouveaux épisodes » dans Paramètres &gt; Notifications : une notification arrive le jour où sort la suite de vos séries en cours ou terminées, sans rien activer série par série. Elle part à 18 h par défaut, l'heure se change juste en dessous.</p></details>
-    <details><summary>Comment repartir de zéro ?</summary><p>Paramètres &gt; Mes données &gt; Réinitialiser toutes les données : vos films, séries, listes, historique, succès et rappels sont effacés de ce téléphone, vos réglages et votre compte sont conservés. Si la sauvegarde automatique est activée, la sauvegarde cloud est vidée aussi. Pensez à exporter une sauvegarde avant.</p></details>
-    <details><summary>Comment supprimer mon compte ?</summary><p>Profil &gt; Mon compte &gt; Supprimer mon compte. Votre compte et vos sauvegardes dans le cloud sont supprimés définitivement.</p></details>
-    <details><summary>Comment vous contacter ?</summary><p>Depuis l'app, dans Paramètres &gt; Aide et contact &gt; Envoyer un mail, ou sur <a href="https://twitter.com/Watch_List_App">@Watch_List_App</a>.</p></details>
+    <h2>Frequently asked <span>questions</span></h2>
+    <p class="sub">The full answers are also in the app, in the FAQs.</p>
+    <details><summary>Is the app free?</summary><p>Yes, Watch List is free and ad-free, on iPhone, iPad and Android.</p></details>
+    <details><summary>How do I get my data on another device?</summary><p>Log in from Profile &gt; My account: your lists are automatically backed up in the cloud and synced across your devices. You can also export a backup to a file from Settings &gt; My data.</p></details>
+    <details><summary>I only watch movies (or only TV shows), can I hide the rest?</summary><p>Yes. In Settings &gt; Movies and TV shows, choose “Movies only” or “TV shows only”: the tab, home sections, lists and journeys of the other type disappear. Your statistics and imports keep all your titles, and you can switch back to “Movies and TV shows” at any time.</p></details>
+    <details><summary>Can I import my TV Time, Letterboxd or IMDb history?</summary><p>Yes. In Settings &gt; My data &gt; Import from another app, choose the export file (.zip, .csv or .json): movies, TV shows, watched episodes, ratings and watchlist are brought over. Titles already in your Watch List are completed, never duplicated.</p></details>
+    <details><summary>Can I watch movies in the app?</summary><p>No. Watch List tells you where each title is available (Netflix, Prime Video…) but doesn't stream any content.</p></details>
+    <details><summary>Can I use it offline?</summary><p>You can view your lists offline. Search and trends need a connection.</p></details>
+    <details><summary>What are journeys?</summary><p>Themed selections of movies with commentary (Pixar, Ghibli, Nolan, Star Wars, French New Wave…), sorted by level. Follow one: it shows at the top of the journeys and on the home screen, with the next movie to watch. Your progress moves forward with each movie watched, and finishing a journey unlocks an avatar.</p></details>
+    <details><summary>How does the daily streak work?</summary><p>Every day you finish a movie or a season, or check off an episode, counts. 3, 7 and 30 days in a row unlock achievements. A reminder at 8 PM, if you haven't watched anything that day, can be turned on in Settings &gt; Notifications.</p></details>
+    <details><summary>How do I get notified of a new episode?</summary><p>Turn on “New episodes” in Settings &gt; Notifications: a notification arrives on the day the next episode of your ongoing or finished TV shows comes out, without turning anything on show by show. It's sent at 6 PM by default; the time can be changed just below.</p></details>
+    <details><summary>How do I start over?</summary><p>Settings &gt; My data &gt; Reset all data: your movies, TV shows, lists, history, achievements and reminders are erased from this phone; your settings and your account are kept. If automatic backup is on, the cloud backup is emptied too. Remember to export a backup first.</p></details>
+    <details><summary>How do I delete my account?</summary><p>Profile &gt; My account &gt; Delete my account. Your account and your cloud backups are permanently deleted. Without the app, follow <a href="/en/delete-account/">this page</a>.</p></details>
+    <details><summary>How do I contact you?</summary><p>From the app, in Settings &gt; Help and contact &gt; Send email, or on <a href="https://twitter.com/Watch_List_App">@Watch_List_App</a>.</p></details>
   </div>
 </section>
-
 </main>
 
 <footer>
   <div class="wrap">
     <div class="links">
       <a href="https://twitter.com/Watch_List_App">@Watch_List_App</a>
-      <a href="https://ko-fi.com/watchlist">Soutenir sur Ko-fi</a>
-      <a href="confidentialite.html">Confidentialité</a>
+      <a href="https://ko-fi.com/watchlist">Support on Ko-fi</a>
+      <a href="/en/privacy/">Privacy</a>
+      <a href="/en/delete-account/">Delete your account</a>
     </div>
-    <p>Films et séries fournis par <a href="https://www.themoviedb.org">TMDB</a>. Watch List utilise l'API TMDB sans être approuvée ni certifiée par TMDB.</p>
+    <p>Movies and TV shows provided by <a href="https://www.themoviedb.org">TMDB</a>. Watch List uses the TMDB API but is not endorsed or certified by TMDB.</p>
   </div>
 </footer>
 
@@ -561,7 +486,7 @@
   // (versions.json: the version live on each store, from the start of its
   // rollout, refreshed hourly by .github/workflows/store-versions.yml).
   // Computers, unknown platforms or no file: every version. The newest one
-  // shown gets the "Dernière version" tag, opened.
+  // shown gets the "latest version" tag, opened.
   (async () => {
     const ua = navigator.userAgent;
     const os = /Android/i.test(ua) ? "android"
@@ -570,7 +495,7 @@
     if (!os) return;
     let live;
     try {
-      live = (await (await fetch("versions.json", { cache: "no-store" })).json())[os];
+      live = (await (await fetch("/versions.json", { cache: "no-store" })).json())[os];
     } catch { return; }
     if (!/^\d+(\.\d+)+$/.test(live || "")) return;
     const parts = (v) => v.split(".").map(Number);
@@ -581,14 +506,14 @@
       }
       return false;
     };
-    const shown = [...document.querySelectorAll("#nouveautes .release")].filter((release) => {
+    const shown = [...document.querySelectorAll("#whats-new .release")].filter((release) => {
       const version = release.querySelector("h3")?.textContent.trim() || "";
       const hide = /^\d+(\.\d+)+$/.test(version) && newer(version, live);
       if (hide) release.style.display = "none";
       return !hide;
     });
     const latest = shown[0];
-    const tag = document.querySelector("#nouveautes .tag");
+    const tag = document.querySelector("#whats-new .tag");
     if (latest && latest.tagName === "DETAILS" && tag) {
       latest.open = true;
       latest.querySelector("summary").appendChild(tag);
@@ -596,7 +521,7 @@
   })();
 
   lucide.createIcons();
-  // Opened on an anchor (the app's "What's new" opens #nouveautes): the
+  // Opened on an anchor (the app's "What's new" opens #whats-new): the
   // browser jumped there before the logo, the icons and the fonts took their
   // room, and the section went further down. Back on it once all is laid out.
   if (location.hash) {
@@ -604,6 +529,15 @@
     addEventListener("load", () => document.fonts.ready.then(() =>
       target && target.scrollIntoView({ behavior: "instant" })));
   }
+</script>
+<script>
+  document.querySelectorAll("[data-lang]").forEach((a) => a.addEventListener("click", () => {
+    try { localStorage.setItem("lang", a.dataset.lang); } catch {}
+  }));
+  // Closes the menu on a click outside it.
+  document.addEventListener("click", (e) => document.querySelectorAll(".lang[open]").forEach((menu) => {
+    if (!menu.contains(e.target)) menu.open = false;
+  }));
 </script>
 </body>
 </html>

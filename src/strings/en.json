@@ -1,0 +1,21 @@
+{
+  "lang_name": "English",
+  "home_description": "Track every movie and TV show you watch. Rate them, rank your Top 5, unlock achievements, avatars and journeys. Free on iOS and Android.",
+  "og_description": "All your movies and TV shows, one list. Free on iOS and Android.",
+  "nav_features": "Features",
+  "nav_whats_new": "What's new",
+  "nav_faq": "FAQ",
+  "language": "Language",
+  "latest_tag": "Latest version",
+  "date_format": "{month} {d}, {y}",
+  "day_one": "",
+  "months": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"],
+  "privacy_title": "Privacy",
+  "privacy_description": "Privacy policy of the Watch List app.",
+  "delete_title": "Delete your account",
+  "delete_description": "How to delete your Watch List account and its data.",
+  "footer_support": "Support on Ko-fi",
+  "footer_privacy": "Privacy",
+  "footer_delete": "Delete your account",
+  "footer_tmdb": "Movies and TV shows provided by <a href=\"https://www.themoviedb.org\">TMDB</a>. Watch List uses the TMDB API but is not endorsed or certified by TMDB."
+}

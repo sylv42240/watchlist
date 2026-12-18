@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Konto löschen · Watch List</title>
+<meta name="description" content="So löschst du dein Watch List Konto und die zugehörigen Daten.">
+<meta name="theme-color" content="#1c1d22">
+<link rel="icon" href="/icon.png">
+<link rel="canonical" href="https://watchlist.seracapital.fr/de/delete-account/">
+<link rel="alternate" hreflang="fr" href="https://watchlist.seracapital.fr/fr/delete-account/">
+<link rel="alternate" hreflang="en" href="https://watchlist.seracapital.fr/en/delete-account/">
+<link rel="alternate" hreflang="es" href="https://watchlist.seracapital.fr/es/delete-account/">
+<link rel="alternate" hreflang="de" href="https://watchlist.seracapital.fr/de/delete-account/">
+<link rel="alternate" hreflang="it" href="https://watchlist.seracapital.fr/it/delete-account/">
+<link rel="alternate" hreflang="pt" href="https://watchlist.seracapital.fr/pt/delete-account/">
+<link rel="alternate" hreflang="x-default" href="https://watchlist.seracapital.fr/en/delete-account/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/legal.css">
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <a class="brand" href="/de/"><b>WATCH</b> LIST</a>
+    <details class="lang"><summary aria-label="Sprache">DE</summary><div><a href="/fr/delete-account/" hreflang="fr" lang="fr" data-lang="fr">Français</a><a href="/en/delete-account/" hreflang="en" lang="en" data-lang="en">English</a><a href="/es/delete-account/" hreflang="es" lang="es" data-lang="es">Español</a><a href="/de/delete-account/" hreflang="de" lang="de" data-lang="de" aria-current="page">Deutsch</a><a href="/it/delete-account/" hreflang="it" lang="it" data-lang="it">Italiano</a><a href="/pt/delete-account/" hreflang="pt" lang="pt" data-lang="pt">Português</a></div></details>
+  </div>
+</nav>
+
+<main class="wrap doc">
+  <h1>Dein <span>Konto</span> löschen</h1>
+  <p class="meta">App Watch List, herausgegeben von Sylvain G.</p>
+
+  <h2>In der App</h2>
+  <ol class="steps">
+    <li>Öffne Watch List und melde dich an.</li>
+    <li>Gehe zu <em>Profil &gt; Mein Konto</em>.</li>
+    <li>Tippe auf <em>Mein Konto löschen</em> und bestätige.</li>
+  </ol>
+
+  <h2>Ohne die App</h2>
+  <p>Schreib an <a href="mailto:watchlist.query@gmail.com?subject=Watch%20List%20-%20Konto%20l%C3%B6schen">watchlist.query@gmail.com</a> von der E-Mail-Adresse deines Kontos, mit dem Betreff „Konto löschen“. Das Konto wird innerhalb von 30 Tagen gelöscht, und du erhältst eine Bestätigung.</p>
+
+  <h2>Gelöschte Daten</h2>
+  <ul>
+    <li>Dein Konto (E-Mail-Adresse, Kennung, mit Google oder Apple verknüpfter Name).</li>
+    <li>Deine Cloud-Sicherungen: Listen, Bewertungen, Sehdaten, eigene Listen, Avatar, Einstellungen.</li>
+  </ul>
+  <p>Die Löschung in der App erfolgt sofort und ist endgültig. Die auf deinem Handy gespeicherten Daten werden gelöscht, wenn du die App deinstallierst.</p>
+
+  <h2>Aufbewahrte Daten</h2>
+  <p>Es werden keine Daten aufbewahrt, die mit deinem Konto verknüpft sind. Nutzungsstatistiken (nur wenn du zugestimmt hast) und Absturzberichte sind nicht mit deinem Konto verknüpft; Google löscht sie automatisch nach spätestens 14 Monaten.</p>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a href="/de/">Watch List</a> · <a href="/de/privacy/">Datenschutz</a> · <a href="mailto:watchlist.query@gmail.com">watchlist.query@gmail.com</a>
+  </div>
+</footer>
+<script>
+  document.querySelectorAll("[data-lang]").forEach((a) => a.addEventListener("click", () => {
+    try { localStorage.setItem("lang", a.dataset.lang); } catch {}
+  }));
+  // Closes the menu on a click outside it.
+  document.addEventListener("click", (e) => document.querySelectorAll(".lang[open]").forEach((menu) => {
+    if (!menu.contains(e.target)) menu.open = false;
+  }));
+</script>
+</body>
+</html>

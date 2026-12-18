@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eliminar tu cuenta · Watch List</title>
+<meta name="description" content="Cómo eliminar tu cuenta de Watch List y los datos asociados.">
+<meta name="theme-color" content="#1c1d22">
+<link rel="icon" href="/icon.png">
+<link rel="canonical" href="https://watchlist.seracapital.fr/es/delete-account/">
+<link rel="alternate" hreflang="fr" href="https://watchlist.seracapital.fr/fr/delete-account/">
+<link rel="alternate" hreflang="en" href="https://watchlist.seracapital.fr/en/delete-account/">
+<link rel="alternate" hreflang="es" href="https://watchlist.seracapital.fr/es/delete-account/">
+<link rel="alternate" hreflang="de" href="https://watchlist.seracapital.fr/de/delete-account/">
+<link rel="alternate" hreflang="it" href="https://watchlist.seracapital.fr/it/delete-account/">
+<link rel="alternate" hreflang="pt" href="https://watchlist.seracapital.fr/pt/delete-account/">
+<link rel="alternate" hreflang="x-default" href="https://watchlist.seracapital.fr/en/delete-account/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/legal.css">
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <a class="brand" href="/es/"><b>WATCH</b> LIST</a>
+    <details class="lang"><summary aria-label="Idioma">ES</summary><div><a href="/fr/delete-account/" hreflang="fr" lang="fr" data-lang="fr">Français</a><a href="/en/delete-account/" hreflang="en" lang="en" data-lang="en">English</a><a href="/es/delete-account/" hreflang="es" lang="es" data-lang="es" aria-current="page">Español</a><a href="/de/delete-account/" hreflang="de" lang="de" data-lang="de">Deutsch</a><a href="/it/delete-account/" hreflang="it" lang="it" data-lang="it">Italiano</a><a href="/pt/delete-account/" hreflang="pt" lang="pt" data-lang="pt">Português</a></div></details>
+  </div>
+</nav>
+
+<main class="wrap doc">
+  <h1>Eliminar tu <span>cuenta</span></h1>
+  <p class="meta">App Watch List, publicada por Sylvain G.</p>
+
+  <h2>Desde la app</h2>
+  <ol class="steps">
+    <li>Abre Watch List e inicia sesión.</li>
+    <li>Ve a <em>Perfil &gt; Mi cuenta</em>.</li>
+    <li>Toca <em>Eliminar mi cuenta</em> y confirma.</li>
+  </ol>
+
+  <h2>Sin la app</h2>
+  <p>Escribe a <a href="mailto:watchlist.query@gmail.com?subject=Watch%20List%20-%20Eliminaci%C3%B3n%20de%20cuenta">watchlist.query@gmail.com</a> desde la dirección de correo de tu cuenta, con el asunto «Eliminación de cuenta». La cuenta se elimina en un plazo de 30 días y recibirás una confirmación.</p>
+
+  <h2>Datos eliminados</h2>
+  <ul>
+    <li>Tu cuenta (dirección de correo, identificador, nombre vinculado a Google o Apple).</li>
+    <li>Tus copias de seguridad en la nube: listas, puntuaciones, fechas de visualización, listas personales, avatar, ajustes.</li>
+  </ul>
+  <p>La eliminación desde la app es inmediata y definitiva. Los datos guardados en tu teléfono se borran al desinstalar la app.</p>
+
+  <h2>Datos conservados</h2>
+  <p>No se conserva ningún dato vinculado a tu cuenta. Las estadísticas de uso (solo si las aceptaste) y los informes de errores no están vinculados a tu cuenta; Google los elimina automáticamente en un plazo máximo de 14 meses.</p>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a href="/es/">Watch List</a> · <a href="/es/privacy/">Privacidad</a> · <a href="mailto:watchlist.query@gmail.com">watchlist.query@gmail.com</a>
+  </div>
+</footer>
+<script>
+  document.querySelectorAll("[data-lang]").forEach((a) => a.addEventListener("click", () => {
+    try { localStorage.setItem("lang", a.dataset.lang); } catch {}
+  }));
+  // Closes the menu on a click outside it.
+  document.addEventListener("click", (e) => document.querySelectorAll(".lang[open]").forEach((menu) => {
+    if (!menu.contains(e.target)) menu.open = false;
+  }));
+</script>
+</body>
+</html>

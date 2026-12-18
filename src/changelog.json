@@ -1,0 +1,1436 @@
+[
+  {
+    "version": "4.2.6",
+    "date": "2026-12-16",
+    "notes": {
+      "fr": [
+        "Bandes-annonces sur la fiche des films et séries",
+        "Synchronisation automatique plus fiable entre appareils",
+        "Section « À venir » plus compacte sur l'accueil",
+        "Espacements harmonisés sur les onglets",
+        "Petites corrections et améliorations"
+      ],
+      "en": [
+        "Trailers on movie and TV show pages",
+        "More reliable automatic sync between devices",
+        "More compact \"Coming up\" section on the home screen",
+        "Even spacing across the tabs",
+        "Minor fixes and improvements"
+      ],
+      "es": [
+        "Tráileres en la ficha de películas y series",
+        "Sincronización automática más fiable entre dispositivos",
+        "Sección «Próximamente» más compacta en el inicio",
+        "Espaciado uniforme en las pestañas",
+        "Pequeñas correcciones y mejoras"
+      ],
+      "de": [
+        "Trailer auf den Film- und Serienseiten",
+        "Zuverlässigere automatische Synchronisierung zwischen Geräten",
+        "Kompakterer Bereich „Demnächst“ auf der Startseite",
+        "Einheitliche Abstände in den Tabs",
+        "Kleine Korrekturen und Verbesserungen"
+      ],
+      "it": [
+        "Trailer nella scheda di film e serie",
+        "Sincronizzazione automatica più affidabile tra dispositivi",
+        "Sezione «In arrivo» più compatta nella home",
+        "Spaziature uniformi nelle schede",
+        "Piccole correzioni e miglioramenti"
+      ],
+      "pt": [
+        "Trailers na página de filmes e séries",
+        "Sincronização automática mais confiável entre aparelhos",
+        "Seção \"Em breve\" mais compacta na tela inicial",
+        "Espaçamentos uniformes nas abas",
+        "Pequenas correções e melhorias"
+      ]
+    }
+  },
+  {
+    "version": "4.2.5",
+    "date": "2026-12-11",
+    "notes": {
+      "fr": [
+        "Nouvelle page des succès : vitrine, paliers et prochain objectif",
+        "Avatars redessinés en verre gravé",
+        "Listes perso plus lisibles",
+        "Petites corrections et améliorations"
+      ],
+      "en": [
+        "New achievements page: showcase, tiers and next goal",
+        "Avatars redesigned in engraved glass",
+        "Clearer personal lists",
+        "Minor fixes and improvements"
+      ],
+      "es": [
+        "Nueva página de logros: vitrina, niveles y próximo objetivo",
+        "Avatares rediseñados en cristal grabado",
+        "Listas personales más claras",
+        "Pequeñas correcciones y mejoras"
+      ],
+      "de": [
+        "Neue Erfolgsseite: Vitrine, Stufen und nächstes Ziel",
+        "Avatare neu gestaltet in graviertem Glas",
+        "Übersichtlichere eigene Listen",
+        "Kleine Korrekturen und Verbesserungen"
+      ],
+      "it": [
+        "Nuova pagina dei traguardi: vetrina, livelli e prossimo obiettivo",
+        "Avatar ridisegnati in vetro inciso",
+        "Liste personali più chiare",
+        "Piccole correzioni e miglioramenti"
+      ],
+      "pt": [
+        "Nova página de conquistas: vitrine, níveis e próximo objetivo",
+        "Avatares redesenhados em vidro gravado",
+        "Listas pessoais mais claras",
+        "Pequenas correções e melhorias"
+      ]
+    }
+  },
+  {
+    "version": "4.2.4",
+    "date": "2026-12-07",
+    "notes": {
+      "fr": [
+        "Réinitialiser toutes ses données depuis les réglages",
+        "Import depuis TV Time et IMDb corrigé",
+        "Récap de l'année plus soigné sur tous les écrans",
+        "Toucher un rappel ouvre directement le film ou la série",
+        "Petites corrections et améliorations"
+      ],
+      "en": [
+        "Reset all your data from the settings",
+        "Import from TV Time and IMDb fixed",
+        "Yearly Recap polished on every screen",
+        "Tapping a reminder opens the movie or show directly",
+        "Minor fixes and improvements"
+      ],
+      "es": [
+        "Restablece todos tus datos desde los ajustes",
+        "Importación desde TV Time e IMDb corregida",
+        "Resumen del año más cuidado en todas las pantallas",
+        "Tocar un recordatorio abre directamente la película o la serie",
+        "Pequeñas correcciones y mejoras"
+      ],
+      "de": [
+        "Alle Daten in den Einstellungen zurücksetzen",
+        "Import aus TV Time und IMDb behoben",
+        "Jahresrückblick auf allen Bildschirmen verfeinert",
+        "Ein Tipp auf eine Erinnerung öffnet direkt den Film oder die Serie",
+        "Kleine Korrekturen und Verbesserungen"
+      ],
+      "it": [
+        "Reimposta tutti i tuoi dati dalle impostazioni",
+        "Importazione da TV Time e IMDb corretta",
+        "Riepilogo dell'anno più curato su tutti gli schermi",
+        "Toccare un promemoria apre direttamente il film o la serie",
+        "Piccole correzioni e miglioramenti"
+      ],
+      "pt": [
+        "Redefina todos os seus dados nas configurações",
+        "Importação do TV Time e do IMDb corrigida",
+        "Retrospectiva do ano mais caprichada em todas as telas",
+        "Tocar em um lembrete abre direto o filme ou a série",
+        "Pequenas correções e melhorias"
+      ]
+    }
+  },
+  {
+    "version": "4.2.3",
+    "date": "2026-12-03",
+    "notes": {
+      "fr": [
+        "Réagissez avec un emoji aux films, épisodes et saisons",
+        "Vos réactions favorites dans les statistiques",
+        "3 nouveaux parcours : Harry Potter, les Trois Amigos et Hitchcock",
+        "Étape « En cours » pour les films, désactivable",
+        "Petites corrections et améliorations"
+      ],
+      "en": [
+        "React with an emoji to movies, episodes and seasons",
+        "Your favorite reactions in the statistics",
+        "3 new journeys: Harry Potter, the Three Amigos and Hitchcock",
+        "\"In progress\" step for movies, can be turned off",
+        "Minor fixes and improvements"
+      ],
+      "es": [
+        "Reacciona con un emoji a películas, episodios y temporadas",
+        "Tus reacciones favoritas en las estadísticas",
+        "3 nuevos recorridos: Harry Potter, los Tres Amigos y Hitchcock",
+        "Etapa «En progreso» para las películas, desactivable",
+        "Pequeñas correcciones y mejoras"
+      ],
+      "de": [
+        "Reagiere mit einem Emoji auf Filme, Folgen und Staffeln",
+        "Deine Lieblingsreaktionen in den Statistiken",
+        "3 neue Filmreisen: Harry Potter, die drei Amigos und Hitchcock",
+        "Schritt „Begonnen“ für Filme, abschaltbar",
+        "Kleine Korrekturen und Verbesserungen"
+      ],
+      "it": [
+        "Reagisci con un'emoji a film, episodi e stagioni",
+        "Le tue reazioni preferite nelle statistiche",
+        "3 nuovi percorsi: Harry Potter, I tre amigos e Hitchcock",
+        "Passaggio «In corso» per i film, disattivabile",
+        "Piccole correzioni e miglioramenti"
+      ],
+      "pt": [
+        "Reaja com um emoji a filmes, episódios e temporadas",
+        "Suas reações favoritas nas estatísticas",
+        "3 novas jornadas: Harry Potter, os Três Amigos e Hitchcock",
+        "Etapa “Assistindo” para filmes, que pode ser desativada",
+        "Pequenas correções e melhorias"
+      ]
+    }
+  },
+  {
+    "version": "4.2.2",
+    "date": "2026-11-30",
+    "notes": {
+      "fr": [
+        "Recherche corrigée en passant des films aux séries",
+        "Un message clair et « Réessayer » au lieu d'un chargement sans fin",
+        "Meilleure prise en charge des lecteurs d'écran",
+        "Liste vide par les filtres : un message l'indique",
+        "Petites corrections et améliorations"
+      ],
+      "en": [
+        "Search fixed when switching from movies to TV shows",
+        "A clear message and “Retry” instead of endless loading",
+        "Better screen reader support",
+        "List emptied by filters: a message says so",
+        "Minor fixes and improvements"
+      ],
+      "es": [
+        "Búsqueda corregida al pasar de películas a series",
+        "Un mensaje claro y «Reintentar» en lugar de una carga sin fin",
+        "Mejor compatibilidad con lectores de pantalla",
+        "Lista vacía por los filtros: un mensaje lo indica",
+        "Pequeñas correcciones y mejoras"
+      ],
+      "de": [
+        "Suche beim Wechsel von Filmen zu Serien behoben",
+        "Eine klare Meldung und „Erneut versuchen“ statt endlosem Laden",
+        "Bessere Unterstützung für Screenreader",
+        "Liste durch Filter leer: eine Meldung zeigt es an",
+        "Kleine Korrekturen und Verbesserungen"
+      ],
+      "it": [
+        "Ricerca corretta passando dai film alle serie",
+        "Un messaggio chiaro e «Riprova» invece di un caricamento infinito",
+        "Migliore supporto per i lettori di schermo",
+        "Lista vuota per i filtri: un messaggio lo indica",
+        "Piccole correzioni e miglioramenti"
+      ],
+      "pt": [
+        "Busca corrigida ao passar de filmes para séries",
+        "Uma mensagem clara e “Tentar novamente” em vez de um carregamento sem fim",
+        "Melhor suporte a leitores de tela",
+        "Lista vazia pelos filtros: uma mensagem avisa",
+        "Pequenas correções e melhorias"
+      ]
+    }
+  },
+  {
+    "version": "4.2.1",
+    "date": "2026-11-26",
+    "notes": {
+      "fr": [
+        "Récap de l'année entièrement repensé, façon avant-première",
+        "Tendances : filtre tout, films ou séries",
+        "Une interface plus épurée, sans effets lumineux",
+        "Le rappel de série en pause ouvre directement la série",
+        "Petites corrections et améliorations"
+      ],
+      "en": [
+        "Your yearly Recap fully redesigned, premiere-style",
+        "Trends: filter all, movies or TV series",
+        "A cleaner interface, without glow effects",
+        "The paused series reminder opens the series directly",
+        "Minor fixes and improvements"
+      ],
+      "es": [
+        "Resumen del año totalmente renovado, estilo preestreno",
+        "Tendencias: filtra todo, películas o series",
+        "Una interfaz más limpia, sin efectos de brillo",
+        "El recordatorio de serie en pausa abre directamente la serie",
+        "Pequeñas correcciones y mejoras"
+      ],
+      "de": [
+        "Jahresrückblick komplett neu gestaltet, im Premieren-Stil",
+        "Trends: Filter für alles, Filme oder Serien",
+        "Eine aufgeräumtere Oberfläche ohne Leuchteffekte",
+        "Die Erinnerung an eine pausierte Serie öffnet direkt die Serie",
+        "Kleine Fehlerbehebungen und Verbesserungen"
+      ],
+      "it": [
+        "Riepilogo dell'anno completamente ridisegnato, in stile anteprima",
+        "Tendenze: filtra tutto, film o serie",
+        "Un'interfaccia più pulita, senza effetti luminosi",
+        "Il promemoria della serie in pausa apre direttamente la serie",
+        "Piccole correzioni e miglioramenti"
+      ],
+      "pt": [
+        "Retrospectiva do ano totalmente renovada, estilo pré-estreia",
+        "Tendências: filtre tudo, filmes ou séries",
+        "Uma interface mais limpa, sem efeitos de brilho",
+        "O lembrete de série pausada abre a série diretamente",
+        "Pequenas correções e melhorias"
+      ]
+    }
+  },
+  {
+    "version": "4.2.0",
+    "date": "2026-11-25",
+    "notes": {
+      "fr": [
+        "Tablettes et pliables : fiches plus riches et mieux rangées",
+        "Prise en charge de l'iPhone Duo",
+        "Genres : nombre de titres et recherche en un geste",
+        "Page Mon compte repensée",
+        "Petites corrections et améliorations"
+      ],
+      "en": [
+        "Tablets and foldables: richer, better organized pages",
+        "iPhone Duo support",
+        "Genres: number of titles and search in one tap",
+        "Redesigned My account page",
+        "Minor fixes and improvements"
+      ],
+      "es": [
+        "Tabletas y plegables: fichas más completas y mejor ordenadas",
+        "Compatibilidad con el iPhone Duo",
+        "Géneros: número de títulos y búsqueda con un gesto",
+        "Página Mi cuenta renovada",
+        "Pequeñas correcciones y mejoras"
+      ],
+      "de": [
+        "Tablets und Faltgeräte: reichhaltigere, besser geordnete Seiten",
+        "Unterstützung für das iPhone Duo",
+        "Genres: Anzahl der Titel und Suche mit einer Geste",
+        "Seite „Mein Konto“ neu gestaltet",
+        "Kleine Korrekturen und Verbesserungen"
+      ],
+      "it": [
+        "Tablet e pieghevoli: schede più ricche e meglio organizzate",
+        "Supporto per iPhone Duo",
+        "Generi: numero di titoli e ricerca con un gesto",
+        "Pagina Il mio account ridisegnata",
+        "Piccole correzioni e miglioramenti"
+      ],
+      "pt": [
+        "Tablets e dobráveis: páginas mais completas e mais organizadas",
+        "Suporte ao iPhone Duo",
+        "Gêneros: número de títulos e busca com um toque",
+        "Página Minha conta renovada",
+        "Pequenas correções e melhorias"
+      ]
+    }
+  },
+  {
+    "version": "4.1.9",
+    "date": "2026-11-23",
+    "notes": {
+      "fr": [
+        "Nouvelle carte d'accueil pour reprendre votre série",
+        "Listes de films et séries repensées",
+        "Alertes des nouveaux épisodes à 18 h, heure réglable",
+        "Paramètres et FAQ plus clairs",
+        "Petites corrections et améliorations"
+      ],
+      "en": [
+        "New home card to resume your TV show",
+        "Redesigned movie and TV show lists",
+        "New episode alerts at 6 PM, time adjustable",
+        "Clearer settings and FAQs",
+        "Minor fixes and improvements"
+      ],
+      "es": [
+        "Nueva tarjeta en el inicio para retomar tu serie",
+        "Listas de películas y series renovadas",
+        "Avisos de nuevos episodios a las 18 h, hora ajustable",
+        "Configuración y FAQ más claras",
+        "Pequeñas correcciones y mejoras"
+      ],
+      "de": [
+        "Neue Karte auf der Startseite, um deine Serie fortzusetzen",
+        "Film- und Serienlisten neu gestaltet",
+        "Alarme für neue Folgen um 18 Uhr, Uhrzeit einstellbar",
+        "Übersichtlichere Einstellungen und FAQ",
+        "Kleine Korrekturen und Verbesserungen"
+      ],
+      "it": [
+        "Nuova scheda nella home per riprendere la tua serie",
+        "Liste di film e serie ridisegnate",
+        "Avvisi dei nuovi episodi alle 18, orario modificabile",
+        "Impostazioni e FAQ più chiare",
+        "Piccole correzioni e miglioramenti"
+      ],
+      "pt": [
+        "Novo card na tela inicial para retomar sua série",
+        "Listas de filmes e séries renovadas",
+        "Alertas de novos episódios às 18h, horário ajustável",
+        "Configurações e Perguntas frequentes mais claras",
+        "Pequenas correções e melhorias"
+      ]
+    }
+  },
+  {
+    "version": "4.1.8",
+    "date": "2026-11-16",
+    "notes": {
+      "fr": [
+        "Notification le jour où sort un nouvel épisode de vos séries",
+        "Nouvelle ligne « À venir » sur l'accueil : prochains épisodes et sorties",
+        "Progression de la saison épisode par épisode sur l'accueil",
+        "Rappels des premiers jours et récap de l'année le 1er janvier",
+        "Petites corrections et améliorations"
+      ],
+      "en": [
+        "Notification on the day a new episode of your TV shows comes out",
+        "New \"Coming up\" row on the home screen: next episodes and releases",
+        "Season progress episode by episode on the home screen",
+        "Reminders for your first days and yearly recap on January 1",
+        "Minor fixes and improvements"
+      ],
+      "es": [
+        "Notificación el día en que sale un nuevo episodio de tus series",
+        "Nueva fila «Próximamente» en el inicio: próximos episodios y estrenos",
+        "Progreso de la temporada episodio a episodio en el inicio",
+        "Recordatorios de los primeros días y resumen del año el 1 de enero",
+        "Pequeñas correcciones y mejoras"
+      ],
+      "de": [
+        "Benachrichtigung am Tag, an dem eine neue Folge deiner Serien erscheint",
+        "Neue Zeile „Demnächst“ auf der Startseite: nächste Folgen und Neuerscheinungen",
+        "Staffelfortschritt Folge für Folge auf der Startseite",
+        "Erinnerungen der ersten Tage und Jahresrückblick am 1. Januar",
+        "Kleine Korrekturen und Verbesserungen"
+      ],
+      "it": [
+        "Notifica il giorno in cui esce un nuovo episodio delle tue serie",
+        "Nuova riga «In arrivo» nella home: prossimi episodi e uscite",
+        "Avanzamento della stagione episodio per episodio nella home",
+        "Promemoria dei primi giorni e riepilogo dell'anno il 1º gennaio",
+        "Piccole correzioni e miglioramenti"
+      ],
+      "pt": [
+        "Notificação no dia em que sai um novo episódio das suas séries",
+        "Nova linha “Em breve” na tela inicial: próximos episódios e lançamentos",
+        "Progresso da temporada episódio por episódio na tela inicial",
+        "Lembretes dos primeiros dias e retrospectiva do ano em 1º de janeiro",
+        "Pequenas correções e melhorias"
+      ]
+    }
+  },
+  {
+    "version": "4.1.7",
+    "date": "2026-11-09",
+    "notes": {
+      "fr": [
+        "Nouvel accueil et nouvelle page Découvrir",
+        "Ajout d'un film ou d'une série plus clair, avec la fiche complète",
+        "Nouveaux boutons, plus nets dans toute l'app",
+        "Des séries qui manquaient sont de retour dans la recherche",
+        "Petites corrections et améliorations"
+      ],
+      "en": [
+        "New home screen and new Discover page",
+        "Clearer way to add a movie or TV show, with the full page",
+        "New, sharper buttons throughout the app",
+        "Missing TV shows are back in search",
+        "Minor fixes and improvements"
+      ],
+      "es": [
+        "Nuevo inicio y nueva página Descubrir",
+        "Añadir una película o una serie es más claro, con la ficha completa",
+        "Nuevos botones, más nítidos en toda la app",
+        "Vuelven a la búsqueda series que faltaban",
+        "Pequeñas correcciones y mejoras"
+      ],
+      "de": [
+        "Neue Startseite und neue Seite „Entdecken“",
+        "Einen Film oder eine Serie übersichtlicher hinzufügen, mit der vollständigen Seite",
+        "Neue, klarere Buttons in der ganzen App",
+        "Fehlende Serien sind wieder in der Suche",
+        "Kleine Korrekturen und Verbesserungen"
+      ],
+      "it": [
+        "Nuova home e nuova pagina Scopri",
+        "Aggiunta di un film o di una serie più chiara, con la scheda completa",
+        "Nuovi pulsanti, più nitidi in tutta l'app",
+        "Alcune serie che mancavano sono tornate nella ricerca",
+        "Piccole correzioni e miglioramenti"
+      ],
+      "pt": [
+        "Nova tela inicial e nova página Descobrir",
+        "Adicionar um filme ou uma série ficou mais claro, com a página completa",
+        "Novos botões, mais nítidos em todo o app",
+        "Séries que faltavam voltaram à busca",
+        "Pequenas correções e melhorias"
+      ]
+    }
+  },
+  {
+    "version": "4.1.6",
+    "date": "2026-11-04",
+    "notes": {
+      "fr": [
+        "Nouvel accueil : la grande affiche du titre à reprendre",
+        "Nouvelle barre de navigation flottante sur iPhone",
+        "Parcours et statistiques de l'année redessinés",
+        "Messages plus clairs en cas d'erreur ou de liste vide",
+        "Petites corrections et améliorations"
+      ],
+      "en": [
+        "New home screen: a big poster of the title to resume",
+        "New floating navigation bar on iPhone",
+        "Redesigned journeys and yearly statistics",
+        "Clearer messages for errors and empty lists",
+        "Minor fixes and improvements"
+      ],
+      "es": [
+        "Nuevo inicio: el gran póster del título por retomar",
+        "Nueva barra de navegación flotante en iPhone",
+        "Recorridos y estadísticas del año rediseñados",
+        "Mensajes más claros en caso de error o de lista vacía",
+        "Pequeñas correcciones y mejoras"
+      ],
+      "de": [
+        "Neue Startseite: das große Poster des Titels zum Weiterschauen",
+        "Neue schwebende Navigationsleiste auf dem iPhone",
+        "Filmreisen und Jahresstatistiken neu gestaltet",
+        "Klarere Meldungen bei Fehlern oder leeren Listen",
+        "Kleine Korrekturen und Verbesserungen"
+      ],
+      "it": [
+        "Nuova home: la grande locandina del titolo da riprendere",
+        "Nuova barra di navigazione fluttuante su iPhone",
+        "Percorsi e statistiche dell'anno ridisegnati",
+        "Messaggi più chiari in caso di errore o lista vuota",
+        "Piccole correzioni e miglioramenti"
+      ],
+      "pt": [
+        "Nova tela inicial: o pôster grande do título para retomar",
+        "Nova barra de navegação flutuante no iPhone",
+        "Jornadas e estatísticas do ano redesenhadas",
+        "Mensagens mais claras em caso de erro ou lista vazia",
+        "Pequenas correções e melhorias"
+      ]
+    }
+  },
+  {
+    "version": "4.1.5",
+    "date": "2026-11-01",
+    "notes": {
+      "fr": [
+        "Vue compacte des séries : l'affiche de la série au lieu de celle de la saison",
+        "Le bouton « Voir » des notifications fonctionne même après avoir changé d'écran",
+        "Petites corrections et améliorations"
+      ],
+      "en": [
+        "Compact TV show view: the show's poster instead of the season's",
+        "The \"View\" button in notifications works even after changing screens",
+        "Minor fixes and improvements"
+      ],
+      "es": [
+        "Vista compacta de las series: el póster de la serie en lugar del de la temporada",
+        "El botón «Ver» de las notificaciones funciona incluso tras cambiar de pantalla",
+        "Pequeñas correcciones y mejoras"
+      ],
+      "de": [
+        "Kompakte Serienansicht: das Poster der Serie statt das der Staffel",
+        "Der Button „Ansehen“ in Benachrichtigungen funktioniert auch nach einem Bildschirmwechsel",
+        "Kleine Korrekturen und Verbesserungen"
+      ],
+      "it": [
+        "Vista compatta delle serie: la locandina della serie invece di quella della stagione",
+        "Il pulsante «Vedi» delle notifiche funziona anche dopo aver cambiato schermata",
+        "Piccole correzioni e miglioramenti"
+      ],
+      "pt": [
+        "Visualização compacta das séries: o pôster da série em vez do da temporada",
+        "O botão “Ver” das notificações funciona mesmo depois de trocar de tela",
+        "Pequenas correções e melhorias"
+      ]
+    }
+  },
+  {
+    "version": "4.1.4",
+    "date": "2026-10-26",
+    "notes": {
+      "fr": [
+        "Noter un film depuis sa fiche fonctionne de nouveau",
+        "Nouvelle vue compacte pour les séries",
+        "Titres sous les affiches dans la vue alternative des films",
+        "Fiches plus rapides à ouvrir",
+        "Petites corrections et améliorations"
+      ],
+      "en": [
+        "Rating a movie from its page works again",
+        "New compact view for TV shows",
+        "Titles under the posters in the alternative movie view",
+        "Pages open faster",
+        "Minor fixes and improvements"
+      ],
+      "es": [
+        "Puntuar una película desde su ficha vuelve a funcionar",
+        "Nueva vista compacta para las series",
+        "Títulos bajo los pósters en la vista alternativa de películas",
+        "Fichas más rápidas de abrir",
+        "Pequeñas correcciones y mejoras"
+      ],
+      "de": [
+        "Einen Film auf seiner Seite bewerten funktioniert wieder",
+        "Neue kompakte Ansicht für Serien",
+        "Titel unter den Postern in der alternativen Filmansicht",
+        "Seiten öffnen sich schneller",
+        "Kleine Korrekturen und Verbesserungen"
+      ],
+      "it": [
+        "Votare un film dalla sua scheda funziona di nuovo",
+        "Nuova vista compatta per le serie",
+        "Titoli sotto le locandine nella vista alternativa dei film",
+        "Schede più veloci da aprire",
+        "Piccole correzioni e miglioramenti"
+      ],
+      "pt": [
+        "Dar nota a um filme pela página dele voltou a funcionar",
+        "Nova visualização compacta para séries",
+        "Títulos abaixo dos pôsteres na visualização alternativa dos filmes",
+        "Páginas mais rápidas de abrir",
+        "Pequenas correções e melhorias"
+      ]
+    }
+  },
+  {
+    "version": "4.1.3",
+    "date": "2026-10-23",
+    "notes": {
+      "fr": [
+        "Un rappel pour reprendre la série en cours",
+        "Nouvel écran Mon compte, plus simple",
+        "Nouvelle carte de série de visionnage",
+        "Fiches détail et fenêtres redessinées",
+        "Petites corrections et améliorations"
+      ],
+      "en": [
+        "A reminder to resume the TV show you're watching",
+        "New, simpler My account screen",
+        "New watch streak card",
+        "Redesigned detail pages and dialogs",
+        "Minor fixes and improvements"
+      ],
+      "es": [
+        "Un recordatorio para retomar la serie en curso",
+        "Nueva pantalla Mi cuenta, más sencilla",
+        "Nueva tarjeta de racha de días",
+        "Fichas de detalle y ventanas rediseñadas",
+        "Pequeñas correcciones y mejoras"
+      ],
+      "de": [
+        "Eine Erinnerung, die begonnene Serie fortzusetzen",
+        "Neuer, einfacherer Bildschirm „Mein Konto“",
+        "Neue Karte für Tage in Folge",
+        "Detailseiten und Fenster neu gestaltet",
+        "Kleine Korrekturen und Verbesserungen"
+      ],
+      "it": [
+        "Un promemoria per riprendere la serie in corso",
+        "Nuova schermata Il mio account, più semplice",
+        "Nuova scheda della serie di giorni di visione",
+        "Schede dettaglio e finestre ridisegnate",
+        "Piccole correzioni e miglioramenti"
+      ],
+      "pt": [
+        "Um lembrete para retomar a série em andamento",
+        "Nova tela Minha conta, mais simples",
+        "Novo card de sequência de dias",
+        "Páginas de detalhes e janelas redesenhadas",
+        "Pequenas correções e melhorias"
+      ]
+    }
+  },
+  {
+    "version": "4.1.2",
+    "date": "2026-10-21",
+    "notes": {
+      "fr": [
+        "Suivez un parcours et sa progression sur une nouvelle carte",
+        "3 nouveaux parcours : Star Wars, Scorsese et les Palmes d'Or",
+        "Où regarder, directement sur la fiche",
+        "Nouvel historique de visionnage",
+        "Petites corrections et améliorations"
+      ],
+      "en": [
+        "Follow a journey and its progress on a new card",
+        "3 new journeys: Star Wars, Scorsese and the Palmes d'Or",
+        "Where to watch, right on the title's page",
+        "New watch history",
+        "Minor fixes and improvements"
+      ],
+      "es": [
+        "Sigue un recorrido y su progreso en una nueva tarjeta",
+        "3 nuevos recorridos: Star Wars, Scorsese y las Palmas de Oro",
+        "Dónde ver, directamente en la ficha",
+        "Nuevo historial de visualización",
+        "Pequeñas correcciones y mejoras"
+      ],
+      "de": [
+        "Folge einer Filmreise und ihrem Fortschritt auf einer neuen Karte",
+        "3 neue Filmreisen: Star Wars, Scorsese und die Goldenen Palmen",
+        "Wo ansehen, direkt auf der Seite",
+        "Neuer Verlauf",
+        "Kleine Korrekturen und Verbesserungen"
+      ],
+      "it": [
+        "Segui un percorso e i suoi progressi in una nuova scheda",
+        "3 nuovi percorsi: Star Wars, Scorsese e le Palme d'oro",
+        "Dove guardare, direttamente nella scheda",
+        "Nuova cronologia delle visioni",
+        "Piccole correzioni e miglioramenti"
+      ],
+      "pt": [
+        "Siga uma jornada e seu progresso em um novo card",
+        "3 novas jornadas: Star Wars, Scorsese e as Palmas de Ouro",
+        "Onde assistir, direto na página",
+        "Novo histórico do que você assistiu",
+        "Pequenas correções e melhorias"
+      ]
+    }
+  },
+  {
+    "version": "4.1.1",
+    "date": "2026-10-19",
+    "notes": {
+      "fr": [
+        "Réorganisez vos listes : appui long puis glissez",
+        "Retirez la note d'un film ou d'une saison déjà noté",
+        "Recherche plus claire : filtres d'année et de genres regroupés derrière un seul bouton",
+        "Titres et résumés en anglais quand votre langue est peu traduite",
+        "Petites corrections et améliorations"
+      ],
+      "en": [
+        "Reorder your lists: long press, then drag",
+        "Remove the rating of a movie or season you already rated",
+        "Clearer search: year and genre filters grouped behind one button",
+        "Titles and summaries in English when your language has few translations",
+        "Minor fixes and improvements"
+      ],
+      "es": [
+        "Reordena tus listas: mantén pulsado y arrastra",
+        "Quita la puntuación de una película o una temporada ya puntuada",
+        "Búsqueda más clara: filtros de año y de géneros agrupados en un solo botón",
+        "Títulos y resúmenes en inglés cuando tu idioma está poco traducido",
+        "Pequeñas correcciones y mejoras"
+      ],
+      "de": [
+        "Ordne deine Listen neu: lange drücken und ziehen",
+        "Entferne die Bewertung eines bereits bewerteten Films oder einer Staffel",
+        "Übersichtlichere Suche: Jahres- und Genrefilter hinter einem einzigen Button",
+        "Titel und Zusammenfassungen auf Englisch, wenn deine Sprache wenig übersetzt ist",
+        "Kleine Korrekturen und Verbesserungen"
+      ],
+      "it": [
+        "Riordina le tue liste: tieni premuto e trascina",
+        "Rimuovi il voto da un film o da una stagione già votati",
+        "Ricerca più chiara: filtri per anno e generi raccolti in un solo pulsante",
+        "Titoli e trame in inglese quando la tua lingua è poco tradotta",
+        "Piccole correzioni e miglioramenti"
+      ],
+      "pt": [
+        "Reorganize suas listas: toque longo e arraste",
+        "Remova a nota de um filme ou de uma temporada já avaliados",
+        "Busca mais clara: filtros de ano e de gênero reunidos em um só botão",
+        "Títulos e resumos em inglês quando seu idioma tem pouca tradução",
+        "Pequenas correções e melhorias"
+      ]
+    }
+  },
+  {
+    "version": "4.1.0",
+    "date": "2026-10-18",
+    "notes": {
+      "fr": [
+        "Films, séries ou les deux : choisissez ce que vous suivez, l'app masque le reste",
+        "Nouveaux filtres de durée et de note, avec un graphique de vos propres titres",
+        "Paramètres réorganisés, chaque option expliquée",
+        "Sauvegarde automatique activée par défaut sur les nouvelles installations",
+        "Nouveau bouton d'ajout, images plus belles pendant le chargement et animations entre les onglets",
+        "Petites corrections et améliorations"
+      ],
+      "en": [
+        "Movies, TV shows or both: choose what you track, the app hides the rest",
+        "New length and rating filters, with a chart of your own titles",
+        "Reorganized settings, every option explained",
+        "Automatic backup on by default for new installs",
+        "New add button, nicer images while loading and animations between tabs",
+        "Minor fixes and improvements"
+      ],
+      "es": [
+        "Películas, series o ambas: elige lo que sigues y la app oculta el resto",
+        "Nuevos filtros de duración y de puntuación, con un gráfico de tus propios títulos",
+        "Configuración reorganizada, cada opción explicada",
+        "Copia de seguridad automática activada por defecto en las nuevas instalaciones",
+        "Nuevo botón para añadir, imágenes más bonitas durante la carga y animaciones entre pestañas",
+        "Pequeñas correcciones y mejoras"
+      ],
+      "de": [
+        "Filme, Serien oder beides: Wähle, was du verfolgst, die App blendet den Rest aus",
+        "Neue Filter für Dauer und Bewertung, mit einem Diagramm deiner eigenen Titel",
+        "Einstellungen neu geordnet, jede Option erklärt",
+        "Automatische Sicherung bei neuen Installationen standardmäßig aktiviert",
+        "Neuer Hinzufügen-Button, schönere Bilder beim Laden und Animationen zwischen den Tabs",
+        "Kleine Korrekturen und Verbesserungen"
+      ],
+      "it": [
+        "Film, serie o entrambi: scegli cosa segui, l'app nasconde il resto",
+        "Nuovi filtri per durata e voto, con un grafico dei tuoi titoli",
+        "Impostazioni riorganizzate, ogni opzione spiegata",
+        "Backup automatico attivo per impostazione predefinita sulle nuove installazioni",
+        "Nuovo pulsante di aggiunta, immagini più belle durante il caricamento e animazioni tra le schede",
+        "Piccole correzioni e miglioramenti"
+      ],
+      "pt": [
+        "Filmes, séries ou os dois: escolha o que você acompanha, o app esconde o resto",
+        "Novos filtros de duração e de nota, com um gráfico dos seus próprios títulos",
+        "Configurações reorganizadas, cada opção explicada",
+        "Backup automático ativado por padrão nas novas instalações",
+        "Novo botão de adicionar, imagens mais bonitas durante o carregamento e animações entre as abas",
+        "Pequenas correções e melhorias"
+      ]
+    }
+  },
+  {
+    "version": "4.0.9",
+    "date": "2026-10-16",
+    "notes": {
+      "fr": [
+        "Importez votre historique TV Time, Letterboxd ou IMDb : films, séries, épisodes vus, notes et liste à voir",
+        "Dès l'accueil, récupérez votre historique au lieu de choisir vos premiers titres",
+        "Les titres en coréen, japonais, russe… non traduits s'affichent désormais en anglais",
+        "Petites corrections et améliorations"
+      ],
+      "en": [
+        "Import your TV Time, Letterboxd or IMDb history: movies, TV shows, watched episodes, ratings and watchlist",
+        "Right from the welcome screen, bring your history instead of picking your first titles",
+        "Untranslated Korean, Japanese, Russian… titles now show in English",
+        "Minor fixes and improvements"
+      ],
+      "es": [
+        "Importa tu historial de TV Time, Letterboxd o IMDb: películas, series, episodios vistos, puntuaciones y lista por ver",
+        "Desde la bienvenida, recupera tu historial en lugar de elegir tus primeros títulos",
+        "Los títulos en coreano, japonés, ruso… no traducidos se muestran ahora en inglés",
+        "Pequeñas correcciones y mejoras"
+      ],
+      "de": [
+        "Importiere deinen Verlauf aus TV Time, Letterboxd oder IMDb: Filme, Serien, gesehene Folgen, Bewertungen und Watchlist",
+        "Hol dir gleich zu Beginn deinen Verlauf, statt deine ersten Titel auszuwählen",
+        "Nicht übersetzte Titel auf Koreanisch, Japanisch, Russisch… werden jetzt auf Englisch angezeigt",
+        "Kleine Korrekturen und Verbesserungen"
+      ],
+      "it": [
+        "Importa la tua cronologia da TV Time, Letterboxd o IMDb: film, serie, episodi visti, voti e lista da vedere",
+        "Fin dall'inizio, recupera la tua cronologia invece di scegliere i primi titoli",
+        "I titoli in coreano, giapponese, russo… non tradotti ora vengono mostrati in inglese",
+        "Piccole correzioni e miglioramenti"
+      ],
+      "pt": [
+        "Importe seu histórico do TV Time, Letterboxd ou IMDb: filmes, séries, episódios assistidos, notas e lista para assistir",
+        "Logo no início, recupere seu histórico em vez de escolher seus primeiros títulos",
+        "Títulos em coreano, japonês, russo… sem tradução agora aparecem em inglês",
+        "Pequenas correções e melhorias"
+      ]
+    }
+  },
+  {
+    "version": "4.0.8",
+    "date": "2026-10-15",
+    "notes": {
+      "fr": [
+        "Récap annuel entièrement repensé, en stories animées",
+        "Date de visionnage oubliée ? Marquez-la comme inconnue : le titre reste vu, sans fausser vos stats",
+        "Logo de fête dans la barre pour Halloween, Noël et la Saint-Valentin",
+        "Thème clair plus chaleureux et nouveaux onglets en pilule",
+        "FAQ repensée avec une recherche par mots et de nouvelles questions",
+        "Vos listes sont mieux protégées lors de la synchronisation entre appareils",
+        "Réorganisation du Top 5 et des listes perso corrigée",
+        "Les rappels suivent leurs titres après une synchronisation et ne peuvent plus être programmés dans le passé",
+        "Le bouton « Ajouter » ne cache plus le dernier élément de vos listes",
+        "Petites corrections et améliorations"
+      ],
+      "en": [
+        "Yearly recap fully redesigned, in animated stories",
+        "Forgot the watch date? Mark it as unknown: the title stays watched without skewing your stats",
+        "Festive logo in the bar for Halloween, Christmas and Valentine's Day",
+        "Warmer light theme and new pill-shaped tabs",
+        "Redesigned FAQs with keyword search and new questions",
+        "Your lists are better protected when syncing between devices",
+        "Fixed reordering of the Top 5 and personal lists",
+        "Reminders follow their titles after a sync and can no longer be set in the past",
+        "The \"Add\" button no longer hides the last item of your lists",
+        "Minor fixes and improvements"
+      ],
+      "es": [
+        "Resumen anual totalmente renovado, en stories animadas",
+        "¿Olvidaste la fecha de visualización? Márcala como desconocida: el título sigue visto, sin alterar tus estadísticas",
+        "Logo festivo en la barra para Halloween, Navidad y San Valentín",
+        "Tema claro más cálido y nuevas pestañas en forma de píldora",
+        "FAQ renovada con búsqueda por palabras y nuevas preguntas",
+        "Tus listas, mejor protegidas al sincronizar entre dispositivos",
+        "Corregida la reorganización del Top 5 y de las listas personales",
+        "Los recordatorios siguen a sus títulos tras una sincronización y ya no se pueden programar en el pasado",
+        "El botón «Añadir» ya no tapa el último elemento de tus listas",
+        "Pequeñas correcciones y mejoras"
+      ],
+      "de": [
+        "Jahresrückblick komplett neu gestaltet, als animierte Stories",
+        "Sehdatum vergessen? Markiere es als unbekannt: Der Titel bleibt gesehen, ohne deine Statistiken zu verfälschen",
+        "Festliches Logo in der Leiste zu Halloween, Weihnachten und Valentinstag",
+        "Wärmeres helles Design und neue Pillen-Tabs",
+        "FAQ neu gestaltet, mit Stichwortsuche und neuen Fragen",
+        "Deine Listen sind bei der Synchronisierung zwischen Geräten besser geschützt",
+        "Neuordnen der Top 5 und eigenen Listen behoben",
+        "Erinnerungen folgen ihren Titeln nach einer Synchronisierung und lassen sich nicht mehr in der Vergangenheit planen",
+        "Der Button „Hinzufügen“ verdeckt nicht mehr den letzten Eintrag deiner Listen",
+        "Kleine Korrekturen und Verbesserungen"
+      ],
+      "it": [
+        "Riepilogo annuale completamente ridisegnato, in storie animate",
+        "Data di visione dimenticata? Segnala come sconosciuta: il titolo resta visto, senza falsare le tue statistiche",
+        "Logo a tema nella barra per Halloween, Natale e San Valentino",
+        "Tema chiaro più caldo e nuove schede a pillola",
+        "FAQ ridisegnata con ricerca per parole e nuove domande",
+        "Le tue liste sono più protette durante la sincronizzazione tra dispositivi",
+        "Riordino della Top 5 e delle liste personali corretto",
+        "I promemoria seguono i loro titoli dopo una sincronizzazione e non possono più essere programmati nel passato",
+        "Il pulsante «Aggiungi» non nasconde più l'ultimo elemento delle tue liste",
+        "Piccole correzioni e miglioramenti"
+      ],
+      "pt": [
+        "Retrospectiva do ano totalmente renovada, em stories animados",
+        "Esqueceu a data em que assistiu? Marque como desconhecida: o título continua assistido, sem distorcer suas estatísticas",
+        "Logo festivo na barra para Halloween, Natal e Dia dos Namorados",
+        "Tema claro mais acolhedor e novas abas em pílula",
+        "Perguntas frequentes renovadas, com busca por palavras e novas perguntas",
+        "Suas listas ficam mais protegidas na sincronização entre aparelhos",
+        "Reorganização do Top 5 e das listas pessoais corrigida",
+        "Os lembretes acompanham seus títulos após uma sincronização e não podem mais ser programados no passado",
+        "O botão “Adicionar” não esconde mais o último item das suas listas",
+        "Pequenas correções e melhorias"
+      ]
+    }
+  },
+  {
+    "version": "4.0.7",
+    "date": "2026-10-12",
+    "notes": {
+      "fr": [
+        "Marquer une saison comme vue propose aussi de marquer les saisons précédentes",
+        "Films : plus d'étape « en cours », un seul geste pour marquer un film comme vu",
+        "Nouvelle barre de recherche sur l'accueil, pour les films comme pour les séries",
+        "La roulette « Pas d'inspiration ? » arrive sur l'accueil",
+        "Rappels proposés à 20 h par défaut, heure modifiable dans les paramètres",
+        "Nouveau bouton d'ajout, qui se replie quand on fait défiler",
+        "Fiches réorganisées : épisodes et casting avant les notes personnelles",
+        "Un film ou une saison déjà vu s'ouvre directement depuis la recherche",
+        "Petites corrections et améliorations"
+      ],
+      "en": [
+        "Marking a season as watched also offers to mark the previous seasons",
+        "Movies: no more \"in progress\" step, one gesture to mark a movie as watched",
+        "New search bar on the home screen, for movies and TV shows alike",
+        "The \"Can't decide?\" roulette comes to the home screen",
+        "Reminders suggested at 8 PM by default, time adjustable in the settings",
+        "New add button that collapses when you scroll",
+        "Reorganized pages: episodes and cast before personal notes",
+        "A movie or season already watched opens directly from search",
+        "Minor fixes and improvements"
+      ],
+      "es": [
+        "Marcar una temporada como vista también propone marcar las anteriores",
+        "Películas: sin etapa «en progreso», un solo gesto para marcar una película como vista",
+        "Nueva barra de búsqueda en el inicio, tanto para películas como para series",
+        "La ruleta «¿No te decides?» llega al inicio",
+        "Recordatorios a las 20 h por defecto, hora ajustable en la configuración",
+        "Nuevo botón para añadir, que se pliega al desplazarte",
+        "Fichas reorganizadas: episodios y reparto antes de las notas personales",
+        "Una película o una temporada ya vista se abre directamente desde la búsqueda",
+        "Pequeñas correcciones y mejoras"
+      ],
+      "de": [
+        "Wenn du eine Staffel als gesehen markierst, kannst du auch die vorherigen Staffeln markieren",
+        "Filme: kein Schritt „Begonnen“ mehr, eine einzige Geste markiert einen Film als gesehen",
+        "Neue Suchleiste auf der Startseite, für Filme wie für Serien",
+        "Das Glücksrad „Unentschlossen?“ kommt auf die Startseite",
+        "Erinnerungen standardmäßig um 20 Uhr, Uhrzeit in den Einstellungen änderbar",
+        "Neuer Hinzufügen-Button, der beim Scrollen einklappt",
+        "Seiten neu geordnet: Folgen und Besetzung vor den persönlichen Notizen",
+        "Ein bereits gesehener Film oder eine Staffel öffnet sich direkt aus der Suche",
+        "Kleine Korrekturen und Verbesserungen"
+      ],
+      "it": [
+        "Segnare una stagione come vista propone anche di segnare le stagioni precedenti",
+        "Film: niente più passaggio «in corso», un solo gesto per segnare un film come visto",
+        "Nuova barra di ricerca nella home, per i film come per le serie",
+        "La roulette «Non sai cosa scegliere?» arriva nella home",
+        "Promemoria proposti alle 20 per impostazione predefinita, orario modificabile nelle impostazioni",
+        "Nuovo pulsante di aggiunta, che si riduce quando scorri",
+        "Schede riorganizzate: episodi e cast prima delle note personali",
+        "Un film o una stagione già visti si aprono direttamente dalla ricerca",
+        "Piccole correzioni e miglioramenti"
+      ],
+      "pt": [
+        "Marcar uma temporada como assistida também oferece marcar as temporadas anteriores",
+        "Filmes: sem a etapa “assistindo”, um só toque para marcar um filme como assistido",
+        "Nova barra de busca na tela inicial, para filmes e para séries",
+        "O sorteio “Não sabe o que ver?” chega à tela inicial",
+        "Lembretes sugeridos às 20h por padrão, horário ajustável nas configurações",
+        "Novo botão de adicionar, que se recolhe ao rolar a tela",
+        "Páginas reorganizadas: episódios e elenco antes das anotações pessoais",
+        "Um filme ou uma temporada já assistidos abrem direto pela busca",
+        "Pequenas correções e melhorias"
+      ]
+    }
+  },
+  {
+    "version": "4.0.6",
+    "date": "2026-10-08",
+    "notes": {
+      "fr": [
+        "Nouveau design pour tablettes et téléphones pliables : menu latéral, liste et fiche côte à côte",
+        "Série de jours de visionnage : suivez vos jours de suite, avec un rappel le soir en option",
+        "Nouveaux avatars flamme à débloquer avec vos séries de 3, 7 et 30 jours",
+        "Nouvelle page de connexion",
+        "Un seul lien pour partager l'app, qui ouvre le bon store",
+        "Petites corrections et améliorations"
+      ],
+      "en": [
+        "New design for tablets and foldable phones: side menu, list and page side by side",
+        "Daily watch streak: track your days in a row, with an optional evening reminder",
+        "New flame avatars to unlock with your 3, 7 and 30-day streaks",
+        "New sign-in page",
+        "A single link to share the app, which opens the right store",
+        "Minor fixes and improvements"
+      ],
+      "es": [
+        "Nuevo diseño para tabletas y móviles plegables: menú lateral, lista y ficha lado a lado",
+        "Racha de días: sigue tus días seguidos, con un recordatorio por la noche opcional",
+        "Nuevos avatares de llama por desbloquear con tus rachas de 3, 7 y 30 días",
+        "Nueva página de inicio de sesión",
+        "Un solo enlace para compartir la app, que abre la tienda correcta",
+        "Pequeñas correcciones y mejoras"
+      ],
+      "de": [
+        "Neues Design für Tablets und faltbare Handys: Seitenmenü, Liste und Seite nebeneinander",
+        "Tage in Folge: Verfolge deine Serie an Sehtagen, mit optionaler Erinnerung am Abend",
+        "Neue Flammen-Avatare zum Freischalten mit 3, 7 und 30 Tagen in Folge",
+        "Neue Anmeldeseite",
+        "Ein einziger Link zum Teilen der App, der den richtigen Store öffnet",
+        "Kleine Korrekturen und Verbesserungen"
+      ],
+      "it": [
+        "Nuovo design per tablet e telefoni pieghevoli: menu laterale, lista e scheda affiancate",
+        "Serie di giorni di visione: segui i tuoi giorni consecutivi, con un promemoria serale facoltativo",
+        "Nuovi avatar fiamma da sbloccare con le serie di 3, 7 e 30 giorni",
+        "Nuova pagina di accesso",
+        "Un solo link per condividere l'app, che apre lo store giusto",
+        "Piccole correzioni e miglioramenti"
+      ],
+      "pt": [
+        "Novo design para tablets e celulares dobráveis: menu lateral, lista e página lado a lado",
+        "Sequência de dias: acompanhe seus dias seguidos, com um lembrete à noite opcional",
+        "Novos avatares de chama para desbloquear com sequências de 3, 7 e 30 dias",
+        "Nova página de login",
+        "Um só link para compartilhar o app, que abre a loja certa",
+        "Pequenas correções e melhorias"
+      ]
+    }
+  },
+  {
+    "version": "4.0.5",
+    "date": "2026-10-05",
+    "notes": {
+      "fr": [
+        "Nouveau profil : avatar, ancienneté, succès, parcours, compte et paramètres au même endroit",
+        "69 avatars à débloquer avec les succès et les parcours terminés",
+        "Nom de profil modifiable",
+        "Notes facultatives : terminez un film ou une saison sans le noter",
+        "Badge « Dans votre Watch List » dans la recherche, les tendances et les filmographies",
+        "Recherches récentes sur les écrans de recherche",
+        "Paramètres réorganisés par sections, avec de nouvelles options : anti-spoilers, écran d'ouverture, style de notation, vibrations et cache",
+        "Top 5 repensé, avec des suggestions tirées de vos titres les mieux notés",
+        "FAQ mise à jour",
+        "Petites corrections et améliorations"
+      ],
+      "en": [
+        "New profile: avatar, member since, achievements, journeys, account and settings in one place",
+        "69 avatars to unlock with achievements and finished journeys",
+        "Editable profile name",
+        "Optional ratings: finish a movie or season without rating it",
+        "\"In your Watch List\" badge in search, trends and filmographies",
+        "Recent searches on the search screens",
+        "Settings organized in sections, with new options: no spoilers, start screen, rating style, vibrations and cache",
+        "Redesigned Top 5, with suggestions from your best-rated titles",
+        "Updated FAQs",
+        "Minor fixes and improvements"
+      ],
+      "es": [
+        "Nuevo perfil: avatar, antigüedad, logros, recorridos, cuenta y configuración en un mismo lugar",
+        "69 avatares por desbloquear con los logros y los recorridos terminados",
+        "Nombre de perfil editable",
+        "Puntuaciones opcionales: termina una película o una temporada sin puntuarla",
+        "Insignia «En tu Watch List» en la búsqueda, las tendencias y las filmografías",
+        "Búsquedas recientes en las pantallas de búsqueda",
+        "Configuración reorganizada por secciones, con nuevas opciones: sin spoilers, pantalla de inicio, estilo de puntuación, vibraciones y caché",
+        "Top 5 renovado, con sugerencias sacadas de tus títulos mejor puntuados",
+        "FAQ actualizada",
+        "Pequeñas correcciones y mejoras"
+      ],
+      "de": [
+        "Neues Profil: Avatar, Mitgliedschaft, Erfolge, Filmreisen, Konto und Einstellungen an einem Ort",
+        "69 Avatare zum Freischalten mit Erfolgen und abgeschlossenen Filmreisen",
+        "Profilname änderbar",
+        "Optionale Bewertungen: Beende einen Film oder eine Staffel, ohne zu bewerten",
+        "Abzeichen „In deiner Watch List“ in Suche, Trends und Filmografien",
+        "Letzte Suchen auf den Suchbildschirmen",
+        "Einstellungen nach Bereichen geordnet, mit neuen Optionen: Spoilerschutz, Startbildschirm, Bewertungsstil, Vibration und Cache",
+        "Top 5 neu gestaltet, mit Vorschlägen aus deinen bestbewerteten Titeln",
+        "FAQ aktualisiert",
+        "Kleine Korrekturen und Verbesserungen"
+      ],
+      "it": [
+        "Nuovo profilo: avatar, anzianità, traguardi, percorsi, account e impostazioni nello stesso posto",
+        "69 avatar da sbloccare con i traguardi e i percorsi completati",
+        "Nome del profilo modificabile",
+        "Voti facoltativi: completa un film o una stagione senza votarlo",
+        "Badge «Nella tua Watch List» nella ricerca, nelle tendenze e nelle filmografie",
+        "Ricerche recenti nelle schermate di ricerca",
+        "Impostazioni riorganizzate in sezioni, con nuove opzioni: anti-spoiler, schermata iniziale, stile di voto, vibrazioni e cache",
+        "Top 5 ridisegnata, con suggerimenti presi dai tuoi titoli con il voto più alto",
+        "FAQ aggiornata",
+        "Piccole correzioni e miglioramenti"
+      ],
+      "pt": [
+        "Novo perfil: avatar, tempo de uso, conquistas, jornadas, conta e configurações no mesmo lugar",
+        "69 avatares para desbloquear com conquistas e jornadas concluídas",
+        "Nome de perfil editável",
+        "Notas opcionais: conclua um filme ou uma temporada sem dar nota",
+        "Selo “Na sua Watch List” na busca, nas tendências e nas filmografias",
+        "Buscas recentes nas telas de busca",
+        "Configurações organizadas em seções, com novas opções: anti-spoilers, tela de abertura, estilo de nota, vibração e cache",
+        "Top 5 renovado, com sugestões a partir dos seus títulos mais bem avaliados",
+        "Perguntas frequentes atualizadas",
+        "Pequenas correções e melhorias"
+      ]
+    }
+  },
+  {
+    "version": "4.0.4",
+    "date": "2026-10-04",
+    "notes": {
+      "fr": [
+        "Correction du blocage de l'application après le geste retour sur Android"
+      ],
+      "en": [
+        "Fixed the app freezing after the back gesture on Android"
+      ],
+      "es": [
+        "Corregido el bloqueo de la app tras el gesto atrás en Android"
+      ],
+      "de": [
+        "Behoben: Die App blieb nach der Zurück-Geste auf Android hängen"
+      ],
+      "it": [
+        "Corretto il blocco dell'app dopo il gesto indietro su Android"
+      ],
+      "pt": [
+        "Correção do travamento do app após o gesto de voltar no Android"
+      ]
+    }
+  },
+  {
+    "version": "4.0.3",
+    "date": "2026-10-03",
+    "notes": {
+      "fr": [
+        "Nouvelles langues : portugais (Brésil), italien et allemand",
+        "Titres et résumés dans la langue choisie, mise à jour dès qu'on la change",
+        "Nouveau geste retour sur Android",
+        "Nouvelles animations : barres de progression, notes, barre du bas",
+        "Petites corrections et améliorations"
+      ],
+      "en": [
+        "New languages: Portuguese (Brazil), Italian and German",
+        "Titles and summaries in the chosen language, updated as soon as you change it",
+        "New back gesture on Android",
+        "New animations: progress bars, ratings, bottom bar",
+        "Minor fixes and improvements"
+      ],
+      "es": [
+        "Nuevos idiomas: portugués (Brasil), italiano y alemán",
+        "Títulos y resúmenes en el idioma elegido, actualizados en cuanto lo cambias",
+        "Nuevo gesto atrás en Android",
+        "Nuevas animaciones: barras de progreso, puntuaciones, barra inferior",
+        "Pequeñas correcciones y mejoras"
+      ],
+      "de": [
+        "Neue Sprachen: Portugiesisch (Brasilien), Italienisch und Deutsch",
+        "Titel und Zusammenfassungen in der gewählten Sprache, sofort aktualisiert, wenn du sie änderst",
+        "Neue Zurück-Geste auf Android",
+        "Neue Animationen: Fortschrittsbalken, Bewertungen, untere Leiste",
+        "Kleine Korrekturen und Verbesserungen"
+      ],
+      "it": [
+        "Nuove lingue: portoghese (Brasile), italiano e tedesco",
+        "Titoli e trame nella lingua scelta, aggiornati appena la cambi",
+        "Nuovo gesto indietro su Android",
+        "Nuove animazioni: barre di avanzamento, voti, barra in basso",
+        "Piccole correzioni e miglioramenti"
+      ],
+      "pt": [
+        "Novos idiomas: português (Brasil), italiano e alemão",
+        "Títulos e resumos no idioma escolhido, atualizados assim que você o muda",
+        "Novo gesto de voltar no Android",
+        "Novas animações: barras de progresso, notas, barra inferior",
+        "Pequenas correções e melhorias"
+      ]
+    }
+  },
+  {
+    "version": "4.0.2",
+    "date": "2026-09-30",
+    "notes": {
+      "fr": [
+        "Thème Système, Clair ou Sombre, avec un sélecteur unique à drapeaux pour la langue, la région et le thème",
+        "Région au choix pour la disponibilité en streaming, avec indication quand les offres viennent d'un autre pays",
+        "Recherche : filtres par année et par genre (plusieurs genres possibles), défilement infini",
+        "Nouveau sélecteur d'année par décennie",
+        "Plus de recommandations à la découverte de l'app",
+        "L'accueil s'affiche dès qu'un titre est dans la liste, noté ou non",
+        "Bandeau hors-ligne, bouton « Réessayer » en cas d'erreur réseau et tirer pour rafraîchir",
+        "Nombre de filtres actifs affiché sur les listes Films et Séries",
+        "Nouvel en-tête des listes perso : mur d'affiches et éventail de posters",
+        "Illustrations animées pour tous les écrans vides et les images manquantes",
+        "Page « À propos de moi » refaite et application plus légère",
+        "Texte qui suit la taille de police du téléphone",
+        "Petites corrections et améliorations"
+      ],
+      "en": [
+        "System, Light or Dark theme, with a single flag picker for language, region and theme",
+        "Choose your region for streaming availability, with a note when offers come from another country",
+        "Search: year and genre filters (several genres possible), infinite scrolling",
+        "New year picker by decade",
+        "More recommendations when you first discover the app",
+        "The home screen shows as soon as a title is in your list, rated or not",
+        "Offline banner, \"Retry\" button on network errors and pull to refresh",
+        "Number of active filters shown on the Movies and TV shows lists",
+        "New header for personal lists: poster wall and poster fan",
+        "Animated illustrations for all empty screens and missing images",
+        "Redesigned \"About me\" page and a lighter app",
+        "Text follows the phone's font size",
+        "Minor fixes and improvements"
+      ],
+      "es": [
+        "Tema Sistema, Claro u Oscuro, con un único selector con banderas para el idioma, la región y el tema",
+        "Región a elegir para la disponibilidad en streaming, con aviso cuando las ofertas vienen de otro país",
+        "Búsqueda: filtros por año y por género (varios géneros posibles), desplazamiento infinito",
+        "Nuevo selector de año por décadas",
+        "Más recomendaciones al descubrir la app",
+        "El inicio se muestra en cuanto hay un título en la lista, puntuado o no",
+        "Aviso sin conexión, botón «Intentar de nuevo» en caso de error de red y desliza para actualizar",
+        "Número de filtros activos en las listas Películas y Series",
+        "Nueva cabecera de las listas personales: muro de pósters y abanico de carteles",
+        "Ilustraciones animadas para todas las pantallas vacías y las imágenes que faltan",
+        "Página «Acerca de mí» renovada y app más ligera",
+        "Texto que sigue el tamaño de letra del teléfono",
+        "Pequeñas correcciones y mejoras"
+      ],
+      "de": [
+        "Design: System, Hell oder Dunkel, mit einer einzigen Auswahl mit Flaggen für Sprache, Region und Design",
+        "Region frei wählbar für die Streaming-Verfügbarkeit, mit Hinweis, wenn Angebote aus einem anderen Land stammen",
+        "Suche: Filter nach Jahr und Genre (mehrere Genres möglich), endloses Scrollen",
+        "Neue Jahresauswahl nach Jahrzehnten",
+        "Mehr Empfehlungen beim Kennenlernen der App",
+        "Die Startseite erscheint, sobald ein Titel in der Liste ist, bewertet oder nicht",
+        "Offline-Banner, Button „Erneut versuchen“ bei Netzwerkfehlern und Ziehen zum Aktualisieren",
+        "Anzahl aktiver Filter auf den Film- und Serienlisten angezeigt",
+        "Neuer Kopfbereich für eigene Listen: Posterwand und Posterfächer",
+        "Animierte Illustrationen für alle leeren Bildschirme und fehlenden Bilder",
+        "Seite „Über mich“ neu gemacht und schlankere App",
+        "Text folgt der Schriftgröße des Handys",
+        "Kleine Korrekturen und Verbesserungen"
+      ],
+      "it": [
+        "Tema Sistema, Chiaro o Scuro, con un unico selettore con bandiere per lingua, regione e tema",
+        "Regione a scelta per la disponibilità in streaming, con indicazione quando le offerte vengono da un altro paese",
+        "Ricerca: filtri per anno e per genere (anche più generi), scorrimento infinito",
+        "Nuovo selettore dell'anno per decennio",
+        "Più consigli alla scoperta dell'app",
+        "La home appare non appena un titolo è nella lista, votato o no",
+        "Banner offline, pulsante «Riprova» in caso di errore di rete e trascina per aggiornare",
+        "Numero di filtri attivi mostrato nelle liste Film e Serie",
+        "Nuova intestazione delle liste personali: muro di locandine e ventaglio di poster",
+        "Illustrazioni animate per tutte le schermate vuote e le immagini mancanti",
+        "Pagina «Chi sono» rifatta e app più leggera",
+        "Testo che segue la dimensione del carattere del telefono",
+        "Piccole correzioni e miglioramenti"
+      ],
+      "pt": [
+        "Tema Sistema, Claro ou Escuro, com um seletor único com bandeiras para idioma, região e tema",
+        "Região à sua escolha para a disponibilidade em streaming, com aviso quando as ofertas são de outro país",
+        "Busca: filtros por ano e por gênero (vários gêneros possíveis), rolagem infinita",
+        "Novo seletor de ano por década",
+        "Mais recomendações ao conhecer o app",
+        "A tela inicial aparece assim que há um título na lista, com nota ou não",
+        "Aviso de modo offline, botão “Tentar novamente” em caso de erro de rede e puxar para atualizar",
+        "Número de filtros ativos exibido nas listas de Filmes e Séries",
+        "Novo cabeçalho das listas pessoais: mural e leque de pôsteres",
+        "Ilustrações animadas para todas as telas vazias e imagens ausentes",
+        "Página “Sobre mim” refeita e app mais leve",
+        "Texto que acompanha o tamanho da fonte do celular",
+        "Pequenas correções e melhorias"
+      ]
+    }
+  },
+  {
+    "version": "4.0.1",
+    "date": "2026-09-28",
+    "notes": {
+      "fr": [
+        "Nouvelle découverte de l'app : mur d'affiches, choix des premiers titres à regarder, rappel de sortie",
+        "Écran Découvrir repensé : recherche en premier, top 10 films et séries, parcours, tendances et sorties",
+        "Accueil repensé : un seul fil films et séries (reprendre, à regarder ensuite, recommandations, Top 5)",
+        "Nouvelle page Statistiques",
+        "Astuces à la première utilisation",
+        "Nouveau fond lumineux sur Découvrir et les fiches films et séries",
+        "Titres et résumés dans la langue du téléphone quand l'app n'est pas traduite",
+        "Liens vers les stores ajoutés aux partages (Top 5, listes, récap annuel)",
+        "Statistiques d'usage soumises à votre accord, désactivées par défaut",
+        "Petites corrections et améliorations"
+      ],
+      "en": [
+        "New first-time experience: poster wall, pick your first titles to watch, release reminder",
+        "Redesigned Discover screen: search first, top 10 movies and TV shows, journeys, trends and releases",
+        "Redesigned home screen: a single movie and TV show feed (resume, watch next, recommendations, Top 5)",
+        "New Statistics page",
+        "Tips on first use",
+        "New glowing background on Discover and on movie and TV show pages",
+        "Titles and summaries in the phone's language when the app isn't translated",
+        "Store links added to shares (Top 5, lists, yearly recap)",
+        "Usage statistics only with your consent, off by default",
+        "Minor fixes and improvements"
+      ],
+      "es": [
+        "Nueva bienvenida a la app: muro de pósters, elección de los primeros títulos por ver, recordatorio de estreno",
+        "Pantalla Descubrir renovada: búsqueda primero, top 10 de películas y series, recorridos, tendencias y estrenos",
+        "Inicio renovado: un solo hilo de películas y series (retomar, ver a continuación, recomendaciones, Top 5)",
+        "Nueva página de Estadísticas",
+        "Consejos en el primer uso",
+        "Nuevo fondo luminoso en Descubrir y en las fichas de películas y series",
+        "Títulos y resúmenes en el idioma del teléfono cuando la app no está traducida",
+        "Enlaces a las tiendas añadidos al compartir (Top 5, listas, resumen anual)",
+        "Estadísticas de uso sujetas a tu consentimiento, desactivadas por defecto",
+        "Pequeñas correcciones y mejoras"
+      ],
+      "de": [
+        "Neues Kennenlernen der App: Posterwand, Auswahl der ersten Titel, Erscheinungserinnerung",
+        "Bildschirm „Entdecken“ neu gestaltet: Suche zuerst, Top 10 Filme und Serien, Filmreisen, Trends und Neuerscheinungen",
+        "Startseite neu gestaltet: ein einziger Feed für Filme und Serien (Weiterschauen, Als Nächstes, Empfehlungen, Top 5)",
+        "Neue Statistikseite",
+        "Tipps bei der ersten Nutzung",
+        "Neuer leuchtender Hintergrund bei „Entdecken“ und auf den Film- und Serienseiten",
+        "Titel und Zusammenfassungen in der Sprache des Handys, wenn die App nicht übersetzt ist",
+        "Store-Links beim Teilen hinzugefügt (Top 5, Listen, Jahresrückblick)",
+        "Nutzungsstatistiken nur mit deiner Zustimmung, standardmäßig deaktiviert",
+        "Kleine Korrekturen und Verbesserungen"
+      ],
+      "it": [
+        "Nuova scoperta dell'app: muro di locandine, scelta dei primi titoli da guardare, promemoria d'uscita",
+        "Schermata Scopri ridisegnata: prima la ricerca, top 10 film e serie, percorsi, tendenze e uscite",
+        "Home ridisegnata: un unico feed di film e serie (riprendi, da guardare dopo, consigli, Top 5)",
+        "Nuova pagina Statistiche",
+        "Suggerimenti al primo utilizzo",
+        "Nuovo sfondo luminoso in Scopri e nelle schede di film e serie",
+        "Titoli e trame nella lingua del telefono quando l'app non è tradotta",
+        "Link agli store aggiunti alle condivisioni (Top 5, liste, riepilogo annuale)",
+        "Statistiche di utilizzo soggette al tuo consenso, disattivate per impostazione predefinita",
+        "Piccole correzioni e miglioramenti"
+      ],
+      "pt": [
+        "Nova apresentação do app: mural de pôsteres, escolha dos primeiros títulos para assistir, lembrete de lançamento",
+        "Tela Descobrir renovada: busca em primeiro lugar, top 10 filmes e séries, jornadas, tendências e lançamentos",
+        "Tela inicial renovada: um só feed de filmes e séries (continuar, assistir a seguir, recomendações, Top 5)",
+        "Nova página de Estatísticas",
+        "Dicas no primeiro uso",
+        "Novo fundo luminoso em Descobrir e nas páginas de filmes e séries",
+        "Títulos e resumos no idioma do celular quando o app não está traduzido",
+        "Links para as lojas adicionados aos compartilhamentos (Top 5, listas, retrospectiva do ano)",
+        "Estatísticas de uso sujeitas ao seu consentimento, desativadas por padrão",
+        "Pequenas correções e melhorias"
+      ]
+    }
+  },
+  {
+    "version": "4.0.0",
+    "date": "2026-09-26",
+    "notes": {
+      "fr": [
+        "Nouveau design complet de l'app : profondeur, animations, thème clair plus lisible",
+        "Listes, grilles et fiches films et séries repensées",
+        "Sauvegarde automatique dans le cloud, synchronisée entre appareils",
+        "Export et import d'une sauvegarde complète dans un fichier",
+        "5 nouveaux parcours : Horreur moderne, Wes Anderson, Tarantino, Villeneuve, Kubrick",
+        "Démarrage plus rapide et application plus légère",
+        "Petites corrections et améliorations"
+      ],
+      "en": [
+        "Complete redesign of the app: depth, animations, more readable light theme",
+        "Redesigned lists, grids and movie and TV show pages",
+        "Automatic cloud backup, synced between devices",
+        "Export and import a full backup to a file",
+        "5 new journeys: Modern Horror, Wes Anderson, Tarantino, Villeneuve, Kubrick",
+        "Faster startup and a lighter app",
+        "Minor fixes and improvements"
+      ],
+      "es": [
+        "Nuevo diseño completo de la app: profundidad, animaciones, tema claro más legible",
+        "Listas, cuadrículas y fichas de películas y series renovadas",
+        "Copia de seguridad automática en la nube, sincronizada entre dispositivos",
+        "Exportación e importación de una copia de seguridad completa en un archivo",
+        "5 nuevos recorridos: Terror moderno, Wes Anderson, Tarantino, Villeneuve, Kubrick",
+        "Inicio más rápido y app más ligera",
+        "Pequeñas correcciones y mejoras"
+      ],
+      "de": [
+        "Komplett neues Design der App: Tiefe, Animationen, besser lesbares helles Design",
+        "Listen, Raster und Film- und Serienseiten neu gestaltet",
+        "Automatische Sicherung in der Cloud, zwischen Geräten synchronisiert",
+        "Export und Import einer vollständigen Sicherung in einer Datei",
+        "5 neue Filmreisen: Moderner Horror, Wes Anderson, Tarantino, Villeneuve, Kubrick",
+        "Schnellerer Start und schlankere App",
+        "Kleine Korrekturen und Verbesserungen"
+      ],
+      "it": [
+        "Design completamente nuovo dell'app: profondità, animazioni, tema chiaro più leggibile",
+        "Liste, griglie e schede di film e serie ridisegnate",
+        "Backup automatico nel cloud, sincronizzato tra dispositivi",
+        "Esportazione e importazione di un backup completo in un file",
+        "5 nuovi percorsi: Horror moderno, Wes Anderson, Tarantino, Villeneuve, Kubrick",
+        "Avvio più rapido e app più leggera",
+        "Piccole correzioni e miglioramenti"
+      ],
+      "pt": [
+        "Novo design completo do app: profundidade, animações, tema claro mais legível",
+        "Listas, grades e páginas de filmes e séries renovadas",
+        "Backup automático na nuvem, sincronizado entre aparelhos",
+        "Exportação e importação de um backup completo em um arquivo",
+        "5 novas jornadas: Terror moderno, Wes Anderson, Tarantino, Villeneuve, Kubrick",
+        "Inicialização mais rápida e app mais leve",
+        "Pequenas correções e melhorias"
+      ]
+    }
+  }
+]

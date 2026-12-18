@@ -1,0 +1,21 @@
+{
+  "lang_name": "Español",
+  "home_description": "Sigue todas las películas y series que ves. Puntúalas, crea tu Top 5 y desbloquea logros, avatares y recorridos. Gratis en iOS y Android.",
+  "og_description": "Todas tus películas y series en una sola lista. Gratis en iOS y Android.",
+  "nav_features": "Funciones",
+  "nav_whats_new": "Novedades",
+  "nav_faq": "FAQ",
+  "language": "Idioma",
+  "latest_tag": "Última versión",
+  "date_format": "{d} de {month} de {y}",
+  "day_one": "",
+  "months": ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"],
+  "privacy_title": "Privacidad",
+  "privacy_description": "Política de privacidad de la app Watch List.",
+  "delete_title": "Eliminar tu cuenta",
+  "delete_description": "Cómo eliminar tu cuenta de Watch List y los datos asociados.",
+  "footer_support": "Apoyar en Ko-fi",
+  "footer_privacy": "Privacidad",
+  "footer_delete": "Eliminar tu cuenta",
+  "footer_tmdb": "Películas y series proporcionadas por <a href=\"https://www.themoviedb.org\">TMDB</a>. Watch List usa la API de TMDB, pero no está avalada ni certificada por TMDB."
+}

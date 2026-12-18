@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Excluir sua conta · Watch List</title>
+<meta name="description" content="Como excluir sua conta Watch List e os dados associados.">
+<meta name="theme-color" content="#1c1d22">
+<link rel="icon" href="/icon.png">
+<link rel="canonical" href="https://watchlist.seracapital.fr/pt/delete-account/">
+<link rel="alternate" hreflang="fr" href="https://watchlist.seracapital.fr/fr/delete-account/">
+<link rel="alternate" hreflang="en" href="https://watchlist.seracapital.fr/en/delete-account/">
+<link rel="alternate" hreflang="es" href="https://watchlist.seracapital.fr/es/delete-account/">
+<link rel="alternate" hreflang="de" href="https://watchlist.seracapital.fr/de/delete-account/">
+<link rel="alternate" hreflang="it" href="https://watchlist.seracapital.fr/it/delete-account/">
+<link rel="alternate" hreflang="pt" href="https://watchlist.seracapital.fr/pt/delete-account/">
+<link rel="alternate" hreflang="x-default" href="https://watchlist.seracapital.fr/en/delete-account/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/legal.css">
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <a class="brand" href="/pt/"><b>WATCH</b> LIST</a>
+    <details class="lang"><summary aria-label="Idioma">PT</summary><div><a href="/fr/delete-account/" hreflang="fr" lang="fr" data-lang="fr">Français</a><a href="/en/delete-account/" hreflang="en" lang="en" data-lang="en">English</a><a href="/es/delete-account/" hreflang="es" lang="es" data-lang="es">Español</a><a href="/de/delete-account/" hreflang="de" lang="de" data-lang="de">Deutsch</a><a href="/it/delete-account/" hreflang="it" lang="it" data-lang="it">Italiano</a><a href="/pt/delete-account/" hreflang="pt" lang="pt" data-lang="pt" aria-current="page">Português</a></div></details>
+  </div>
+</nav>
+
+<main class="wrap doc">
+  <h1>Excluir sua <span>conta</span></h1>
+  <p class="meta">App Watch List, publicado por Sylvain G.</p>
+
+  <h2>Pelo app</h2>
+  <ol class="steps">
+    <li>Abra o Watch List e entre na sua conta.</li>
+    <li>Vá em <em>Perfil &gt; Minha conta</em>.</li>
+    <li>Toque em <em>Excluir minha conta</em> e confirme.</li>
+  </ol>
+
+  <h2>Sem o app</h2>
+  <p>Escreva para <a href="mailto:watchlist.query@gmail.com?subject=Watch%20List%20-%20Exclus%C3%A3o%20de%20conta">watchlist.query@gmail.com</a> a partir do e-mail da sua conta, com o assunto “Exclusão de conta”. A conta é excluída em até 30 dias e você recebe uma confirmação.</p>
+
+  <h2>Dados excluídos</h2>
+  <ul>
+    <li>Sua conta (endereço de e-mail, identificador, nome associado ao Google ou à Apple).</li>
+    <li>Seus backups na nuvem: listas, notas, datas em que assistiu, listas pessoais, avatar, configurações.</li>
+  </ul>
+  <p>A exclusão pelo app é imediata e definitiva. Os dados salvos no seu celular são apagados ao desinstalar o app.</p>
+
+  <h2>Dados mantidos</h2>
+  <p>Nenhum dado ligado à sua conta é mantido. As estatísticas de uso (só se você as aceitou) e os relatórios de falhas não são vinculados à sua conta; o Google os exclui automaticamente em no máximo 14 meses.</p>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a href="/pt/">Watch List</a> · <a href="/pt/privacy/">Privacidade</a> · <a href="mailto:watchlist.query@gmail.com">watchlist.query@gmail.com</a>
+  </div>
+</footer>
+<script>
+  document.querySelectorAll("[data-lang]").forEach((a) => a.addEventListener("click", () => {
+    try { localStorage.setItem("lang", a.dataset.lang); } catch {}
+  }));
+  // Closes the menu on a click outside it.
+  document.addEventListener("click", (e) => document.querySelectorAll(".lang[open]").forEach((menu) => {
+    if (!menu.contains(e.target)) menu.open = false;
+  }));
+</script>
+</body>
+</html>

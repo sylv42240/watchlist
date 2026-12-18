@@ -1,0 +1,21 @@
+{
+  "lang_name": "Português",
+  "home_description": "Acompanhe todos os filmes e séries que você assiste. Dê notas, monte seu Top 5, desbloqueie conquistas, avatares e jornadas. Grátis no iOS e no Android.",
+  "og_description": "Todos os seus filmes e séries em uma só lista. Grátis no iOS e no Android.",
+  "nav_features": "Recursos",
+  "nav_whats_new": "Novidades",
+  "nav_faq": "FAQ",
+  "language": "Idioma",
+  "latest_tag": "Última versão",
+  "date_format": "{d} de {month} de {y}",
+  "day_one": "1º",
+  "months": ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"],
+  "privacy_title": "Privacidade",
+  "privacy_description": "Política de privacidade do app Watch List.",
+  "delete_title": "Excluir sua conta",
+  "delete_description": "Como excluir sua conta Watch List e os dados associados.",
+  "footer_support": "Apoiar no Ko-fi",
+  "footer_privacy": "Privacidade",
+  "footer_delete": "Excluir sua conta",
+  "footer_tmdb": "Filmes e séries fornecidos pelo <a href=\"https://www.themoviedb.org\">TMDB</a>. O Watch List usa a API do TMDB, mas não é endossado nem certificado pelo TMDB."
+}

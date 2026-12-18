@@ -42,6 +42,19 @@ ol.steps li::before {
   display: grid; place-items: center;
   background: rgba(251,179,59,0.14); color: var(--accent); font-weight: 600; font-size: 14px;
 }
-.doc section > p { margin-top: 12px; }
-.doc section + section { margin-top: 56px; padding-top: 40px; border-top: 1px solid var(--line); }
-.doc section[id] { scroll-margin-top: 72px; }
+
+/* Language menu (nav). */
+.lang { position: relative; }
+.lang summary {
+  list-style: none; cursor: pointer; color: var(--muted); font-weight: 600; font-size: 14px;
+  padding: 4px 12px; border: 1px solid var(--line); border-radius: 999px;
+}
+.lang summary::-webkit-details-marker { display: none; }
+.lang[open] summary, .lang summary:hover { color: var(--text); }
+.lang div {
+  position: absolute; right: 0; top: calc(100% + 10px); min-width: 160px; padding: 6px; display: grid;
+  background: #23242a; border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 12px 30px rgba(0,0,0,0.45);
+}
+.lang div a { padding: 8px 12px; border-radius: 9px; color: var(--muted); text-decoration: none; font-weight: 500; }
+.lang div a:hover { background: rgba(255,255,255,0.06); color: var(--text); }
+.lang div a[aria-current] { color: var(--accent); }
