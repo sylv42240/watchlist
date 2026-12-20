@@ -5,13 +5,14 @@ src/pages/<lang>/*.html   page content: home, privacy, delete-account
 src/changelog.json        release notes, every language in one entry
 
 Writes /<lang>/, /<lang>/privacy/, /<lang>/delete-account/ for each
-language, the root page (English, sends visitors to their language) and
+language, sitemap.xml and robots.txt, the root page (English, sends visitors to their language) and
 the old URLs that app versions up to 4.2.6 open (confidentialite.html,
 privacy.html, /#nouveautes): full copies that move on to the new page.
 Never edit the generated files: edit src/ and run this script.
 """
 
 import json
+from html import escape
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -21,6 +22,10 @@ LANGS = ["fr", "en", "es", "de", "it", "pt"]
 DEFAULT = "en"
 # Page key -> path under /<lang>/.
 PAGES = {"home": "", "privacy": "privacy/", "delete-account": "delete-account/"}
+# og:locale of each language (the app's Portuguese is Brazil's).
+OG_LOCALES = {"fr": "fr_FR", "en": "en_US", "es": "es_ES", "de": "de_DE", "it": "it_IT", "pt": "pt_BR"}
+APP_STORE = "https://apps.apple.com/app/id1641134141"
+PLAY_STORE = "https://play.google.com/store/apps/details?id=com.sylv42240.watch_list"
 # The French anchors of the old home page, still opened by older app versions.
 OLD_ANCHORS = {"nouveautes": "whats-new", "fonctionnalites": "features", "parcours": "journeys"}
 
@@ -84,6 +89,42 @@ def alternates(page):
     return "\n".join(links)
 
 
+def social(lang, page, title, description):
+    """Open Graph tags: the page in this language, the others as alternates."""
+    others = "\n".join(
+        f'<meta property="og:locale:alternate" content="{OG_LOCALES[l]}">' for l in LANGS if l != lang
+    )
+    return f"""<meta property="og:type" content="website">
+<meta property="og:site_name" content="Watch List">
+<meta property="og:title" content="{escape(title)}">
+<meta property="og:description" content="{escape(description)}">
+<meta property="og:image" content="{SITE}/banner.png">
+<meta property="og:url" content="{url(lang, page)}">
+<meta property="og:locale" content="{OG_LOCALES[lang]}">
+{others}
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Watch_List_App">"""
+
+
+def app_data(lang, t):
+    """schema.org data of the app, for search engines. No rating: only what
+    the page itself states."""
+    data = {
+        "@context": "https://schema.org",
+        "@type": "MobileApplication",
+        "name": "Watch List",
+        "description": t["home_description"],
+        "url": url(lang, "home"),
+        "image": f"{SITE}/icon.png",
+        "inLanguage": lang,
+        "operatingSystem": "iOS, Android",
+        "applicationCategory": "EntertainmentApplication",
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"},
+        "sameAs": [APP_STORE, PLAY_STORE],
+    }
+    return f'<script type="application/ld+json">{json.dumps(data, ensure_ascii=False)}</script>'
+
+
 def lang_menu(lang, page):
     items = "".join(
         f'<a href="/{l}/{PAGES[page]}" hreflang="{l}" lang="{l}" data-lang="{l}"'
@@ -135,20 +176,16 @@ def home(lang, extra_head=""):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Watch List</title>
-<meta name="description" content="{t["home_description"]}">
+<title>{escape(t["home_title"])}</title>
+<meta name="description" content="{escape(t["home_description"])}">
 <meta name="theme-color" content="#1c1d22">
 <meta name="apple-itunes-app" content="app-id=1641134141">
 <link rel="icon" href="/icon.png">
 <link rel="apple-touch-icon" href="/icon.png">
 <link rel="canonical" href="{url(lang, "home")}">
 {alternates("home")}
-<meta property="og:title" content="Watch List">
-<meta property="og:description" content="{t["og_description"]}">
-<meta property="og:image" content="{SITE}/banner.png">
-<meta property="og:url" content="{url(lang, "home")}">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:site" content="@Watch_List_App">
+{social(lang, "home", t["home_title"], t["og_description"])}
+{app_data(lang, t)}
 {FONTS}
 <link rel="stylesheet" href="/home.css">
 {extra_head}</head>
@@ -203,6 +240,7 @@ def legal(lang, page, extra_head=""):
 <link rel="icon" href="/icon.png">
 <link rel="canonical" href="{url(lang, page)}">
 {alternates(page)}
+{social(lang, page, f"{title} · Watch List", description)}
 {FONTS}
 <link rel="stylesheet" href="/legal.css">
 {extra_head}</head>
@@ -228,6 +266,24 @@ def legal(lang, page, extra_head=""):
 """
 
 
+def sitemap():
+    """Every page in every language, each with its translations."""
+    entries = []
+    for page in PAGES:
+        links = "".join(
+            f'\n    <xhtml:link rel="alternate" hreflang="{l}" href="{url(l, page)}"/>' for l in LANGS
+        ) + f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{url(DEFAULT, page)}"/>'
+        for lang in LANGS:
+            entries.append(
+                f"  <url>\n    <loc>{url(lang, page)}</loc>\n{links}\n  </url>"
+            )
+    return (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+        'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "\n".join(entries) + "\n</urlset>\n"
+    )
+
+
 def write(path, html):
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(html, encoding="utf-8", newline="\n")
@@ -244,6 +300,8 @@ def main():
     write(ROOT / "privacy.html", legal("en", "privacy", redirect_script(page="privacy/")))
     write(ROOT / "confidentialite.html", legal("fr", "privacy", redirect_script("fr", "privacy/")))
     write(ROOT / "suppression-compte.html", legal("fr", "delete-account", redirect_script("fr", "delete-account/")))
+    write(ROOT / "sitemap.xml", sitemap())
+    write(ROOT / "robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
     print("Built", len(LANGS), "languages")
 
 
