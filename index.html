@@ -559,23 +559,41 @@
       tile.dataset.level = level;
     };
     rate.addEventListener("input", () => show(Number(rate.value)));
-    // Scrolled into view, the rate climbs from 0 to 8.5 with the scroll, then
-    // stays: the slider is the visitor's as soon as they touch it.
+    // Scrolled into view, the rate climbs from 0 to 8.5 with the scroll (8.5
+    // once the tile is centered), then stays: the slider is the visitor's as
+    // soon as they touch it. The scroll sets a target the rate eases toward,
+    // at a capped speed, so a fast scroll still shows it climbing.
     const still = matchMedia("(prefers-reduced-motion: reduce)");
-    let touched = false, frame = 0, last = 8.5;
-    const follow = () => {
+    let touched = false, frame = 0, last = 8.5, current = null, then = 0;
+    const follow = (now = performance.now()) => {
       frame = 0;
       if (touched || still.matches) return;
       const box = tile.getBoundingClientRect();
-      const progress = Math.min(1, Math.max(0, (innerHeight - box.top) / (innerHeight * 0.75)));
-      const value = Math.round(progress * 17) / 2;
+      const progress = Math.min(1, Math.max(0, (innerHeight - box.top) / ((innerHeight + box.height) / 2)));
+      const target = progress * 8.5;
+      if (current === null) current = target;
+      // At most 5 points a second (0 to 8.5 in 1.7 s), slowing down near the
+      // target; per second, not per frame, so 60 and 120 Hz screens agree.
+      const dt = Math.min(0.05, (now - then) / 1000 || 0.016);
+      then = now;
+      const gap = target - current;
+      const move = Math.sign(gap) * Math.min(5 * dt, Math.abs(gap) * 6 * dt);
+      current = Math.abs(gap) < 0.01 ? target : current + move;
+      rate.value = current;
+      const value = Math.round(current * 2) / 2;
       if (value !== last) {
         last = value;
-        rate.value = value;
         show(value);
       }
+      if (current !== target) frame = requestAnimationFrame(follow);
     };
-    const stop = () => { touched = true; };
+    // The thumb glides while the page drives it, snaps to halves once touched.
+    if (!still.matches) rate.step = "any";
+    const stop = () => {
+      touched = true;
+      rate.step = "0.5";
+      rate.value = last;
+    };
     rate.addEventListener("pointerdown", stop);
     rate.addEventListener("keydown", stop);
     addEventListener("scroll", () => { if (!frame) frame = requestAnimationFrame(follow); }, { passive: true });
