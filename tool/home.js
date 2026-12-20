@@ -15,11 +15,37 @@
     const tile = rate.closest(".tile");
     const format = new Intl.NumberFormat(root.lang, { maximumFractionDigits: 1 });
     // The app's rate scale stops (design_system.md): bad, low, fair, good.
-    rate.addEventListener("input", () => {
-      const value = Number(rate.value);
+    const show = (value) => {
+      const level = value < 4.5 ? "bad" : value < 7 ? "low" : value < 9 ? "fair" : "good";
       out.textContent = format.format(value);
-      tile.dataset.level = value < 4.5 ? "bad" : value < 7 ? "low" : value < 9 ? "fair" : "good";
-    });
+      // A small bounce each time the rate changes, a bigger one on a new level.
+      out.classList.remove("tick", "pop");
+      void out.offsetWidth;
+      out.classList.add(level === tile.dataset.level ? "tick" : "pop");
+      tile.dataset.level = level;
+    };
+    rate.addEventListener("input", () => show(Number(rate.value)));
+    // Scrolled into view, the rate climbs from 0 to 8.5 with the scroll, then
+    // stays: the slider is the visitor's as soon as they touch it.
+    const still = matchMedia("(prefers-reduced-motion: reduce)");
+    let touched = false, frame = 0, last = 8.5;
+    const follow = () => {
+      frame = 0;
+      if (touched || still.matches) return;
+      const box = tile.getBoundingClientRect();
+      const progress = Math.min(1, Math.max(0, (innerHeight - box.top) / (innerHeight * 0.75)));
+      const value = Math.round(progress * 17) / 2;
+      if (value !== last) {
+        last = value;
+        rate.value = value;
+        show(value);
+      }
+    };
+    const stop = () => { touched = true; };
+    rate.addEventListener("pointerdown", stop);
+    rate.addEventListener("keydown", stop);
+    addEventListener("scroll", () => { if (!frame) frame = requestAnimationFrame(follow); }, { passive: true });
+    follow();
   }
   const streak = document.getElementById("streak");
   document.getElementById("streak-btn")?.addEventListener("click", () => {

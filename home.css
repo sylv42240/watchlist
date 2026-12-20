@@ -73,6 +73,11 @@ h1 { flex: 999 1 520px; font-size: clamp(52px, 8.5vw, 108px); font-weight: 900; 
 :root[data-theme="light"] .t-rate[data-level="low"] { --rate: #A85A00; }
 :root[data-theme="light"] .t-rate[data-level="fair"] { --rate: #5F6B00; }
 :root[data-theme="light"] .t-rate[data-level="good"] { --rate: #1B7F48; }
+.t-rate .big { transition: color .35s; }
+.big.tick { animation: tick .25s ease-out; }
+.big.pop { animation: pop .5s cubic-bezier(.3, 1.6, .5, 1); }
+@keyframes tick { from { transform: translateY(6px); } }
+@keyframes pop { from { transform: scale(0.8) rotate(-6deg); } 60% { transform: scale(1.12) rotate(2deg); } }
 .range { margin: 0 auto; width: 100%; max-width: 420px; display: grid; gap: 6px; font-size: 14px; color: var(--ink); }
 .range input { width: 100%; height: 32px; accent-color: var(--rate); }
 .t-streak { --c: #1FD467; --ink-l: #127B3C; --ink-d: #1FD467; }
@@ -123,6 +128,7 @@ h1 { flex: 999 1 520px; font-size: clamp(52px, 8.5vw, 108px); font-weight: 900; 
 @media (prefers-reduced-motion: reduce) {
   body, .tile, .bar i { transition: none; }
   .tile:hover { transform: none; }
+  .big.tick, .big.pop { animation: none; }
 }
 
 /* Theme switch (nav): the sun in light, the moon in dark. */
