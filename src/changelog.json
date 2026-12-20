@@ -1,5 +1,53 @@
 [
   {
+    "version": "4.2.7",
+    "date": "2026-12-20",
+    "notes": {
+      "fr": [
+        "Triez vos listes perso : date d'ajout, titre, sortie ou note",
+        "Nouveaux filtres de la Watch List, tous les genres d'un coup d'œil",
+        "Page « À propos » repensée",
+        "Champs de saisie plus lisibles dans toute l'app",
+        "Petites corrections et améliorations"
+      ],
+      "en": [
+        "Sort your personal lists: date added, title, release or rating",
+        "New Watch List filters, every genre at a glance",
+        "Redesigned \"About\" page",
+        "Clearer text fields across the app",
+        "Minor fixes and improvements"
+      ],
+      "es": [
+        "Ordena tus listas personales: fecha de añadido, título, estreno o nota",
+        "Nuevos filtros de la Watch List, todos los géneros de un vistazo",
+        "Página «Acerca de» renovada",
+        "Campos de texto más claros en toda la app",
+        "Pequeñas correcciones y mejoras"
+      ],
+      "de": [
+        "Sortiere deine eigenen Listen: Hinzufügedatum, Titel, Erscheinung oder Bewertung",
+        "Neue Filter der Watch List, alle Genres auf einen Blick",
+        "Neu gestaltete Seite „Über“",
+        "Klarere Textfelder in der ganzen App",
+        "Kleine Korrekturen und Verbesserungen"
+      ],
+      "it": [
+        "Ordina le tue liste personali: data di aggiunta, titolo, uscita o voto",
+        "Nuovi filtri della Watch List, tutti i generi a colpo d'occhio",
+        "Pagina «Informazioni» rinnovata",
+        "Campi di testo più chiari in tutta l'app",
+        "Piccole correzioni e miglioramenti"
+      ],
+      "pt": [
+        "Ordene suas listas pessoais: data de adição, título, lançamento ou nota",
+        "Novos filtros da Watch List, todos os gêneros num relance",
+        "Página \"Sobre\" renovada",
+        "Campos de texto mais claros em todo o app",
+        "Pequenas correções e melhorias"
+      ]
+    }
+  },
+  {
     "version": "4.2.6",
     "date": "2026-12-16",
     "notes": {
