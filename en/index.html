@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Watch List: movie &amp; TV show tracker</title>
 <meta name="description" content="Track every movie and TV show you watch. Rate them, rank your Top 5, unlock achievements, avatars and journeys. Free on iOS and Android.">
-<meta name="theme-color" content="#1c1d22">
+<meta name="theme-color" content="#20202B">
+<script>(()=>{let t;try{t=localStorage.getItem("theme")}catch(e){}t=t||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");document.documentElement.dataset.theme=t;document.querySelector('meta[name="theme-color"]').content=t==="light"?"#F7F5F1":"#20202B"})()</script>
 <meta name="apple-itunes-app" content="app-id=1641134141">
 <link rel="icon" href="/icon.png">
 <link rel="apple-touch-icon" href="/icon.png">
@@ -44,44 +45,73 @@
     <a class="opt" href="#features">Features</a>
     <a href="#whats-new">What's new</a>
     <a class="opt" href="#faq">FAQ</a>
+    <button class="theme" type="button" aria-label="Switch theme"><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
     <details class="lang"><summary aria-label="Language">EN</summary><div><a href="/fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a><a href="/en/" hreflang="en" lang="en" data-lang="en" aria-current="page">English</a><a href="/es/" hreflang="es" lang="es" data-lang="es">Español</a><a href="/de/" hreflang="de" lang="de" data-lang="de">Deutsch</a><a href="/it/" hreflang="it" lang="it" data-lang="it">Italiano</a><a href="/pt/" hreflang="pt" lang="pt" data-lang="pt">Português</a></div></details>
   </div>
 </nav>
 
 <header class="hero">
-  <img src="/logo.png" alt="Watch List logo" width="725" height="425">
-  <h1>All your movies and TV shows,<br><span>one list.</span></h1>
-  <p class="lead">Track what you watch, rate it, keep your daily streak and unlock achievements, avatars and journeys.</p>
-  <div class="stores">
-    <a class="btn" href="https://apps.apple.com/app/id1641134141">App Store</a>
-    <a class="btn" href="https://play.google.com/store/apps/details?id=com.sylv42240.watch_list">Google Play</a>
-  </div>
-  <div class="facts">
-    <div><i data-lucide="users"></i><b>500k+</b><span>users</span></div>
-    <div><i data-lucide="star"></i><b>2,000+</b><span>store reviews</span></div>
-    <div><i data-lucide="film"></i><b>1M+</b><span>movies and TV shows</span></div>
-    <div><i data-lucide="heart"></i><b>Free</b><span>and ad-free</span></div>
+  <h1>Watch.<br>Rate.<br><span>Repeat.</span></h1>
+  <div class="hero-side">
+    <p class="lead">Track what you watch, rate it, keep your daily streak and unlock achievements, avatars and journeys.</p>
+    <div class="stores">
+      <a class="btn" href="https://apps.apple.com/app/id1641134141">App Store</a>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.sylv42240.watch_list">Google Play</a>
+    </div>
   </div>
 </header>
 
 <main>
-<section id="features">
+<section id="features" class="bento-section">
+  <div class="bento">
+    <article class="tile t-rate" data-level="fair">
+      <h3>Ratings, reactions and Top 5</h3><p>Rate with stars or numbers, or not at all, and react with an emoji to a movie, an episode or a season. Rank your 5 favorites and share them.</p>
+      <output id="rate-out" class="big" for="rate">8.5</output>
+      <label class="range">Your rating out of 10<input type="range" id="rate" min="0" max="10" step="0.5" value="8.5"></label>
+    </article>
+    <article class="tile t-streak">
+      <h3>Daily streak</h3>
+      <div class="big"><output id="streak">12</output> <small>days</small></div>
+      <p>Watch every day to grow your streak and unlock the 3, 7 and 30-day flames.</p>
+      <button type="button" id="streak-btn">I watched today</button>
+    </article>
+    <article class="tile t-badge">
+      <h3>Achievements and avatars</h3>
+      <div class="badges" aria-hidden="true"><i></i><i></i><i></i><i></i><i class="off"></i><i class="off"></i></div>
+      <p>Bronze, silver and gold achievements, your next goal always in sight, and 76 engraved glass avatars to unlock to personalize your profile.</p>
+    </article>
+    <article class="tile t-list wide">
+      <div class="col">
+        <h3>Your Watch List</h3><p>To watch, in progress, finished, with the number of titles in each tab. Check off an episode, a season or a movie in one gesture and pick up where you left off.</p>
+        <output id="seen" data-format="{n} / 6 watched">3 / 6 watched</output>
+        <div class="bar"><i id="seen-bar"></i></div>
+      </div>
+      <div class="eps"><button type="button" aria-pressed="true" aria-label="Episode 1">1</button><button type="button" aria-pressed="true" aria-label="Episode 2">2</button><button type="button" aria-pressed="true" aria-label="Episode 3">3</button><button type="button" aria-pressed="false" aria-label="Episode 4">4</button><button type="button" aria-pressed="false" aria-label="Episode 5">5</button><button type="button" aria-pressed="false" aria-label="Episode 6">6</button></div>
+    </article>
+    <article class="tile t-pick">
+      <h3>Can't decide?</h3><p>The roulette picks a title from your list for you when you can't make up your mind.</p>
+      <output id="pick" data-picks='["A Ghibli tonight?", "The next movie in your journey", "The show you left on pause", "Your top-rated movie"]'>A Ghibli tonight?</output>
+      <button type="button" id="pick-btn">Pick for me</button>
+    </article>
+    <article class="tile t-facts"><div><b>500k+</b><span>users</span></div><div><b>2,000+</b><span>store reviews</span></div><div><b>1M+</b><span>movies and TV shows</span></div><div><b>Free</b><span>and ad-free</span></div></article>
+    <article class="tile t-where wide">
+      <h3>Where to watch</h3><p>Right on the title's page: the platforms offering each title in your country, free, by subscription, to rent or to buy, and its trailers in your language.</p>
+      <div class="kinds"><span>Free</span><span>Subscription</span><span>Rent</span><span>Buy</span></div>
+    </article>
+  </div>
+</section>
+
+<section id="more">
   <div class="wrap">
     <h2>Everything to track <span>what you watch</span></h2>
     <p class="sub">Movies, TV shows, seasons, episodes: all in one place, on phone and tablet.</p>
     <div class="grid">
       <div class="card"><div class="ico"><i data-lucide="sliders-horizontal"></i></div><h3>Movies, TV shows or both</h3><p>Only watch movies, or only TV shows? Pick it in the settings: the app hides everything else.</p></div>
       <div class="card"><div class="ico"><i data-lucide="import"></i></div><h3>Import from another app</h3><p>Coming from TV Time, Letterboxd or IMDb? Bring your history in one file: movies, TV shows, watched episodes and ratings.</p></div>
-      <div class="card"><div class="ico"><i data-lucide="clapperboard"></i></div><h3>Your Watch List</h3><p>To watch, in progress, finished, with the number of titles in each tab. Check off an episode, a season or a movie in one gesture and pick up where you left off.</p></div>
-      <div class="card"><div class="ico"><i data-lucide="star"></i></div><h3>Ratings, reactions and Top 5</h3><p>Rate with stars or numbers, or not at all, and react with an emoji to a movie, an episode or a season. Rank your 5 favorites and share them.</p></div>
       <div class="card"><div class="ico"><i data-lucide="search"></i></div><h3>Discover</h3><p>Popular titles front and center, search with genre and year filters, trends, top 10, recommendations based on your taste, and the full page before you even add a title.</p></div>
-      <div class="card"><div class="ico"><i data-lucide="tv"></i></div><h3>Where to watch</h3><p>Right on the title's page: the platforms offering each title in your country, free, by subscription, to rent or to buy, and its trailers in your language.</p></div>
       <div class="card"><div class="ico"><i data-lucide="bell"></i></div><h3>Reminders and releases</h3><p>A notification on the release day of a movie, a season or the new episode of your TV shows (at 6 PM, time adjustable), reminders at the time you choose, and a reminder to resume the show you left.</p></div>
-      <div class="card"><div class="ico"><i data-lucide="flame"></i></div><h3>Daily streak</h3><p>Watch every day to grow your streak and unlock the 3, 7 and 30-day flames.</p></div>
-      <div class="card"><div class="ico"><i data-lucide="trophy"></i></div><h3>Achievements and avatars</h3><p>Bronze, silver and gold achievements, your next goal always in sight, and 76 engraved glass avatars to unlock to personalize your profile.</p></div>
       <div class="card"><div class="ico"><i data-lucide="chart-column"></i></div><h3>Statistics and recap</h3><p>Hours watched, favorite genres, activity, and a yearly recap in stories to share.</p></div>
       <div class="card"><div class="ico"><i data-lucide="list"></i></div><h3>Personal lists</h3><p>Create your own lists with an icon and share them by QR code or file.</p></div>
-      <div class="card"><div class="ico"><i data-lucide="dices"></i></div><h3>Can't decide?</h3><p>The roulette picks a title from your list for you when you can't make up your mind.</p></div>
       <div class="card"><div class="ico"><i data-lucide="cloud"></i></div><h3>Backup and sync</h3><p>Your lists backed up in the cloud and synced across your devices, or exported to a file.</p></div>
       <div class="card"><div class="ico"><i data-lucide="eye-off"></i></div><h3>No spoilers</h3><p>Hide the titles and summaries of the episodes you haven't watched yet.</p></div>
     </div>
@@ -476,6 +506,51 @@
 
 <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
 <script>
+  // Theme switch (nav): the head script set the theme before the first paint.
+  const root = document.documentElement;
+  document.querySelector(".theme")?.addEventListener("click", () => {
+    const theme = root.dataset.theme === "light" ? "dark" : "light";
+    root.dataset.theme = theme;
+    try { localStorage.setItem("theme", theme); } catch {}
+    document.querySelector('meta[name="theme-color"]').content = theme === "light" ? "#F7F5F1" : "#20202B";
+  });
+
+  // Bento: the tiles answer like the app. Without script they show their
+  // starting state (8.5, 12 days, 3 of 6 episodes).
+  const rate = document.getElementById("rate");
+  if (rate) {
+    const out = document.getElementById("rate-out");
+    const tile = rate.closest(".tile");
+    const format = new Intl.NumberFormat(root.lang, { maximumFractionDigits: 1 });
+    // The app's rate scale stops (design_system.md): bad, low, fair, good.
+    rate.addEventListener("input", () => {
+      const value = Number(rate.value);
+      out.textContent = format.format(value);
+      tile.dataset.level = value < 4.5 ? "bad" : value < 7 ? "low" : value < 9 ? "fair" : "good";
+    });
+  }
+  const streak = document.getElementById("streak");
+  document.getElementById("streak-btn")?.addEventListener("click", () => {
+    streak.textContent = Number(streak.textContent) + 1;
+  });
+  const episodes = [...document.querySelectorAll(".eps button")];
+  const seen = document.getElementById("seen");
+  episodes.forEach((button) => button.addEventListener("click", () => {
+    button.setAttribute("aria-pressed", String(button.getAttribute("aria-pressed") !== "true"));
+    const count = episodes.filter((b) => b.getAttribute("aria-pressed") === "true").length;
+    seen.textContent = seen.dataset.format.replace("{n}", count);
+    document.getElementById("seen-bar").style.width = (count / episodes.length) * 100 + "%";
+  }));
+  const pick = document.getElementById("pick");
+  if (pick) {
+    const picks = JSON.parse(pick.dataset.picks);
+    let index = 0;
+    document.getElementById("pick-btn").addEventListener("click", () => {
+      index = (index + 1) % picks.length;
+      pick.textContent = picks[index];
+    });
+  }
+
   // A phone doesn't see the notes of a version its store doesn't have yet
   // (versions.json: the version live on each store, from the start of its
   // rollout, refreshed hourly by .github/workflows/store-versions.yml).

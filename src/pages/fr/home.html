@@ -1,37 +1,65 @@
 <header class="hero">
-  <img src="/logo.png" alt="Logo Watch List" width="725" height="425">
-  <h1>Tous vos films et séries,<br><span>une seule liste.</span></h1>
-  <p class="lead">Suivez ce que vous regardez, notez-le, gardez vos jours de suite et débloquez succès, avatars et parcours.</p>
-  <div class="stores">
-    <a class="btn" href="https://apps.apple.com/app/id1641134141">App Store</a>
-    <a class="btn" href="https://play.google.com/store/apps/details?id=com.sylv42240.watch_list">Google Play</a>
-  </div>
-  <div class="facts">
-    <div><i data-lucide="users"></i><b>500k+</b><span>utilisateurs</span></div>
-    <div><i data-lucide="star"></i><b>2 000+</b><span>avis sur les stores</span></div>
-    <div><i data-lucide="film"></i><b>1M+</b><span>films et séries</span></div>
-    <div><i data-lucide="heart"></i><b>Gratuit</b><span>et sans pub</span></div>
+  <h1>Regardez.<br>Notez.<br><span>Recommencez.</span></h1>
+  <div class="hero-side">
+    <p class="lead">Suivez ce que vous regardez, notez-le, gardez vos jours de suite et débloquez succès, avatars et parcours.</p>
+    <div class="stores">
+      <a class="btn" href="https://apps.apple.com/app/id1641134141">App Store</a>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.sylv42240.watch_list">Google Play</a>
+    </div>
   </div>
 </header>
 
 <main>
-<section id="features">
+<section id="features" class="bento-section">
+  <div class="bento">
+    <article class="tile t-rate" data-level="fair">
+      <h3>Notes, réactions et Top 5</h3><p>Notez en étoiles ou en chiffres, ou pas du tout, et réagissez en emoji à un film, un épisode ou une saison. Classez vos 5 préférés et partagez-les.</p>
+      <output id="rate-out" class="big" for="rate">8,5</output>
+      <label class="range">Votre note sur 10<input type="range" id="rate" min="0" max="10" step="0.5" value="8.5"></label>
+    </article>
+    <article class="tile t-streak">
+      <h3>Jours de suite</h3>
+      <div class="big"><output id="streak">12</output> <small>jours</small></div>
+      <p>Regardez chaque jour pour faire grandir votre série et débloquer les flammes de 3, 7 et 30 jours.</p>
+      <button type="button" id="streak-btn">J'ai regardé aujourd'hui</button>
+    </article>
+    <article class="tile t-badge">
+      <h3>Succès et avatars</h3>
+      <div class="badges" aria-hidden="true"><i></i><i></i><i></i><i></i><i class="off"></i><i class="off"></i></div>
+      <p>Des succès en bronze, argent et or, votre prochain objectif toujours en vue, et 76 avatars en verre gravé à débloquer pour personnaliser votre profil.</p>
+    </article>
+    <article class="tile t-list wide">
+      <div class="col">
+        <h3>Votre Watch List</h3><p>À regarder, en cours, terminé, avec le nombre de titres dans chaque onglet. Cochez un épisode, une saison ou un film en un geste et reprenez là où vous en étiez.</p>
+        <output id="seen" data-format="{n} / 6 vus">3 / 6 vus</output>
+        <div class="bar"><i id="seen-bar"></i></div>
+      </div>
+      <div class="eps"><button type="button" aria-pressed="true" aria-label="Épisode 1">1</button><button type="button" aria-pressed="true" aria-label="Épisode 2">2</button><button type="button" aria-pressed="true" aria-label="Épisode 3">3</button><button type="button" aria-pressed="false" aria-label="Épisode 4">4</button><button type="button" aria-pressed="false" aria-label="Épisode 5">5</button><button type="button" aria-pressed="false" aria-label="Épisode 6">6</button></div>
+    </article>
+    <article class="tile t-pick">
+      <h3>Pas d'inspiration ?</h3><p>La roulette choisit pour vous un titre de votre liste quand vous n'arrivez pas à vous décider.</p>
+      <output id="pick" data-picks='["Un Ghibli ce soir ?", "Le prochain film de votre parcours", "La série laissée en pause", "Votre film le mieux noté"]'>Un Ghibli ce soir ?</output>
+      <button type="button" id="pick-btn">Tirer au sort</button>
+    </article>
+    <article class="tile t-facts"><div><b>500k+</b><span>utilisateurs</span></div><div><b>2 000+</b><span>avis sur les stores</span></div><div><b>1M+</b><span>films et séries</span></div><div><b>Gratuit</b><span>et sans pub</span></div></article>
+    <article class="tile t-where wide">
+      <h3>Où regarder</h3><p>Directement sur la fiche : les plateformes qui proposent chaque titre dans votre pays, gratuitement, en abonnement, en location ou à l'achat, et ses bandes-annonces dans votre langue.</p>
+      <div class="kinds"><span>Gratuit</span><span>Abonnement</span><span>Location</span><span>Achat</span></div>
+    </article>
+  </div>
+</section>
+
+<section id="more">
   <div class="wrap">
     <h2>Tout pour suivre <span>ce que vous regardez</span></h2>
     <p class="sub">Films, séries, saisons, épisodes : tout au même endroit, sur téléphone comme sur tablette.</p>
     <div class="grid">
       <div class="card"><div class="ico"><i data-lucide="sliders-horizontal"></i></div><h3>Films, séries ou les deux</h3><p>Vous ne suivez que des films, ou que des séries ? Choisissez-le dans les paramètres : l'app masque tout le reste.</p></div>
       <div class="card"><div class="ico"><i data-lucide="import"></i></div><h3>Import depuis une autre app</h3><p>Vous venez de TV Time, Letterboxd ou IMDb ? Récupérez votre historique en un fichier : films, séries, épisodes vus et notes.</p></div>
-      <div class="card"><div class="ico"><i data-lucide="clapperboard"></i></div><h3>Votre Watch List</h3><p>À regarder, en cours, terminé, avec le nombre de titres dans chaque onglet. Cochez un épisode, une saison ou un film en un geste et reprenez là où vous en étiez.</p></div>
-      <div class="card"><div class="ico"><i data-lucide="star"></i></div><h3>Notes, réactions et Top 5</h3><p>Notez en étoiles ou en chiffres, ou pas du tout, et réagissez en emoji à un film, un épisode ou une saison. Classez vos 5 préférés et partagez-les.</p></div>
       <div class="card"><div class="ico"><i data-lucide="search"></i></div><h3>Découvrir</h3><p>Les titres populaires en grand, recherche avec filtres par genre et par année, tendances, top 10, recommandations tirées de vos goûts, et la fiche complète avant même d'ajouter un titre.</p></div>
-      <div class="card"><div class="ico"><i data-lucide="tv"></i></div><h3>Où regarder</h3><p>Directement sur la fiche : les plateformes qui proposent chaque titre dans votre pays, gratuitement, en abonnement, en location ou à l'achat, et ses bandes-annonces dans votre langue.</p></div>
       <div class="card"><div class="ico"><i data-lucide="bell"></i></div><h3>Rappels et sorties</h3><p>Une notification le jour de sortie d'un film, d'une saison ou du nouvel épisode de vos séries (à 18 h, heure réglable), des rappels à l'heure de votre choix, et un rappel pour reprendre la série que vous avez laissée.</p></div>
-      <div class="card"><div class="ico"><i data-lucide="flame"></i></div><h3>Jours de suite</h3><p>Regardez chaque jour pour faire grandir votre série et débloquer les flammes de 3, 7 et 30 jours.</p></div>
-      <div class="card"><div class="ico"><i data-lucide="trophy"></i></div><h3>Succès et avatars</h3><p>Des succès en bronze, argent et or, votre prochain objectif toujours en vue, et 76 avatars en verre gravé à débloquer pour personnaliser votre profil.</p></div>
       <div class="card"><div class="ico"><i data-lucide="chart-column"></i></div><h3>Statistiques et récap</h3><p>Heures de visionnage, genres préférés, activité, et un récap annuel en stories à partager.</p></div>
       <div class="card"><div class="ico"><i data-lucide="list"></i></div><h3>Listes perso</h3><p>Créez vos propres listes avec une icône et partagez-les par QR code ou par fichier.</p></div>
-      <div class="card"><div class="ico"><i data-lucide="dices"></i></div><h3>Pas d'inspiration ?</h3><p>La roulette choisit pour vous un titre de votre liste quand vous n'arrivez pas à vous décider.</p></div>
       <div class="card"><div class="ico"><i data-lucide="cloud"></i></div><h3>Sauvegarde et synchro</h3><p>Vos listes sauvegardées dans le cloud et synchronisées entre vos appareils, ou exportées dans un fichier.</p></div>
       <div class="card"><div class="ico"><i data-lucide="eye-off"></i></div><h3>Anti-spoilers</h3><p>Masquez les titres et résumés des épisodes que vous n'avez pas encore vus.</p></div>
     </div>

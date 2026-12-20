@@ -1,37 +1,65 @@
 <header class="hero">
-  <img src="/logo.png" alt="Logo Watch List" width="725" height="425">
-  <h1>Tutti i tuoi film e le tue serie,<br><span>in un'unica lista.</span></h1>
-  <p class="lead">Tieni traccia di ciò che guardi, votalo, mantieni i tuoi giorni di fila e sblocca traguardi, avatar e percorsi.</p>
-  <div class="stores">
-    <a class="btn" href="https://apps.apple.com/app/id1641134141">App Store</a>
-    <a class="btn" href="https://play.google.com/store/apps/details?id=com.sylv42240.watch_list">Google Play</a>
-  </div>
-  <div class="facts">
-    <div><i data-lucide="users"></i><b>500k+</b><span>utenti</span></div>
-    <div><i data-lucide="star"></i><b>2.000+</b><span>recensioni sugli store</span></div>
-    <div><i data-lucide="film"></i><b>1M+</b><span>film e serie</span></div>
-    <div><i data-lucide="heart"></i><b>Gratis</b><span>e senza pubblicità</span></div>
+  <h1>Guarda.<br>Vota.<br><span>Ricomincia.</span></h1>
+  <div class="hero-side">
+    <p class="lead">Tieni traccia di ciò che guardi, votalo, mantieni i tuoi giorni di fila e sblocca traguardi, avatar e percorsi.</p>
+    <div class="stores">
+      <a class="btn" href="https://apps.apple.com/app/id1641134141">App Store</a>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.sylv42240.watch_list">Google Play</a>
+    </div>
   </div>
 </header>
 
 <main>
-<section id="features">
+<section id="features" class="bento-section">
+  <div class="bento">
+    <article class="tile t-rate" data-level="fair">
+      <h3>Voti, reazioni e Top 5</h3><p>Vota con le stelle o con i numeri, o non votare affatto, e reagisci con un'emoji a un film, un episodio o una stagione. Metti in classifica i tuoi 5 preferiti e condividili.</p>
+      <output id="rate-out" class="big" for="rate">8,5</output>
+      <label class="range">Il tuo voto su 10<input type="range" id="rate" min="0" max="10" step="0.5" value="8.5"></label>
+    </article>
+    <article class="tile t-streak">
+      <h3>Giorni di fila</h3>
+      <div class="big"><output id="streak">12</output> <small>giorni</small></div>
+      <p>Guarda qualcosa ogni giorno per allungare la tua serie e sbloccare le fiamme di 3, 7 e 30 giorni.</p>
+      <button type="button" id="streak-btn">Ho guardato oggi</button>
+    </article>
+    <article class="tile t-badge">
+      <h3>Traguardi e avatar</h3>
+      <div class="badges" aria-hidden="true"><i></i><i></i><i></i><i></i><i class="off"></i><i class="off"></i></div>
+      <p>Traguardi di bronzo, argento e oro, il tuo prossimo obiettivo sempre in vista, e 76 avatar in vetro inciso da sbloccare per personalizzare il tuo profilo.</p>
+    </article>
+    <article class="tile t-list wide">
+      <div class="col">
+        <h3>La tua Watch List</h3><p>Da guardare, in corso, finito, con il numero di titoli in ogni scheda. Segna un episodio, una stagione o un film con un gesto e riprendi da dove eri rimasto.</p>
+        <output id="seen" data-format="{n} / 6 visti">3 / 6 visti</output>
+        <div class="bar"><i id="seen-bar"></i></div>
+      </div>
+      <div class="eps"><button type="button" aria-pressed="true" aria-label="Episodio 1">1</button><button type="button" aria-pressed="true" aria-label="Episodio 2">2</button><button type="button" aria-pressed="true" aria-label="Episodio 3">3</button><button type="button" aria-pressed="false" aria-label="Episodio 4">4</button><button type="button" aria-pressed="false" aria-label="Episodio 5">5</button><button type="button" aria-pressed="false" aria-label="Episodio 6">6</button></div>
+    </article>
+    <article class="tile t-pick">
+      <h3>Non sai cosa scegliere?</h3><p>La roulette sceglie per te un titolo della tua lista quando non riesci a decidere.</p>
+      <output id="pick" data-picks='["Un Ghibli stasera?", "Il prossimo film del tuo percorso", "La serie lasciata in pausa", "Il tuo film con il voto più alto"]'>Un Ghibli stasera?</output>
+      <button type="button" id="pick-btn">Estrai</button>
+    </article>
+    <article class="tile t-facts"><div><b>500k+</b><span>utenti</span></div><div><b>2.000+</b><span>recensioni sugli store</span></div><div><b>1M+</b><span>film e serie</span></div><div><b>Gratis</b><span>e senza pubblicità</span></div></article>
+    <article class="tile t-where wide">
+      <h3>Dove guardare</h3><p>Direttamente nella scheda: le piattaforme che offrono ogni titolo nel tuo paese, gratis, in abbonamento, a noleggio o in acquisto, e i suoi trailer nella tua lingua.</p>
+      <div class="kinds"><span>Gratis</span><span>Abbonamento</span><span>Noleggio</span><span>Acquisto</span></div>
+    </article>
+  </div>
+</section>
+
+<section id="more">
   <div class="wrap">
     <h2>Tutto per seguire <span>ciò che guardi</span></h2>
     <p class="sub">Film, serie, stagioni, episodi: tutto in un unico posto, su smartphone come su tablet.</p>
     <div class="grid">
       <div class="card"><div class="ico"><i data-lucide="sliders-horizontal"></i></div><h3>Film, serie o entrambi</h3><p>Segui solo film, o solo serie? Sceglilo nelle impostazioni: l'app nasconde tutto il resto.</p></div>
       <div class="card"><div class="ico"><i data-lucide="import"></i></div><h3>Importa da un'altra app</h3><p>Arrivi da TV Time, Letterboxd o IMDb? Recupera la tua cronologia con un solo file: film, serie, episodi visti e voti.</p></div>
-      <div class="card"><div class="ico"><i data-lucide="clapperboard"></i></div><h3>La tua Watch List</h3><p>Da guardare, in corso, finito, con il numero di titoli in ogni scheda. Segna un episodio, una stagione o un film con un gesto e riprendi da dove eri rimasto.</p></div>
-      <div class="card"><div class="ico"><i data-lucide="star"></i></div><h3>Voti, reazioni e Top 5</h3><p>Vota con le stelle o con i numeri, o non votare affatto, e reagisci con un'emoji a un film, un episodio o una stagione. Metti in classifica i tuoi 5 preferiti e condividili.</p></div>
       <div class="card"><div class="ico"><i data-lucide="search"></i></div><h3>Scopri</h3><p>I titoli più popolari in primo piano, ricerca con filtri per genere e anno, tendenze, top 10, consigli basati sui tuoi gusti, e la scheda completa prima ancora di aggiungere un titolo.</p></div>
-      <div class="card"><div class="ico"><i data-lucide="tv"></i></div><h3>Dove guardare</h3><p>Direttamente nella scheda: le piattaforme che offrono ogni titolo nel tuo paese, gratis, in abbonamento, a noleggio o in acquisto, e i suoi trailer nella tua lingua.</p></div>
       <div class="card"><div class="ico"><i data-lucide="bell"></i></div><h3>Promemoria e uscite</h3><p>Una notifica il giorno di uscita di un film, di una stagione o del nuovo episodio delle tue serie (alle 18, orario modificabile), promemoria all'ora che preferisci, e un promemoria per riprendere la serie che hai lasciato.</p></div>
-      <div class="card"><div class="ico"><i data-lucide="flame"></i></div><h3>Giorni di fila</h3><p>Guarda qualcosa ogni giorno per allungare la tua serie e sbloccare le fiamme di 3, 7 e 30 giorni.</p></div>
-      <div class="card"><div class="ico"><i data-lucide="trophy"></i></div><h3>Traguardi e avatar</h3><p>Traguardi di bronzo, argento e oro, il tuo prossimo obiettivo sempre in vista, e 76 avatar in vetro inciso da sbloccare per personalizzare il tuo profilo.</p></div>
       <div class="card"><div class="ico"><i data-lucide="chart-column"></i></div><h3>Statistiche e riepilogo</h3><p>Ore di visione, generi preferiti, attività, e un riepilogo annuale in storie da condividere.</p></div>
       <div class="card"><div class="ico"><i data-lucide="list"></i></div><h3>Liste personali</h3><p>Crea le tue liste con un'icona e condividile tramite codice QR o file.</p></div>
-      <div class="card"><div class="ico"><i data-lucide="dices"></i></div><h3>Non sai cosa scegliere?</h3><p>La roulette sceglie per te un titolo della tua lista quando non riesci a decidere.</p></div>
       <div class="card"><div class="ico"><i data-lucide="cloud"></i></div><h3>Backup e sincronizzazione</h3><p>Le tue liste salvate nel cloud e sincronizzate tra i tuoi dispositivi, oppure esportate in un file.</p></div>
       <div class="card"><div class="ico"><i data-lucide="eye-off"></i></div><h3>Anti-spoiler</h3><p>Nascondi i titoli e le trame degli episodi che non hai ancora visto.</p></div>
     </div>

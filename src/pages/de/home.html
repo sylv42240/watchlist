@@ -1,37 +1,65 @@
 <header class="hero">
-  <img src="/logo.png" alt="Watch List Logo" width="725" height="425">
-  <h1>Alle deine Filme und Serien,<br><span>eine einzige Liste.</span></h1>
-  <p class="lead">Behalte im Blick, was du schaust, bewerte es, halte deine Tage in Folge und schalte Erfolge, Avatare und Filmreisen frei.</p>
-  <div class="stores">
-    <a class="btn" href="https://apps.apple.com/app/id1641134141">App Store</a>
-    <a class="btn" href="https://play.google.com/store/apps/details?id=com.sylv42240.watch_list">Google Play</a>
-  </div>
-  <div class="facts">
-    <div><i data-lucide="users"></i><b>500k+</b><span>Nutzer</span></div>
-    <div><i data-lucide="star"></i><b>2.000+</b><span>Bewertungen in den Stores</span></div>
-    <div><i data-lucide="film"></i><b>1M+</b><span>Filme und Serien</span></div>
-    <div><i data-lucide="heart"></i><b>Kostenlos</b><span>und ohne Werbung</span></div>
+  <h1>Schau.<br>Bewerte.<br><span>Und nochmal.</span></h1>
+  <div class="hero-side">
+    <p class="lead">Behalte im Blick, was du schaust, bewerte es, halte deine Tage in Folge und schalte Erfolge, Avatare und Filmreisen frei.</p>
+    <div class="stores">
+      <a class="btn" href="https://apps.apple.com/app/id1641134141">App Store</a>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.sylv42240.watch_list">Google Play</a>
+    </div>
   </div>
 </header>
 
 <main>
-<section id="features">
+<section id="features" class="bento-section">
+  <div class="bento">
+    <article class="tile t-rate" data-level="fair">
+      <h3>Bewertungen, Reaktionen und Top 5</h3><p>Bewerte mit Sternen oder Zahlen, oder gar nicht, und reagiere mit einem Emoji auf einen Film, eine Folge oder eine Staffel. Ordne deine 5 Favoriten und teile sie.</p>
+      <output id="rate-out" class="big" for="rate">8,5</output>
+      <label class="range">Deine Bewertung von 10<input type="range" id="rate" min="0" max="10" step="0.5" value="8.5"></label>
+    </article>
+    <article class="tile t-streak">
+      <h3>Tage in Folge</h3>
+      <div class="big"><output id="streak">12</output> <small>Tage</small></div>
+      <p>Schau jeden Tag, um deine Serie wachsen zu lassen und die Flammen für 3, 7 und 30 Tage freizuschalten.</p>
+      <button type="button" id="streak-btn">Heute geschaut</button>
+    </article>
+    <article class="tile t-badge">
+      <h3>Erfolge und Avatare</h3>
+      <div class="badges" aria-hidden="true"><i></i><i></i><i></i><i></i><i class="off"></i><i class="off"></i></div>
+      <p>Erfolge in Bronze, Silber und Gold, dein nächstes Ziel immer im Blick und 76 Avatare aus graviertem Glas zum Freischalten, um dein Profil zu gestalten.</p>
+    </article>
+    <article class="tile t-list wide">
+      <div class="col">
+        <h3>Deine Watch List</h3><p>Geplant, begonnen, gesehen, mit der Anzahl der Titel in jedem Tab. Hake eine Folge, eine Staffel oder einen Film mit einer Geste ab und mach da weiter, wo du aufgehört hast.</p>
+        <output id="seen" data-format="{n} / 6 gesehen">3 / 6 gesehen</output>
+        <div class="bar"><i id="seen-bar"></i></div>
+      </div>
+      <div class="eps"><button type="button" aria-pressed="true" aria-label="Folge 1">1</button><button type="button" aria-pressed="true" aria-label="Folge 2">2</button><button type="button" aria-pressed="true" aria-label="Folge 3">3</button><button type="button" aria-pressed="false" aria-label="Folge 4">4</button><button type="button" aria-pressed="false" aria-label="Folge 5">5</button><button type="button" aria-pressed="false" aria-label="Folge 6">6</button></div>
+    </article>
+    <article class="tile t-pick">
+      <h3>Unentschlossen?</h3><p>Das Glücksrad wählt einen Titel aus deiner Liste für dich, wenn du dich nicht entscheiden kannst.</p>
+      <output id="pick" data-picks='["Heute Abend ein Ghibli?", "Der nächste Film deiner Filmreise", "Die Serie, die du pausiert hast", "Dein am besten bewerteter Film"]'>Heute Abend ein Ghibli?</output>
+      <button type="button" id="pick-btn">Auslosen</button>
+    </article>
+    <article class="tile t-facts"><div><b>500k+</b><span>Nutzer</span></div><div><b>2.000+</b><span>Bewertungen in den Stores</span></div><div><b>1M+</b><span>Filme und Serien</span></div><div><b>Kostenlos</b><span>und ohne Werbung</span></div></article>
+    <article class="tile t-where wide">
+      <h3>Wo ansehen</h3><p>Direkt auf der Seite: die Plattformen, die jeden Titel in deinem Land anbieten, kostenlos, im Abo, zum Leihen oder zum Kaufen, und seine Trailer in deiner Sprache.</p>
+      <div class="kinds"><span>Kostenlos</span><span>Abo</span><span>Leihen</span><span>Kaufen</span></div>
+    </article>
+  </div>
+</section>
+
+<section id="more">
   <div class="wrap">
     <h2>Alles, um im Blick zu behalten, <span>was du schaust</span></h2>
     <p class="sub">Filme, Serien, Staffeln, Folgen: alles an einem Ort, auf dem Handy wie auf dem Tablet.</p>
     <div class="grid">
       <div class="card"><div class="ico"><i data-lucide="sliders-horizontal"></i></div><h3>Filme, Serien oder beides</h3><p>Du schaust nur Filme oder nur Serien? Wähle es in den Einstellungen: Die App blendet alles andere aus.</p></div>
       <div class="card"><div class="ico"><i data-lucide="import"></i></div><h3>Import aus einer anderen App</h3><p>Du kommst von TV Time, Letterboxd oder IMDb? Hol dir deinen Verlauf mit einer Datei: Filme, Serien, gesehene Folgen und Bewertungen.</p></div>
-      <div class="card"><div class="ico"><i data-lucide="clapperboard"></i></div><h3>Deine Watch List</h3><p>Geplant, begonnen, gesehen, mit der Anzahl der Titel in jedem Tab. Hake eine Folge, eine Staffel oder einen Film mit einer Geste ab und mach da weiter, wo du aufgehört hast.</p></div>
-      <div class="card"><div class="ico"><i data-lucide="star"></i></div><h3>Bewertungen, Reaktionen und Top 5</h3><p>Bewerte mit Sternen oder Zahlen, oder gar nicht, und reagiere mit einem Emoji auf einen Film, eine Folge oder eine Staffel. Ordne deine 5 Favoriten und teile sie.</p></div>
       <div class="card"><div class="ico"><i data-lucide="search"></i></div><h3>Entdecken</h3><p>Beliebte Titel im Großformat, Suche mit Filtern nach Genre und Jahr, Trends, Top 10, Empfehlungen nach deinem Geschmack und die vollständige Seite, noch bevor du einen Titel hinzufügst.</p></div>
-      <div class="card"><div class="ico"><i data-lucide="tv"></i></div><h3>Wo ansehen</h3><p>Direkt auf der Seite: die Plattformen, die jeden Titel in deinem Land anbieten, kostenlos, im Abo, zum Leihen oder zum Kaufen, und seine Trailer in deiner Sprache.</p></div>
       <div class="card"><div class="ico"><i data-lucide="bell"></i></div><h3>Erinnerungen und Neuerscheinungen</h3><p>Eine Benachrichtigung am Erscheinungstag eines Films, einer Staffel oder der neuen Folge deiner Serien (um 18 Uhr, Uhrzeit einstellbar), Erinnerungen zur Uhrzeit deiner Wahl und eine Erinnerung, die Serie fortzusetzen, die du liegen gelassen hast.</p></div>
-      <div class="card"><div class="ico"><i data-lucide="flame"></i></div><h3>Tage in Folge</h3><p>Schau jeden Tag, um deine Serie wachsen zu lassen und die Flammen für 3, 7 und 30 Tage freizuschalten.</p></div>
-      <div class="card"><div class="ico"><i data-lucide="trophy"></i></div><h3>Erfolge und Avatare</h3><p>Erfolge in Bronze, Silber und Gold, dein nächstes Ziel immer im Blick und 76 Avatare aus graviertem Glas zum Freischalten, um dein Profil zu gestalten.</p></div>
       <div class="card"><div class="ico"><i data-lucide="chart-column"></i></div><h3>Statistiken und Rückblick</h3><p>Sehzeit, Lieblingsgenres, Aktivität und ein Jahresrückblick als Stories zum Teilen.</p></div>
       <div class="card"><div class="ico"><i data-lucide="list"></i></div><h3>Eigene Listen</h3><p>Erstelle deine eigenen Listen mit einem Symbol und teile sie per QR-Code oder als Datei.</p></div>
-      <div class="card"><div class="ico"><i data-lucide="dices"></i></div><h3>Unentschlossen?</h3><p>Das Glücksrad wählt einen Titel aus deiner Liste für dich, wenn du dich nicht entscheiden kannst.</p></div>
       <div class="card"><div class="ico"><i data-lucide="cloud"></i></div><h3>Sicherung und Synchronisierung</h3><p>Deine Listen in der Cloud gesichert und zwischen deinen Geräten synchronisiert, oder in eine Datei exportiert.</p></div>
       <div class="card"><div class="ico"><i data-lucide="eye-off"></i></div><h3>Spoilerschutz</h3><p>Blende Titel und Zusammenfassungen der Folgen aus, die du noch nicht gesehen hast.</p></div>
     </div>

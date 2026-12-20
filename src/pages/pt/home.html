@@ -1,37 +1,65 @@
 <header class="hero">
-  <img src="/logo.png" alt="Logo do Watch List" width="725" height="425">
-  <h1>Todos os seus filmes e séries,<br><span>em uma só lista.</span></h1>
-  <p class="lead">Acompanhe o que você assiste, dê notas, mantenha seus dias seguidos e desbloqueie conquistas, avatares e jornadas.</p>
-  <div class="stores">
-    <a class="btn" href="https://apps.apple.com/app/id1641134141">App Store</a>
-    <a class="btn" href="https://play.google.com/store/apps/details?id=com.sylv42240.watch_list">Google Play</a>
-  </div>
-  <div class="facts">
-    <div><i data-lucide="users"></i><b>500k+</b><span>usuários</span></div>
-    <div><i data-lucide="star"></i><b>2.000+</b><span>avaliações nas lojas</span></div>
-    <div><i data-lucide="film"></i><b>1M+</b><span>filmes e séries</span></div>
-    <div><i data-lucide="heart"></i><b>Grátis</b><span>e sem anúncios</span></div>
+  <h1>Assista.<br>Avalie.<br><span>Repita.</span></h1>
+  <div class="hero-side">
+    <p class="lead">Acompanhe o que você assiste, dê notas, mantenha seus dias seguidos e desbloqueie conquistas, avatares e jornadas.</p>
+    <div class="stores">
+      <a class="btn" href="https://apps.apple.com/app/id1641134141">App Store</a>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.sylv42240.watch_list">Google Play</a>
+    </div>
   </div>
 </header>
 
 <main>
-<section id="features">
+<section id="features" class="bento-section">
+  <div class="bento">
+    <article class="tile t-rate" data-level="fair">
+      <h3>Notas, reações e Top 5</h3><p>Dê notas em estrelas ou em números, ou não dê nota nenhuma, e reaja com um emoji a um filme, um episódio ou uma temporada. Monte o ranking dos seus 5 favoritos e compartilhe.</p>
+      <output id="rate-out" class="big" for="rate">8,5</output>
+      <label class="range">Sua nota de 0 a 10<input type="range" id="rate" min="0" max="10" step="0.5" value="8.5"></label>
+    </article>
+    <article class="tile t-streak">
+      <h3>Dias seguidos</h3>
+      <div class="big"><output id="streak">12</output> <small>dias</small></div>
+      <p>Assista todos os dias para aumentar sua sequência e desbloquear as chamas de 3, 7 e 30 dias.</p>
+      <button type="button" id="streak-btn">Assisti hoje</button>
+    </article>
+    <article class="tile t-badge">
+      <h3>Conquistas e avatares</h3>
+      <div class="badges" aria-hidden="true"><i></i><i></i><i></i><i></i><i class="off"></i><i class="off"></i></div>
+      <p>Conquistas de bronze, prata e ouro, seu próximo objetivo sempre à vista, e 76 avatares em vidro gravado para desbloquear e personalizar seu perfil.</p>
+    </article>
+    <article class="tile t-list wide">
+      <div class="col">
+        <h3>Sua Watch List</h3><p>Para assistir, assistindo, concluído, com o número de títulos em cada aba. Marque um episódio, uma temporada ou um filme com um toque e continue de onde parou.</p>
+        <output id="seen" data-format="{n} / 6 assistidos">3 / 6 assistidos</output>
+        <div class="bar"><i id="seen-bar"></i></div>
+      </div>
+      <div class="eps"><button type="button" aria-pressed="true" aria-label="Episódio 1">1</button><button type="button" aria-pressed="true" aria-label="Episódio 2">2</button><button type="button" aria-pressed="true" aria-label="Episódio 3">3</button><button type="button" aria-pressed="false" aria-label="Episódio 4">4</button><button type="button" aria-pressed="false" aria-label="Episódio 5">5</button><button type="button" aria-pressed="false" aria-label="Episódio 6">6</button></div>
+    </article>
+    <article class="tile t-pick">
+      <h3>Não sabe o que ver?</h3><p>O sorteio escolhe para você um título da sua lista quando você não consegue se decidir.</p>
+      <output id="pick" data-picks='["Um Ghibli hoje à noite?", "O próximo filme da sua jornada", "A série que você deixou em pausa", "Seu filme com a nota mais alta"]'>Um Ghibli hoje à noite?</output>
+      <button type="button" id="pick-btn">Sortear</button>
+    </article>
+    <article class="tile t-facts"><div><b>500k+</b><span>usuários</span></div><div><b>2.000+</b><span>avaliações nas lojas</span></div><div><b>1M+</b><span>filmes e séries</span></div><div><b>Grátis</b><span>e sem anúncios</span></div></article>
+    <article class="tile t-where wide">
+      <h3>Onde assistir</h3><p>Direto na página: as plataformas que oferecem cada título no seu país, grátis, por assinatura, para alugar ou comprar, e os trailers no seu idioma.</p>
+      <div class="kinds"><span>Grátis</span><span>Assinatura</span><span>Aluguel</span><span>Compra</span></div>
+    </article>
+  </div>
+</section>
+
+<section id="more">
   <div class="wrap">
     <h2>Tudo para acompanhar <span>o que você assiste</span></h2>
     <p class="sub">Filmes, séries, temporadas, episódios: tudo no mesmo lugar, no celular e no tablet.</p>
     <div class="grid">
       <div class="card"><div class="ico"><i data-lucide="sliders-horizontal"></i></div><h3>Filmes, séries ou os dois</h3><p>Você só acompanha filmes, ou só séries? Escolha nas configurações: o app esconde todo o resto.</p></div>
       <div class="card"><div class="ico"><i data-lucide="import"></i></div><h3>Importar de outro app</h3><p>Vem do TV Time, do Letterboxd ou do IMDb? Recupere seu histórico com um arquivo: filmes, séries, episódios assistidos e notas.</p></div>
-      <div class="card"><div class="ico"><i data-lucide="clapperboard"></i></div><h3>Sua Watch List</h3><p>Para assistir, assistindo, concluído, com o número de títulos em cada aba. Marque um episódio, uma temporada ou um filme com um toque e continue de onde parou.</p></div>
-      <div class="card"><div class="ico"><i data-lucide="star"></i></div><h3>Notas, reações e Top 5</h3><p>Dê notas em estrelas ou em números, ou não dê nota nenhuma, e reaja com um emoji a um filme, um episódio ou uma temporada. Monte o ranking dos seus 5 favoritos e compartilhe.</p></div>
       <div class="card"><div class="ico"><i data-lucide="search"></i></div><h3>Descobrir</h3><p>Os títulos populares em destaque, busca com filtros por gênero e por ano, tendências, top 10, recomendações baseadas no seu gosto, e a página completa antes mesmo de adicionar um título.</p></div>
-      <div class="card"><div class="ico"><i data-lucide="tv"></i></div><h3>Onde assistir</h3><p>Direto na página: as plataformas que oferecem cada título no seu país, grátis, por assinatura, para alugar ou comprar, e os trailers no seu idioma.</p></div>
       <div class="card"><div class="ico"><i data-lucide="bell"></i></div><h3>Lembretes e lançamentos</h3><p>Uma notificação no dia em que sai um filme, uma temporada ou o novo episódio das suas séries (às 18h, horário ajustável), lembretes no horário que você quiser, e um lembrete para retomar a série que você deixou de lado.</p></div>
-      <div class="card"><div class="ico"><i data-lucide="flame"></i></div><h3>Dias seguidos</h3><p>Assista todos os dias para aumentar sua sequência e desbloquear as chamas de 3, 7 e 30 dias.</p></div>
-      <div class="card"><div class="ico"><i data-lucide="trophy"></i></div><h3>Conquistas e avatares</h3><p>Conquistas de bronze, prata e ouro, seu próximo objetivo sempre à vista, e 76 avatares em vidro gravado para desbloquear e personalizar seu perfil.</p></div>
       <div class="card"><div class="ico"><i data-lucide="chart-column"></i></div><h3>Estatísticas e retrospectiva</h3><p>Horas assistidas, gêneros favoritos, atividade, e uma retrospectiva do ano em stories para compartilhar.</p></div>
       <div class="card"><div class="ico"><i data-lucide="list"></i></div><h3>Listas pessoais</h3><p>Crie suas próprias listas com um ícone e compartilhe por QR code ou por arquivo.</p></div>
-      <div class="card"><div class="ico"><i data-lucide="dices"></i></div><h3>Não sabe o que ver?</h3><p>O sorteio escolhe para você um título da sua lista quando você não consegue se decidir.</p></div>
       <div class="card"><div class="ico"><i data-lucide="cloud"></i></div><h3>Backup e sincronização</h3><p>Suas listas salvas na nuvem e sincronizadas entre seus aparelhos, ou exportadas em um arquivo.</p></div>
       <div class="card"><div class="ico"><i data-lucide="eye-off"></i></div><h3>Anti-spoilers</h3><p>Esconda os títulos e resumos dos episódios que você ainda não viu.</p></div>
     </div>

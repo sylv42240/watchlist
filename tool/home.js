@@ -1,3 +1,48 @@
+  // Theme switch (nav): the head script set the theme before the first paint.
+  const root = document.documentElement;
+  document.querySelector(".theme")?.addEventListener("click", () => {
+    const theme = root.dataset.theme === "light" ? "dark" : "light";
+    root.dataset.theme = theme;
+    try { localStorage.setItem("theme", theme); } catch {}
+    document.querySelector('meta[name="theme-color"]').content = theme === "light" ? "#F7F5F1" : "#20202B";
+  });
+
+  // Bento: the tiles answer like the app. Without script they show their
+  // starting state (8.5, 12 days, 3 of 6 episodes).
+  const rate = document.getElementById("rate");
+  if (rate) {
+    const out = document.getElementById("rate-out");
+    const tile = rate.closest(".tile");
+    const format = new Intl.NumberFormat(root.lang, { maximumFractionDigits: 1 });
+    // The app's rate scale stops (design_system.md): bad, low, fair, good.
+    rate.addEventListener("input", () => {
+      const value = Number(rate.value);
+      out.textContent = format.format(value);
+      tile.dataset.level = value < 4.5 ? "bad" : value < 7 ? "low" : value < 9 ? "fair" : "good";
+    });
+  }
+  const streak = document.getElementById("streak");
+  document.getElementById("streak-btn")?.addEventListener("click", () => {
+    streak.textContent = Number(streak.textContent) + 1;
+  });
+  const episodes = [...document.querySelectorAll(".eps button")];
+  const seen = document.getElementById("seen");
+  episodes.forEach((button) => button.addEventListener("click", () => {
+    button.setAttribute("aria-pressed", String(button.getAttribute("aria-pressed") !== "true"));
+    const count = episodes.filter((b) => b.getAttribute("aria-pressed") === "true").length;
+    seen.textContent = seen.dataset.format.replace("{n}", count);
+    document.getElementById("seen-bar").style.width = (count / episodes.length) * 100 + "%";
+  }));
+  const pick = document.getElementById("pick");
+  if (pick) {
+    const picks = JSON.parse(pick.dataset.picks);
+    let index = 0;
+    document.getElementById("pick-btn").addEventListener("click", () => {
+      index = (index + 1) % picks.length;
+      pick.textContent = picks[index];
+    });
+  }
+
   // A phone doesn't see the notes of a version its store doesn't have yet
   // (versions.json: the version live on each store, from the start of its
   // rollout, refreshed hourly by .github/workflows/store-versions.yml).
