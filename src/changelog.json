@@ -1,5 +1,53 @@
 [
   {
+    "version": "4.3.0",
+    "date": "2026-12-22",
+    "notes": {
+      "fr": [
+        "Statistiques repensées : par année ou par mois, avec graphique",
+        "Historique de visionnage en calendrier, avec vos affiches",
+        "Votre note et votre statut visibles dans la recherche et les tendances",
+        "Sorties à venir classées par date",
+        "Petites corrections et améliorations"
+      ],
+      "en": [
+        "Redesigned statistics: by year or by month, with a chart",
+        "Viewing history as a calendar, with your posters",
+        "Your rating and status shown in search and trends",
+        "Upcoming releases sorted by date",
+        "Minor fixes and improvements"
+      ],
+      "es": [
+        "Estadísticas renovadas: por año o por mes, con gráfico",
+        "Historial de visionado en calendario, con tus pósteres",
+        "Tu nota y tu estado visibles en la búsqueda y las tendencias",
+        "Próximos estrenos ordenados por fecha",
+        "Pequeñas correcciones y mejoras"
+      ],
+      "de": [
+        "Neu gestaltete Statistiken: nach Jahr oder Monat, mit Diagramm",
+        "Verlauf als Kalender, mit deinen Postern",
+        "Deine Bewertung und dein Status in Suche und Trends sichtbar",
+        "Kommende Neuerscheinungen nach Datum sortiert",
+        "Kleine Korrekturen und Verbesserungen"
+      ],
+      "it": [
+        "Statistiche rinnovate: per anno o per mese, con grafico",
+        "Cronologia delle visioni a calendario, con le tue locandine",
+        "Il tuo voto e il tuo stato visibili nella ricerca e nelle tendenze",
+        "Prossime uscite ordinate per data",
+        "Piccole correzioni e miglioramenti"
+      ],
+      "pt": [
+        "Estatísticas renovadas: por ano ou por mês, com gráfico",
+        "Histórico em calendário, com os seus pôsteres",
+        "Sua nota e seu status visíveis na busca e nas tendências",
+        "Próximos lançamentos ordenados por data",
+        "Pequenas correções e melhorias"
+      ]
+    }
+  },
+  {
     "version": "4.2.7",
     "date": "2026-12-20",
     "notes": {
